@@ -1,10 +1,166 @@
+# Terrain Generation
+**Age:** N/A
+**Link:** N/A
+**Tags:** rust, procedural generation, ai-generated prototype, planetary simulation, geology, terrain, zarr, python, numpy, discontinued
+
+**Short Description:**
+An unfinished, discontinued AI experiment in generating rocky planets from a seed. I asked Claude Opus 5.5 to prototype the simulation in Rust.
+
+**Long Description:**
+I asked Claude Opus 5.5 to build a Rust prototype that could generate a rocky planet from a seed, including its elevation and geology. The experiment was discontinued before completion.<br><br>The prototype represents the planet on a geodesic sphere and runs stages for crust formation, tectonics, erosion, impacts, and volcanism. A CLI exports maps and globes from Zarr v3 world data, and Python bindings expose the underlying fields as NumPy arrays.<br><br>The Earth-like preset could produce too much land and overly steep relief. Some elevation queries also changed inconsistently with scale. The repository documents both issues and preserves the Earth-like globe and simulated lunar surface shown below.<br><br><a href="/projects/Terrain-Renderer.html">Terrain Renderer</a>, the companion prototype, turned exported elevation into tiles it could stream as the camera moved.
+
+---
+
+# Terrain Renderer
+**Age:** N/A
+**Link:** N/A
+**Tags:** rust, wgpu, ai-generated prototype, terrain, graphics, rendering, level of detail, planetary simulation, metal, discontinued
+
+**Short Description:**
+An unfinished, discontinued AI experiment in rendering planetary terrain from orbit to ground level. AI agents implemented the Rust and wgpu prototype.
+
+**Long Description:**
+I asked AI agents to build a viewer that could move from an orbital view down to the surface of a planet. Fable 5.2 and Astra 6.3 led the implementation, with other models contributing. The experiment was discontinued before completion.<br><br>The Rust and wgpu prototype included Explorer, a viewer and screenshot tool. It streamed elevation tiles on a cube-sphere, adjusting mesh detail as the camera moved. The renderer also prototyped atmospheric scattering, shadows, and procedural rock and snow materials.<br><br>The prototype could turn a 16-bit elevation export from <a href="/projects/Terrain-Generation.html">Terrain Generation</a> into tiles for Explorer. The orbital preview showed visible banding, and changes in mesh detail could be abrupt in flight. The documented development runs used Metal on an Apple M3 Max.<br><br>The rendered ridge below uses authored relief over <a href="https://doi.org/10.13127/tinitaly/1.1">TINITALY 1.1</a> elevation data by S. Tarquini, I. Isola, M. Favalli, and A. Battistini, published by INGV under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The screenshot was converted to WebP for this page.
+
+---
+
+# UniversalEncoding
+**Age:** N/A
+**Link:** N/A
+**Tags:** tokenization, unicode, multilingual, python, text encoding, compression, in progress
+
+**Short Description:**
+An unfinished multilingual tokenizer with a 4,096-token budget. The current prototype combines twelve codecs in a single 3,569-token vocabulary.
+
+**Long Description:**
+I’m exploring how much multilingual text a tokenizer can represent with a small, fixed vocabulary. The current UniversalEncoding prototype combines twelve codecs into one vocabulary. Some scripts use their own composition rules, like representing a Hangul syllable by its component letters. A shared fallback encodes characters outside the codec tables without adding a token for each one.<br><br>The tokenizer can encode and decode text that switches between scripts in the same string. In one documented test, it round-tripped 54,457 characters drawn from English, Arabic, Japanese, and Korean text. It normalizes text to Unicode NFC before encoding, so the round trip preserves the normalized text.<br><br>The project is still in progress. Some writing systems use more tokens per character than others. The open question is which cases are worth spending the remaining 527 vocabulary slots on.
+
+---
+
+# LaunchHelm
+**Age:** N/A
+**Link:** https://launchhelm.com/
+**Tags:** ai training, experiment tracking, live control, python, pytorch
+
+**Short Description:**
+I founded LaunchHelm so researchers can track model training, request changes during a run, and see when those changes take effect.
+
+**Long Description:**
+I built LaunchHelm for the moment a training metric tells you something needs to change. The Python SDK connects to an existing training loop and streams metrics such as loss and throughput to a dashboard. Researchers can compare a run against a baseline, request a learning-rate change, or save a checkpoint.<br><br>The training code declares which controls are available and when it can safely act on them. In the public demo below, an operator notices that loss has plateaued and requests a lower learning rate. The training loop handles the request at a point it has declared safe. The dashboard records that the new rate of 0.0005 was applied at step 18,000.<br><br>The <a href="https://pypi.org/project/launchhelm/">Python SDK is published on PyPI</a>. The <a href="https://launchhelm.com/docs/getting-started/">quickstart</a> walks through logging a first run, and the <a href="https://launchhelm.com/docs/control/">live control guide</a> shows how to add a setting the dashboard can change.
+
+---
+
+# BuckSort
+**Age:** N/A
+**Link:** N/A
+**Tags:** personal finance, swift, swiftui, ios, ledger, sync, ai-generated
+
+**Short Description:**
+A personal finance app I specified for managing my own money. Claude Opus 5.5 and Grok 4.7 built it to my specifications.
+
+**Long Description:**
+I wanted a way to see what I’d set money aside for, review new transactions, and keep track of what I was spending. I wrote the specifications for BuckSort, and Claude Opus 5.5 and Grok 4.7 implemented the app for my personal use.<br><br>BuckSort organizes money into buckets and has a review queue for transactions that still need attention. It supports splitting a transaction, sorting spending by category, and exporting activity as a CSV. A SwiftUI interface sits on top of a double-entry ledger. The sync design lets a device record changes offline and reconcile them later.
+
+---
+
+# Projxon Explore
+**Age:** N/A
+**Link:** https://papers.projxon.ai/
+**Tags:** ai research, papers, datasets, research catalog, search, next.js, postgresql, mcp
+
+**Short Description:**
+My personal catalog of papers, datasets, and other good material I find while following AI research.
+
+**Long Description:**
+I built Projxon Explore to keep track of papers, datasets, and other good material I find while following AI research. I use it to save things I want to come back to, from model releases and benchmarks to useful tools, posts, and notes.<br><br>The catalog is searchable, and related entries can link a paper to its dataset or code. I also built an API and an MCP server so research tools can look up the same collection.<br><br>The hosted catalog is currently returning a server error.
+
+---
+
+# ModelAxes
+**Age:** N/A
+**Link:** https://modelaxes.com/
+**Tags:** ai, ai research, benchmark, evaluation, llm, model comparison, knowledge, math, hallucination, python, duckdb, next.js, typescript, d3, data visualization
+
+**Short Description:**
+I built a benchmark and dashboard to compare language models on 4,205 knowledge and math questions. Models lose points for wrong answers and can admit uncertainty without penalty.
+
+**Long Description:**
+Two models can answer the same number of questions correctly and still behave very differently when they’re unsure. I built <strong>ModelAxes</strong> to make that difference visible. A correct answer earns credit, an incorrect answer costs points, and a model can say “I don’t know” without a penalty.<br><br>For the first release in September 2026, I assembled <strong>4,205 held-out questions</strong> across two benchmarks. <strong>Knowledge Depth</strong> tests factual recall as the subjects get more obscure. I track how often models invent facts about fictional subjects separately from the knowledge score. <strong>Ballpark</strong> tests calculation and estimation without tools. A narrow range that contains the answer earns more credit than a broad one, and larger errors cost more.<br><br>I built the evaluation pipeline in Python, stored results in DuckDB, and developed the interactive charts with Next.js and D3. The <a href="https://modelaxes.com/compare">comparison dashboard</a> shows how changing a model’s reasoning settings affects its scores and cost per task. I published the <a href="https://modelaxes.com/methodology">scoring methodology</a> and a separate set of sample questions so readers can inspect the benchmark without exposing the test set.
+
+---
+
+# HF Search
+**Age:** N/A
+**Link:** N/A
+**Tags:** search engine, hugging face, typescript, hybrid search, postgresql, pgvector, opensearch, datasets, ai-assisted development
+
+**Short Description:**
+A search tool I built with AI assistance for finding datasets on Hugging Face. It combines keyword matches with semantic similarity across dataset metadata and cards.
+
+**Long Description:**
+I built HF Search with AI assistance to make it easier to find datasets on Hugging Face. It indexes dataset metadata and cards, then combines OpenSearch keyword results with vector matches from pgvector. That lets a query match exact terms like a dataset name or surface datasets whose descriptions use different wording.<br><br>PostgreSQL stores versioned snapshots and the ingestion queue. Workers can reclaim jobs interrupted by a restart, and a new snapshot becomes searchable only after the indexing steps finish. When OpenSearch is unavailable, the API can still serve keyword results from PostgreSQL.<br><br>The TypeScript project includes a search interface, dataset detail pages, and an admin view for checking ingestion failures.
+
+---
+
+# bithandler
+**Age:** N/A
+**Link:** N/A
+**Tags:** c++, binary format, bitarray, bitstream, library, cmake, sciff, open source
+
+**Short Description:**
+A C++17 library for building, reading, and serializing sequences of bits. It supports both bit orders within a byte, including the packing used by my SCIFF image format.
+
+**Long Description:**
+I made <strong>bithandler</strong> for binary formats that store values at widths that don’t line up with byte boundaries. Its <code>bitarray</code> lets callers add or remove fixed-width integers at either end of a sequence, inspect individual bits, and save the result to bytes or a file.<br><br>The library treats the order of bits in an integer and the packing of bits within a byte as separate choices. That lets the same API work with both conventional most-significant-bit-first packing and the least-significant-bit-first packing used by <a href="/projects/SCIFF-v3.html">SCIFF v3</a>. A caller can pass the original bit count when reading the bytes back so padding doesn’t become part of the data.<br><br>The source is available under the MIT license and ships with CMake support, examples, and tests.
+
+---
+
+# LLM Engine
+**Age:** N/A
+**Link:** N/A
+**Tags:** llm, ai training, pytorch, python, transformer, pretraining, ablation study, model architecture
+
+**Short Description:**
+A private PyTorch framework for training decoder-only language models and comparing architecture and training choices under controlled conditions.
+
+**Long Description:**
+I built LLM Engine to run model experiments without rewriting the trainer for each variant. A configuration controls which attention and feed-forward blocks each layer uses. That lets me change one part of a model while holding the rest of the architecture and training setup fixed.<br><br>I used the framework for two experiments documented in this archive. <a href="/projects/AOMTS.html">AOMTS</a> varied token superposition and multi-token prediction across nine runs. A paired <a href="/projects/Chinchilla-300M%3A-ConvSwiGLU-vs-SwiGLU.html">300M-parameter experiment</a> compared feed-forward blocks under the same training conditions. The experiment pages link to the checkpoints and describe the results.
+
+---
+
+# AOMTS
+**Age:** 18
+**Link:** https://huggingface.co/collections/hudsongouge/aomts-aurora-optimized-multi-token-superposition
+**Tags:** ai, llm, pytorch, transformer, pretraining, ai training, ai research, projxon ai, token superposition training, multi-token prediction, aurora optimizer, ablation study, from scratch, hugging face
+
+**Short Description:**
+I trained nine 100M-parameter language models for 3,000 steps each. Combining token superposition with one extra prediction head produced the lowest validation loss.
+
+**Long Description:**
+<strong>AOMTS</strong> (Aurora Optimized Multi-Token Superposition) is a controlled ablation grid I ran to measure whether <a href="https://arxiv.org/abs/2605.06546">Token Superposition Training (TST)</a> and <a href="https://arxiv.org/abs/2412.19437">Multi-Token Prediction (MTP)</a> improve pretraining quality — alone and combined — before scaling winners to larger models.<br><br>All nine checkpoints share the same ~100M-parameter backbone (12 layers, d=512, 8 heads, SwiGLU FFN, 16k BPE, 2,048 context, RMSNorm, RoPE, tied embeddings) and an equal <strong>3,000-step</strong> budget on <code>open-index/open-wikipedia-markdown</code>. Aurora optimizes 2D matrix weights; AdamW handles embeddings and norms. TST runs use bag size s=6 (900 superposition steps compressing 12,288 raw tokens into 2,048 positions, then 2,100 recovery steps with optimizer/LR state carried over). MTP auxiliary heads (weight 0.1) are training-only and excluded from reported val loss.<br><br><strong>Key findings</strong> (validation loss in nats, lower is better; baseline = <a href="https://huggingface.co/hudsongouge/AOMTS-Base-100M-3k-0MTP-v1-run2">Base 0MTP run2</a> at 2.287):<br>• TST alone: ~0.073 nats improvement over baseline<br>• MTP=1 alone: ~0.011 nats improvement<br>• <strong>Best:</strong> TST + MTP=1 → <strong>2.205</strong> (<a href="https://huggingface.co/hudsongouge/AOMTS-TST-s6-100M-3k-1MTP-v1">AOMTS-TST-s6-100M-3k-1MTP-v1</a>)<br>• TST + MTP=2 did not beat MTP=1 at this scale (2.215 vs 2.205)<br>• Resetting optimizer state at TST phase 2 hurt quality (2.303 vs 2.214 for TST-only)<br>• Cosine LR underperformed WSD for MTP=1 baseline (2.355 vs 2.276)<br><br><strong>Full grid</strong> (sorted by val loss): TST+MTP=1 2.205 · TST-only 2.214 · TST+MTP=2 2.215 · Base+MTP=1 2.276 · Base+MTP=2 2.284 · Base 0MTP run2 2.287 · TST reset 2.303 · Base+MTP=1 cosine 2.355 · early Base 0MTP v1 2.376<br><br>Screening at ~100M / 3k steps was chosen because prior 200M–500M sweeps showed the winning configuration was usually ahead by step 2,000 — fast enough to run many conditions in parallel. Top candidates from this series informed my Chinchilla-optimal 300M ConvSwiGLU vs SwiGLU runs. Each repo includes <code>modeling_aomts.py</code> for inference.
+
+---
+
+# Chinchilla 300M: ConvSwiGLU vs SwiGLU
+**Age:** 18
+**Link:** https://huggingface.co/hudsongouge/Chinchilla-300M-FFN-ConvSwiGLU
+**Tags:** ai, llm, pytorch, transformer, pretraining, ai training, ai research, projxon ai, conv-swiglu, swiglu, chinchilla-optimal, token superposition training, multi-token prediction, aurora optimizer, rtx 5090, from scratch, hugging face
+
+**Short Description:**
+I compared two feed-forward layers in otherwise identical 300M-parameter language models. ConvSwiGLU reduced validation loss by 5.6% on held-out Wikipedia text.
+
+**Long Description:**
+A paired release of two ~300M-parameter language models trained under identical Chinchilla-optimal conditions (~20 tokens/parameter, ~6B tokens each) on <code>open-index/open-wikipedia-markdown</code>, differing only in the feed-forward block: standard dense SwiGLU vs <strong>ConvSwiGLU</strong> — SwiGLU with a depthwise causal 1D convolution (kernel k=2) and extra SiLU between the gated activation and down-projection, following the <a href="https://arxiv.org/abs/2512.14693">Universal Reasoning Model</a> design.<br><br>Shared stack: 18-layer decoder-only transformer, GQA (14 Q / 14 KV heads, d=896, 16k BPE), RMSNorm, RoPE, tied embeddings. Training uses Token Superposition Training (TST, bag size s=6, 30% of steps), Multi-Token Prediction (MTP depth 1, weight 0.1), Aurora on 2D matrix weights + AdamW on embeddings/norms/conv, WSD LR schedule, and NVFP4 precision via Transformer Engine on an NVIDIA RTX 5090 (~36.5k steps, train shards <code>en-00001</code>–<code>en-00004</code>, val shard <code>en-00014</code>).<br><br><strong>Results</strong> (next-token CE val loss on held-out shard <code>en-00014</code>, main head only):<br>• <a href="https://huggingface.co/hudsongouge/Chinchilla-300M-FFN-Swiglu">SwiGLU baseline</a> — 299.3M params, phase-1 (TST end) 4.768, <strong>final 2.664</strong><br>• <a href="https://huggingface.co/hudsongouge/Chinchilla-300M-FFN-ConvSwiGLU">ConvSwiGLU</a> — 299.4M params (+0.05%), phase-1 4.774, <strong>final 2.515</strong> (−0.149 nats vs SwiGLU)<br><br>Phase 1 (TST) was effectively tied. ConvSwiGLU lagged early in recovery (e.g. step 16k: 2.810 vs 2.530) but crossed SwiGLU around step 28k and finished stronger — at step 36k, 2.516 vs 2.668. Training logs on <a href="https://wandb.ai/hg0428/urm-conv-swiglu-300m">W&amp;B</a>. Each repo ships <code>modeling_chinchilla_300m.py</code> for self-contained inference. This experiment scales up the TST + MTP=1 recipe from my AOMTS screening series to Chinchilla-optimal budget while isolating the FFN architecture variable.
+
+---
+
 # Expressionizer
 **Age:** 17
 **Link:** https://pypi.org/project/expressionizer/
 **Tags:** python, library, symbolic math, cas, calculus, latex, ai training, procedural generation, localization, pypi, open source
 
 **Short Description:**
-A Python library for symbolic math expression building, simplification, and step-by-step evaluation. Renders explanations in plain text and LaTeX, supports derivatives, integrals, and multivariate calculus, and ships with localization packs for 7 languages. I primarily use it to procedurally generate math training data with full solution traces.
+I built a Python library that solves symbolic math problems and explains each step in plain text or LaTeX. I use it to generate training examples in seven languages.
 
 **Long Description:**
 Expressionizer is a Python library for symbolic math expression building, simplification, and step-by-step evaluation. Unlike a typical CAS, it is designed around explainable algebraic transformation — every evaluation returns both a result and a rendered context tracing the steps, decomposition, and reasoning.<br><br>Core features include symbolic expression-tree primitives (<code>Symbol</code>, <code>Sum</code>, <code>Product</code>, <code>Power</code>, <code>FunctionCall</code>, <code>Equation</code>, <code>InEquality</code>), a rule-based calculus engine covering multivariate differentiation and definite/indefinite integrals, plain-text + LaTeX rendering, structured explanation output for downstream pipelines (<code>render_document()</code>, <code>render_json()</code>), calculator-mode tool-call placeholders for training workflows, and order-of-magnitude estimation to bound runaway traces on large numeric ops.<br><br>Built-in localization packs ship for English, Spanish, French, German, Korean, Hebrew, and Hebrew with niqqud, each validated for placeholder safety and English-leakage. <code>ExplanationProfile</code> allows per-call locale swaps, preset overlays (default, compact, plain, XML), and fine-grained template overrides for downstream rendering.<br><br>I primarily use Expressionizer for procedural generation of math training data — producing large datasets of problems paired with step-by-step solutions across multiple languages and formatting styles — but it is equally applicable to math tutoring tools, educational software, and any system that needs algebraic reasoning with human-readable traces. Published on PyPI, currently at 0.8.3 (pre-stable, tracking toward 1.0).
@@ -76,6 +232,58 @@ OpenDiscord is a public Hugging Face dataset I released containing content extra
 
 ---
 
+# The Neural Pioneer
+**Age:** N/A
+**Link:** https://neuralpioneer.org/
+**Tags:** writing, newsletter, ai research, model releases, ai policy
+
+**Short Description:**
+I contribute writing on AI research and new model releases, with a focus on what engineers and teams can use in practice.
+
+**Long Description:**
+I started contributing to The Neural Pioneer in December 2025. It’s a publication about AI research and what it means for people building and using AI systems. My writing covers new research and model releases, with an emphasis on what changed and where it matters in practice.<br><br>The publication also ran my essay on AI regulation, <a href="/projects/The-Trial-of-Freedom%3A-AI-Regulation.html">The Trial of Freedom</a>.
+
+---
+
+# Binah
+**Age:** N/A
+**Link:** N/A
+**Tags:** bible study, flutter, dart, ios, testflight, on-device ai, interlinear, mobile app, ai-assisted development
+
+**Short Description:**
+A Bible study app I started in fall 2025, now in beta on TestFlight. It brings interlinear reading, commentary, and on-device AI chat into the same workspace.
+
+**Long Description:**
+I started Binah in fall 2025 as an experiment in running a language model locally. It grew into a Flutter app for studying Scripture. I built the foundation entirely myself. In later stages I used AI to help me refine the app and iterate faster than I could on my own.<br><br>In the reader, I can compare translations, see how the English text lines up with Hebrew or Greek, and jump from a passage to related commentary. The atlas lets me explore places mentioned in Scripture and compare proposed locations for places like Tarshish. Notes, highlights, and collections keep study material close to the text.<br><br>The app can run compatible language models on-device for chat. The iOS beta is distributed through TestFlight.
+
+---
+
+# Viral Clipper AI
+**Age:** N/A
+**Link:** N/A
+**Tags:** cloudwise academy, video editing, react, typescript, fastify, gemini, elevenlabs, ffmpeg, transcription, captions
+
+**Short Description:**
+I built this for Cloudwise Academy to turn longer videos into short, captioned clips that an editor can review before exporting.
+
+**Long Description:**
+<strong>Built for Cloudwise Academy.</strong> I created Viral Clipper AI in fall 2025 to make it easier to find and cut short clips from longer videos. The app analyzes the source with Gemini and suggests segments with start and end times. An editor can preview each segment, correct the transcript, and adjust how captions look before downloading the clip.<br><br>I built the interface in React with a Fastify backend. ElevenLabs provides word-level transcription timestamps so the preview can highlight each word as it’s spoken. FFmpeg trims the source video and renders the styled captions into the exported clip.
+
+---
+
+# QuickLang
+**Age:** N/A
+**Link:** N/A
+**Tags:** programming language, interpreter, python, lexer, parser, language design
+
+**Short Description:**
+A programming language interpreter prototype I wrote from scratch in Python as a timed challenge, without AI.
+
+**Long Description:**
+I started QuickLang to see how quickly I could write a programming language interpreter from scratch. I did the challenge without AI. My notes record 1 hour and 20 minutes for the lexer and 2 hours and 15 minutes for the parser. I had spent another 30 minutes on the evaluator when I wrote those notes.<br><br>The original Python snapshot includes examples of function calls, collections, and control flow. The demo prints the resulting tokens and syntax trees. The tree-walking evaluator is still a prototype and handles a subset of the syntax.
+
+---
+
 # Time Accountability
 **Age:** 16
 **Link:** https://github.com/hg0428/Accountability
@@ -112,6 +320,19 @@ A 70M parameter LLM I pre-trained from scratch on my laptop following a Llama-3 
 
 **Long Description:**
 A 70M parameter LLM I pre-trained from scratch on my laptop following a Llama-3 architecture and using a Llama-2 tokenizer. It was trained on 705.8mb of uncompressed text data from Discord and other sources. The model generalized and is able to chat like a random person on Discord. But it is very very dumb.
+
+---
+
+# Procedural Data
+**Age:** N/A
+**Link:** N/A
+**Tags:** synthetic data, procedural generation, training data, ai training, simulation, reasoning, python
+
+**Short Description:**
+A private research project for generating synthetic training examples from explicit rules and simulated events, with automatic checks for consistency.
+
+**Long Description:**
+I started Procedural Data to explore how much useful training material could come from programs that know the rules of the task. For a reasoning example, a generator can create a situation, update its state step by step, and derive an answer from that state. The same rules can then check whether the example and answer agree.<br><br>An audit of the generated examples exposed a problem. The underlying situations varied, but the wording and document layouts repeated. That led to a redesign that represents events separately from the text. A relevant part of the same event history can be written as a log, a narrative, or a handoff note while keeping the underlying facts consistent.
 
 ---
 

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LLM Engine — Hudson Gouge</title>
+    <meta name="author" content="Hudson Gouge" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="preload" href="/static/fonts/fraunces-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/static/fonts/inter-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link href="/static/CSS/style.css?v=6" rel="stylesheet" />
+
+  <link href="/static/CSS/project.css?v=8" rel="stylesheet" />
+  <meta name="description" content="A private PyTorch framework for training decoder-only language models and comparing architecture and training choices under controlled conditions." />
+  <link rel="canonical" href="https://hudsongouge.com/projects/LLM-Engine.html" />
+
+  </head>
+  <body>
+    <a class="skip" href="#main-content">Skip to content</a>
+    <header>
+      <nav class="wrap" aria-label="Main">
+        <a class="brand" href="/" aria-label="Hudson Gouge home">
+          <img src="/favicon.svg" alt="" width="38" height="38" />
+          <span>Hudson Gouge</span>
+        </a>
+        <a href="/" >About</a>
+        <a href="/archive/" >Archive</a>
+        <a href="mailto:hudson.gouge@icloud.com" class="contact">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+    <main class="wrap" id="main-content">
+
+  <article>
+    <a href="/archive/">← Project archive</a>
+    <h1>LLM Engine</h1>
+    <div class="metadata">
+
+    </div>
+
+      <p>I built LLM Engine to run model experiments without rewriting the trainer for each variant. A configuration controls which attention and feed-forward blocks each layer uses. That lets me change one part of a model while holding the rest of the architecture and training setup fixed.<br><br>I used the framework for two experiments documented in this archive. <a href="/projects/AOMTS.html">AOMTS</a> varied token superposition and multi-token prediction across nine runs. A paired <a href="/projects/Chinchilla-300M%3A-ConvSwiGLU-vs-SwiGLU.html">300M-parameter experiment</a> compared feed-forward blocks under the same training conditions. The experiment pages link to the checkpoints and describe the results.</p>
+
+      <div class="tags">
+        <a href="/archive/?tag=llm">LLM</a><a href="/archive/?tag=ai%20training">AI training</a><a href="/archive/?tag=pytorch">PyTorch</a><a href="/archive/?tag=python">Python</a><a href="/archive/?tag=transformer">Transformer</a><a href="/archive/?tag=pretraining">Pretraining</a><a href="/archive/?tag=ablation%20study">Ablation study</a><a href="/archive/?tag=model%20architecture">Model architecture</a>
+      </div>
+
+  </article>
+
+    </main>
+    <footer>
+      <div class="wrap">
+        <span>© 2026 Hudson Gouge</span>
+        <a href="mailto:hudson.gouge@icloud.com">hudson.gouge@icloud.com</a>
+        <a href="tel:+14236912822">+1 (423) 691-2822</a>
+      </div>
+    </footer>
+
+  </body>
+</html>

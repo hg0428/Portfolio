@@ -1,20 +1,24 @@
 [
   {
-    "title": "Writer│The Neural Pioneer",
-    "url": "https://neuralpioneer.org/",
-    "image": "/static/Media/images/featured/neural-pioneer/banner-upscaled.png",
-    "description": "The Neural Pioneer bridges the gap between the latest research and industry application. We break down new technical papers, test new model releases, and provide actionable insights for developers and business leaders alike."
+    "title": "LaunchHelm",
+    "role": "Founder",
+    "url": "https://launchhelm.com/",
+    "image": "/static/Media/images/featured/launchhelm/banner.webp",
+    "description": "Monitor training runs and adjust them from one dashboard. The training code decides when each change can take effect."
   },
   {
-    "title": "Panelist│Appalachian AI Summit",
+    "title": "Appalachian AI Summit",
+    "role": "Speaker and panelist",
     "url": "https://www.tusculumbusinesslab.com/",
-    "image": "/static/Media/images/featured/appalachian-ai-summit/image.png",
-    "description": "The 2026 Appalachian AI Summit was hosted at Tusculum University in Greeneville, Tennessee. I was a panelist and speaker at the event, where I presented on the benefits of customizing AI models."
+    "image": "/static/Media/images/featured/appalachian-ai-summit/image.webp",
+    "description": "At the 2026 summit at Tusculum University, I spoke about when it makes sense to customize an AI model."
   },
   {
-    "title": "AI Engineer│Projxon AI",
-    "url": "https://projxon.ai/",
+    "title": "Projxon AI",
+    "role": "Independent AI research",
+    "url": "/archive/?tag=projxon%20ai",
     "image": "/static/Media/images/featured/projxon-ai/wordmark_dark.svg",
-    "description": "My business where we develop custom AI models for specific use-cases."
+    "wordmark": true,
+    "description": "My independent research on small language models, including a nine-model training study and a controlled comparison at 300M parameters."
   }
 ]

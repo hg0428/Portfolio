@@ -1,1910 +1,1162 @@
 <!doctype html>
-<html data-theme="light" lang="en-US">
-	<head>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="language" content="en-US" />
-		<title>Hudson Gouge — AI Engineer</title>
-		<meta
-			name="description"
-			content="I'm an AI Engineer and Full-Stack Developer. I train LLMs, build agentic systems, and ship production AI infrastructure. Founder of Projxon AI. Been programming since I was 10."
-		/>
-		<meta name="author" content="Hudson Gouge" />
-		<meta name="robots" content="index, follow, max-image-preview:large" />
-		<link rel="canonical" href="https://hudsongouge.com/" />
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Project archive — Hudson Gouge</title>
+    <meta name="author" content="Hudson Gouge" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="preload" href="/static/fonts/fraunces-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/static/fonts/inter-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link href="/static/CSS/style.css?v=6" rel="stylesheet" />
 
-		<!-- Favicons & manifest -->
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
-		<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
-		<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-		<link rel="manifest" href="/site.webmanifest" />
-		<meta
-			name="theme-color"
-			media="(prefers-color-scheme: light)"
-			content="#ffffff"
-		/>
-		<meta
-			name="theme-color"
-			media="(prefers-color-scheme: dark)"
-			content="#333333"
-		/>
+  <meta name="description" content="Explore Hudson Gouge’s projects, from language model training and compilers to web applications and games." />
+  <link rel="canonical" href="https://hudsongouge.com/archive/" />
 
-		<!-- Stylesheets & fonts -->
-		<link href="/static/CSS/style.css?v=4" rel="stylesheet" type="text/css" />
-		<link
-			href="/static/CSS/profile-icons.css?v=4"
-			rel="stylesheet"
-			type="text/css"
-		/>
-		<link href="/static/CSS/neumorphism.css" rel="stylesheet" type="text/css" />
-		<link rel="preconnect" href="https://fonts.googleapis.com" />
-		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-		<link
-			href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
-			rel="stylesheet"
-		/>
+  </head>
+  <body>
+    <a class="skip" href="#main-content">Skip to content</a>
+    <header>
+      <nav class="wrap" aria-label="Main">
+        <a class="brand" href="/" aria-label="Hudson Gouge home">
+          <img src="/favicon.svg" alt="" width="38" height="38" />
+          <span>Hudson Gouge</span>
+        </a>
+        <a href="/" >About</a>
+        <a href="/archive/" aria-current="page">Archive</a>
+        <a href="mailto:hudson.gouge@icloud.com" class="contact">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+    <main class="wrap" id="main-content">
 
-		<!-- Open Graph (Facebook, LinkedIn, Slack, iMessage, Discord) -->
-		<meta property="og:type" content="website" />
-		<meta property="og:site_name" content="Hudson Gouge" />
-		<meta property="og:locale" content="en_US" />
-		<meta property="og:url" content="https://hudsongouge.com/" />
-		<meta property="og:title" content="Hudson Gouge — AI Engineer" />
-		<meta
-			property="og:description"
-			content="I'm an AI Engineer and Full-Stack Developer. I train LLMs, build agentic systems, and ship production AI infrastructure. Founder of Projxon AI."
-		/>
-		<meta
-			property="og:image"
-			content="https://hudsongouge.com/static/Media/images/photos/headshot.png"
-		/>
-		<meta property="og:image:alt" content="Portrait of Hudson Gouge" />
+  <section id="projects" aria-labelledby="archive-title">
+    <h1 id="archive-title">Project archive</h1>
+    <div class="toolbar" hidden>
+      <label>Search
+        <input id="archive-search" type="search" placeholder="Title, description, or tag" autocomplete="off" aria-controls="projects-list-wrapper" />
+      </label>
+      <label>Tag
+        <select id="archive-tag" aria-controls="projects-list-wrapper">
+          <option value="">All tags</option>
+          <option value="2d">2D</option><option value="2d game">2D game</option><option value="3d">3D</option><option value="aardvark">Aardvark</option><option value="aardvark programming language">Aardvark programming language</option><option value="ablation study">Ablation study</option><option value="academic">Academic</option><option value="accountability">Accountability</option><option value="acts">Acts</option><option value="adk">ADK</option><option value="adkcode">Adkcode</option><option value="ai">AI</option><option value="ai policy">Ai policy</option><option value="ai research">AI research</option><option value="ai training">AI training</option><option value="ai-assisted development">AI-assisted development</option><option value="ai-generated">AI-generated</option><option value="ai-generated prototype">AI-generated prototype</option><option value="animation">Animation</option><option value="ape">Ape</option><option value="app">App</option><option value="article">Article</option><option value="articles">Articles</option><option value="artificial intelligence">Artificial intelligence</option><option value="aurora optimizer">Aurora optimizer</option><option value="authentication">Authentication</option><option value="autocorrect">Autocorrect</option><option value="benchmark">Benchmark</option><option value="bible study">Bible study</option><option value="binary format">Binary format</option><option value="bitarray">Bitarray</option><option value="bitstream">Bitstream</option><option value="blog">Blog</option><option value="bootstrap">Bootstrap</option><option value="bun">Bun</option><option value="bun.js">Bun.js</option><option value="byte-level">Byte-level</option><option value="c++">C++</option><option value="calculus">Calculus</option><option value="canvas">Canvas</option><option value="canvas-game">Canvas-game</option><option value="captions">Captions</option><option value="cas">CAS</option><option value="chat">Chat</option><option value="chat app">Chat app</option><option value="chatbot">Chatbot</option><option value="chatml">ChatML</option><option value="chinchilla-optimal">Chinchilla-optimal</option><option value="cloudwise academy">Cloudwise Academy</option><option value="cmake">CMake</option><option value="code editor">Code editor</option><option value="commerce">Commerce</option><option value="compression">Compression</option><option value="console">Console</option><option value="conv-swiglu">Conv-swiglu</option><option value="cool">Cool</option><option value="courses">Courses</option><option value="css">CSS</option><option value="custom">Custom</option><option value="cyber">Cyber</option><option value="cyber security">Cyber security</option><option value="cybersecurity">Cybersecurity</option><option value="cypher">Cypher</option><option value="d3">D3</option><option value="dart">Dart</option><option value="data visualization">Data visualization</option><option value="dataset">Dataset</option><option value="datasets">Datasets</option><option value="design">Design</option><option value="differential attention">Differential attention</option><option value="discontinued">Discontinued</option><option value="discord">Discord</option><option value="discord bot">Discord bot</option><option value="django">Django</option><option value="docs">Docs</option><option value="documentation">Documentation</option><option value="duckdb">DuckDB</option><option value="education">Education</option><option value="elevenlabs">ElevenLabs</option><option value="email">Email</option><option value="encryption">Encryption</option><option value="evaluation">Evaluation</option><option value="experiment tracking">Experiment tracking</option><option value="express.js">Express.js</option><option value="falcon jwt">Falcon jwt</option><option value="fastify">Fastify</option><option value="ffmpeg">FFmpeg</option><option value="fib">Fib</option><option value="fibonacci">Fibonacci</option><option value="file format">File format</option><option value="flask">Flask</option><option value="flutter">Flutter</option><option value="from scratch">From scratch</option><option value="game">Game</option><option value="game development">Game development</option><option value="game engine">Game engine</option><option value="gemini">Gemini</option><option value="geology">Geology</option><option value="google-auth">Google-auth</option><option value="google-oauth2">Google-oauth2</option><option value="gqa">GQA</option><option value="graphics">Graphics</option><option value="hallucination">Hallucination</option><option value="hash">Hash</option><option value="hashing">Hashing</option><option value="html">HTML</option><option value="html canvas">HTML canvas</option><option value="html5">HTML5</option><option value="html5-canvas">Html5-canvas</option><option value="http">HTTP</option><option value="http/1">HTTP/1</option><option value="http/1.1">HTTP/1.1</option><option value="http/2.0">HTTP/2.0</option><option value="hugging face">Hugging Face</option><option value="hybrid search">Hybrid search</option><option value="ideas">Ideas</option><option value="image format">Image format</option><option value="in progress">In progress</option><option value="interlinear">Interlinear</option><option value="interpreter">Interpreter</option><option value="ios">iOS</option><option value="javascript">JavaScript</option><option value="json">JSON</option><option value="kajam">Kajam</option><option value="knowledge">Knowledge</option><option value="language">Language</option><option value="language design">Language design</option><option value="latex">LaTeX</option><option value="learn">Learn</option><option value="learning">Learning</option><option value="learnworlds">Learnworlds</option><option value="ledger">Ledger</option><option value="level of detail">Level of detail</option><option value="lexer">Lexer</option><option value="library">Library</option><option value="live control">Live control</option><option value="llama">Llama</option><option value="llm">LLM</option><option value="llms">LLMs</option><option value="local-ai">Local-ai</option><option value="localization">Localization</option><option value="login">Login</option><option value="math">Math</option><option value="matrix multiplication">Matrix multiplication</option><option value="mcp">MCP</option><option value="messaging">Messaging</option><option value="messaging app">Messaging app</option><option value="messaging application">Messaging application</option><option value="messenger">Messenger</option><option value="metal">Metal</option><option value="mmlu">MMLU</option><option value="mobile app">Mobile app</option><option value="model architecture">Model architecture</option><option value="model comparison">Model comparison</option><option value="model releases">Model releases</option><option value="multi-token prediction">Multi-token prediction</option><option value="multilingual">Multilingual</option><option value="newsletter">Newsletter</option><option value="next.js">Next.js</option><option value="nlp">NLP</option><option value="nltk">Nltk</option><option value="node.js">Node.js</option><option value="numpy">NumPy</option><option value="nunjucks">Nunjucks</option><option value="ollama">Ollama</option><option value="on-device ai">On-device AI</option><option value="open source">Open source</option><option value="openai">OpenAI</option><option value="opensearch">OpenSearch</option><option value="package manager">Package manager</option><option value="papers">Papers</option><option value="parser">Parser</option><option value="parsing">Parsing</option><option value="passkeys">Passkeys</option><option value="password cracker">Password cracker</option><option value="personal finance">Personal finance</option><option value="pgp">PGP</option><option value="pgvector">pgvector</option><option value="pillow">Pillow</option><option value="planetary simulation">Planetary simulation</option><option value="politics">Politics</option><option value="pong">Pong</option><option value="portfolio">Portfolio</option><option value="post quantum cryptography">Post quantum cryptography</option><option value="postgresql">PostgreSQL</option><option value="pretraining">Pretraining</option><option value="procedural generation">Procedural generation</option><option value="profile">Profile</option><option value="programming language">Programming language</option><option value="projects">Projects</option><option value="projxon">Projxon</option><option value="projxon ai">Projxon AI</option><option value="projxon login">Projxon login</option><option value="protocol">Protocol</option><option value="pwa">PWA</option><option value="pypi">PyPI</option><option value="pyqt6">PyQt6</option><option value="python">Python</option><option value="pytorch">PyTorch</option><option value="react">React</option><option value="readthedocs">Readthedocs</option><option value="reasoning">Reasoning</option><option value="regex">Regex</option><option value="regulation">Regulation</option><option value="rendering">Rendering</option><option value="research catalog">Research catalog</option><option value="robustness">Robustness</option><option value="rtx 5090">RTX 5090</option><option value="rust">Rust</option><option value="sciff">SCIFF</option><option value="scss">SCSS</option><option value="search">Search</option><option value="search engine">Search engine</option><option value="search the world">Search the world</option><option value="security">Security</option><option value="security system">Security system</option><option value="self-hosted">Self-hosted</option><option value="server">Server</option><option value="shell">Shell</option><option value="signin">Signin</option><option value="signup">Signup</option><option value="simulation">Simulation</option><option value="social media">Social media</option><option value="social network">Social network</option><option value="socket.io">Socket.IO</option><option value="spelling-game">Spelling-game</option><option value="spicy">Spicy</option><option value="standard">Standard</option><option value="swift">Swift</option><option value="swiftui">SwiftUI</option><option value="swiglu">SwiGLU</option><option value="symbolic math">Symbolic math</option><option value="sync">Sync</option><option value="synthetic data">Synthetic data</option><option value="systems">Systems</option><option value="terminal">Terminal</option><option value="terrain">Terrain</option><option value="testflight">TestFlight</option><option value="text encoding">Text encoding</option><option value="token superposition training">Token superposition training</option><option value="tokenization">Tokenization</option><option value="training">Training</option><option value="training data">Training data</option><option value="transcription">Transcription</option><option value="transformer">Transformer</option><option value="transformers">Transformers</option><option value="tricky">Tricky</option><option value="tricky really">Tricky really</option><option value="tricky really 2">Tricky really 2</option><option value="tricky really 2 game">Tricky really 2 game</option><option value="typescript">TypeScript</option><option value="ui">UI</option><option value="unicode">Unicode</option><option value="video editing">Video editing</option><option value="video game">Video game</option><option value="web app">Web app</option><option value="web crawler">Web crawler</option><option value="web crawling">Web crawling</option><option value="web design">Web design</option><option value="web scrape">Web scrape</option><option value="web scraper">Web scraper</option><option value="web scraping">Web scraping</option><option value="website">Website</option><option value="wgpu">wgpu</option><option value="wiki">Wiki</option><option value="writing">Writing</option><option value="xor">XOR</option><option value="zarr">Zarr</option>
+        </select>
+      </label>
+      <label>Sort
+        <select id="archive-sort" aria-controls="projects-list-wrapper">
+          <option value="relevance">Relevance</option>
+          <option value="newest">Newest</option>
+          <option value="oldest">Oldest</option>
+          <option value="title-asc">Title A–Z</option>
+          <option value="title-desc">Title Z–A</option>
+        </select>
+      </label>
+    </div>
+    <div class="results">
+      <h2 id="archive-search-summary" aria-live="polite">83 projects</h2>
+      <button id="reset" type="button" hidden>Reset filters</button>
+    </div>
+    <p id="archive-empty-state" hidden>No matching projects. Try another keyword or tag.</p>
 
-		<!-- Twitter / X Card -->
-		<meta name="twitter:card" content="summary_large_image" />
-		<meta name="twitter:site" content="@HudsonGouge" />
-		<meta name="twitter:creator" content="@HudsonGouge" />
-		<meta name="twitter:title" content="Hudson Gouge — AI Engineer" />
-		<meta
-			name="twitter:description"
-			content="AI Engineer training LLMs and building agentic systems. Founder of Projxon AI."
-		/>
-		<meta
-			name="twitter:image"
-			content="https://hudsongouge.com/static/Media/images/photos/headshot.png"
-		/>
-		<meta name="twitter:image:alt" content="Portrait of Hudson Gouge" />
+  <ul class="project-list" id="projects-list-wrapper">
 
-		<!-- Search engine verifications -->
-		<meta
-			name="google-site-verification"
-			content="cHM06kOPkeQo_gpwZE-G54r4vt-2cQNcADvguFM9TY4"
-		/>
-		<meta name="msvalidate.01" content="0C96BB93AED36BAD55E643B5BA0BEB54" />
-		<meta
-			name="62bd4481a59b4009b9b96264df0178cd"
-			content="310ff8f1ad4443159b060b6fba9a7141"
-		/>
+      <li class="project-row" data-tags="[&quot;ai training&quot;,&quot;experiment tracking&quot;,&quot;live control&quot;,&quot;python&quot;,&quot;pytorch&quot;]" data-keywords="" data-chronology="3">
+        <div>
+          <h3><a href="/projects/LaunchHelm.html">LaunchHelm</a></h3>
+          <p>I founded LaunchHelm so researchers can track model training, request changes during a run, and see when those changes take effect.</p>
+          <div class="metadata">
 
-		<!-- Structured data for rich results / Knowledge Panel -->
-		<script type="application/ld+json">
-			{
-				"@context": "https://schema.org",
-				"@graph": [
-					{
-						"@type": "Person",
-						"@id": "https://hudsongouge.com/#person",
-						"name": "Hudson Gouge",
-						"givenName": "Hudson",
-						"familyName": "Gouge",
-						"url": "https://hudsongouge.com/",
-						"image": "https://hudsongouge.com/static/Media/images/photos/headshot.png",
-						"jobTitle": "AI Engineer",
-						"description": "AI Engineer and Full-Stack Developer. Trains large language models, builds agentic systems, and ships production AI infrastructure. Founder of Projxon AI. Programming since age 10.",
-						"worksFor": {
-							"@type": "Organization",
-							"name": "Projxon AI",
-							"url": "https://projxon.ai"
-						},
-						"alumniOf": {
-							"@type": "CollegeOrUniversity",
-							"name": "Tusculum University",
-							"url": "https://home.tusculum.edu/"
-						},
-						"address": {
-							"@type": "PostalAddress",
-							"addressLocality": "Greeneville",
-							"addressRegion": "TN",
-							"addressCountry": "US"
-						},
-						"email": "mailto:hudson.gouge@icloud.com",
-						"telephone": "+1-423-691-2822",
-						"knowsAbout": [
-							"Artificial Intelligence",
-							"Large Language Models",
-							"Machine Learning",
-							"Agentic Systems",
-							"Training Data Curation",
-							"Model Training and Fine-tuning",
-							"Full-Stack Software Development",
-							"Web Development"
-						],
-						"sameAs": [
-							"https://github.com/hg0428",
-							"https://www.linkedin.com/in/hudson-gouge-24a843244/",
-							"https://x.com/HudsonGouge",
-							"https://www.youtube.com/channel/UCdTw7k9oLv6mlGuvq6UpJvA",
-							"https://huggingface.co/hudsongouge",
-							"https://replit.com/@hg0428"
-						]
-					},
-					{
-						"@type": "WebSite",
-						"@id": "https://hudsongouge.com/#website",
-						"url": "https://hudsongouge.com/",
-						"name": "Hudson Gouge",
-						"description": "Personal site of Hudson Gouge — AI Engineer, Full-Stack Developer, and founder of Projxon AI.",
-						"inLanguage": "en-US",
-						"publisher": { "@id": "https://hudsongouge.com/#person" },
-						"author": { "@id": "https://hudsongouge.com/#person" }
-					}
-				]
-			}
-		</script>
-	</head>
+            <span>AI training</span><span>Experiment tracking</span><span>Live control</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/LaunchHelm.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
 
-	<body>
-		<nav
-			aria-labelledby="primary-navigation"
-			class="horizontal-full"
-			id="topbar"
-		>
-			<a class="invisilink title-text" href="/">Hudson Gouge</a>
-			<menu class="compressed large-screen-only">
-				<a class="invisilink" href="/">Home</a>
-				<a class="invisilink" href="/#about">About</a>
-				<a class="invisilink" href="/#projects">Projects</a>
-			</menu>
-			<button
-				class="nav-toggle small-screen-only"
-				type="button"
-				aria-expanded="false"
-				aria-controls="mobile-nav"
-				aria-label="Open menu"
-			>
-				<span class="nav-toggle-bars" aria-hidden="true"
-					><span></span><span></span><span></span
-				></span>
-			</button>
-		</nav>
-		<div class="nav-backdrop small-screen-only" aria-hidden="true"></div>
-		<nav
-			class="nav-drawer small-screen-only"
-			id="mobile-nav"
-			aria-label="Mobile"
-		>
-			<a class="invisilink" href="/">Home</a>
-			<a class="invisilink" href="/#about">About</a>
-			<a class="invisilink" href="/#projects">Projects</a>
-		</nav>
-		<div id="projects" class="main-section">
-			<h1>Projects</h1>
-			<div class="archive-controls">
-				<label class="archive-search-label" for="archive-search"
-					>Search the archive</label
-				>
-				<div class="archive-toolbar">
-					<div class="archive-field">
-						<input
-							id="archive-search"
-							class="archive-search-input"
-							type="search"
-							placeholder="Search by title, description, or tag"
-							autocomplete="off"
-							spellcheck="false"
-							enterkeyhint="search"
-							aria-controls="projects-list-wrapper"
-						/>
-					</div>
-					<div class="archive-field archive-sort-field">
-						<label class="archive-sort-label" for="archive-sort">Sort</label>
-						<select
-							id="archive-sort"
-							class="archive-sort-select"
-							aria-controls="projects-list-wrapper"
-						>
-							<option value="relevance">Relevance</option>
-							<option value="newest">Newest</option>
-							<option value="oldest">Oldest</option>
-							<option value="title-asc">Title A-Z</option>
-							<option value="title-desc">Title Z-A</option>
-						</select>
-					</div>
-				</div>
-				<p
-					id="archive-search-summary"
-					class="archive-search-summary"
-					aria-live="polite"
-				>
-					Showing all 66 projects
-				</p>
-				<p id="archive-empty-state" class="archive-empty-state badge" hidden>
-					No projects matched that search. Try a different title, keyword, or
-					tag.
-				</p>
-			</div>
-			<div id="projects-list-wrapper" class="card-display">
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="python library symbolic math cas calculus latex ai training procedural generation localization pypi open source"
-					onclick="window.location.href='/projects/Expressionizer.html'"
-				>
-					
-					<a
-						href="/projects/Expressionizer.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>Expressionizer</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">17</span>
-					</div>
-					  
-					<p class="project-description">A Python library for symbolic math expression building, simplification, and step-by-step evaluation. Renders explanations in plain text and LaTeX, supports derivatives, integrals, and multivariate calculus, and ships with localization packs for 7 languages. I primarily use it to procedurally generate math training data with full solution traces.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="ai llm pytorch transformer differential attention byte-level pretraining ai training rtx 5090 from scratch"
-					onclick="window.location.href='/projects/DAT-Byte-Small.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/dat_byte_banner_highres.png" />
-					
-					<a
-						href="/projects/DAT-Byte-Small.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>DAT-Byte-Small</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">17</span>
-					</div>
-					  
-					<p class="project-description">A 200M-parameter byte-level Differential Attention Transformer I trained from scratch on an RTX 5090. Decoder-only, 28 layers, 768 hidden, RoPE, pre-LN, and a 259-token byte-level vocabulary. Trained on Gutenberg English, OpenDiscord, and public-domain Bible translations for 31,200 steps across an estimated 5–10B tokens.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="ai llm benchmark evaluation robustness mmlu dataset hugging face"
-					onclick="window.location.href='/projects/MMLU-NGRAM.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/mmlu-ngram-benchmarks-chart.png" />
-					
-					<a
-						href="/projects/MMLU-NGRAM.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>MMLU-NGRAM</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">17</span>
-					</div>
-					  
-					<p class="project-description">A robustness benchmark I built and published that rewrites MMLU questions into character n-grams (n=1 to n=4) to test how well LLMs read unconventional, hard-to-parse inputs. Benchmarked Grok-3-mini, GPT-4.1, Gemini 2.5 Flash, Qwen3-235B, and others. Grok-3-mini led with 87%+ across all n; most models dropped 20–30 points from the original.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="c++ image format compression file format systems binary format open source"
-					onclick="window.location.href='/projects/SCIFF-v3.html'"
-				>
-					
-					<a
-						href="/projects/SCIFF-v3.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>SCIFF v3</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">17</span>
-					</div>
-					  
-					<p class="project-description">A ground-up C++ rewrite of my Super Compact Image File Format, descended from the same core ideas as v1 and v2. Dramatically faster than the earlier Python versions, with compression that's competitive with PNG and JPEG across nearly all image types — usually matching or exceeding both, though it doesn't reach the levels of modern formats like WebP or AVIF.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="ai llm pytorch llama transformer pretraining ai training from scratch gqa"
-					onclick="window.location.href='/projects/TinyBookyLLM.html'"
-				>
-					
-					<a
-						href="/projects/TinyBookyLLM.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>TinyBookyLLM</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">17</span>
-					</div>
-					  
-					<p class="project-description">A 65M-parameter Llama-3-style LLM I trained on my laptop in about 30 minutes on ~32M tokens of Gutenberg English. 9 layers, 640 hidden, 8 Q / 2 KV heads (GQA), RoPE, 16k BPE tokenizer. It writes surprisingly coherent Victorian-sounding prose for a model this small.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="ai dataset llm training data discord chatml hugging face"
-					onclick="window.location.href='/projects/OpenDiscord.html'"
-				>
-					
-					<a
-						href="/projects/OpenDiscord.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>OpenDiscord</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">16</span>
-					</div>
-					  
-					<p class="project-description">A public dataset of content extracted from many Discord servers, ~322MB, formatted in ChatML with usernames as speaker roles. Designed for training LLMs on natural multi-party dialogue. Used as a core training source for my DAT-Byte model family.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="python PyQt6 app accountability"
-					onclick="window.location.href='/projects/Time-Accountability.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/accountability.jpeg" />
-					
-					<a
-						href="/projects/Time-Accountability.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>Time Accountability</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">16</span>
-					</div>
-					  
-					<p class="project-description">An application that lets you log your activities hour by hour, along with daily notes, and summaries. It also has an AI analyzation system powered by Ollama. This is unfinished and just a prototype for now. Built on WindSurf in collaboration with Claude and Gemini AI.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="ts scss css html nunjucks design web design website"
-					onclick="window.location.href='/projects/Copper-Scroll-Project-Website.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/csp.png" />
-					
-					<a
-						href="/projects/Copper-Scroll-Project-Website.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>Copper Scroll Project Website</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">16</span>
-					</div>
-					  
-					<p class="project-description">The Copper Scroll Project is a group determined to recover the items of the Copper Scroll and return them to the nation of Israel. Among these are many treasure of ancient Israel. I built this website using a modular article system, SCSS, TypeScript, and HTML with nunjucks templating.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="ai llm pytorch transformer transformers pretraining ai training training"
-					onclick="window.location.href='/projects/Chatter-70M.html'"
-				>
-					
-					<a
-						href="/projects/Chatter-70M.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>Chatter 70M</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">16</span>
-					</div>
-					  
-					<p class="project-description">A 70M parameter LLM I pre-trained from scratch on my laptop following a Llama-3 architecture and using a Llama-2 tokenizer. It was trained on 705.8mb of uncompressed text data from Discord and other sources. The model generalized and is able to chat like a random person on Discord. But it is very very dumb.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="web app html css js ts bun.js bun falcon jwt login cool security system security cyber security"
-					onclick="window.location.href='/projects/HOSS.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/hoss-create-org.jpeg" />
-					
-					<a
-						href="/projects/HOSS.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>HOSS</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">16</span>
-					</div>
-					 
-					<div class="card-lines">
-						Lines of Code: <span class="lines">14,888</span>
-					</div>
-					 
-					<p class="project-description">Holistic Online Security Scanner Minimum Viable Product. I built this for Fortis Cyber Defense. Enterprise-grade security scanning and automation platform for comprehensive infrastructure protection. It includes...</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="ai article politics regulation artificial intelligence"
-					onclick="window.location.href='/projects/The-Trial-of-Freedom:-AI-Regulation.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/trial-of-freedom.png" />
-					
-					<a
-						href="/projects/The-Trial-of-Freedom:-AI-Regulation.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>The Trial of Freedom: AI Regulation</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">16</span>
-					</div>
-					  
-					<p class="project-description">An article I wrote on the regulation of Artificial Intelligence.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="web app html css js python flask ai local-ai LLM math"
-					onclick="window.location.href='/projects/LLM-Probability-Visualizer.html'"
-				>
-					
-					<iframe
-						class="card-main-image"
-						height="250"
-						src="https://www.youtube.com/embed/3JiXz7yYgUE?si=EQW_gAUNI398t-51"
-						title="YouTube video player"
-						frameborder="0"
-						allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-						allowfullscreen
-					></iframe>
-					
-					<a
-						href="/projects/LLM-Probability-Visualizer.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>LLM Probability Visualizer</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">16</span>
-					</div>
-					 
-					<div class="card-lines">
-						Lines of Code: <span class="lines">about 2,000</span>
-					</div>
-					 
-					<p class="project-description">A system allowing you to visualize how LLMs really work on the inside, seeing the probability of each token generated. The system also includes custom implementations of various sampling systems, including DRY, XTC, temperature, and many many more.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="website html css js typescript nunjucks scss"
-					onclick="window.location.href='/projects/Emerge-Gen-Z.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/emerge-gen-z.png" />
-					
-					<a
-						href="/projects/Emerge-Gen-Z.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>Emerge-Gen-Z</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">16</span>
-					</div>
-					 
-					<div class="card-lines">
-						Lines of Code: <span class="lines">about 900</span>
-					</div>
-					 
-					<p class="project-description">Website for a Christian retreat for Gen Z. Built with Nunjucks, SCSS, and TypeScript. Bundled with Webpack. Hosted on Vercel.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="website html css js typescript nunjucks scss bun.js fastify passkeys authentication post quantum cryptography http/2.0"
-					onclick="window.location.href='/projects/Writing-In-Color.html'"
-				>
-					
-					<iframe
-						class="card-main-image"
-						height="250"
-						src="https://www.youtube.com/embed/hegBuuvEIN8?si=pk-Qs5PBeFmIQMoZ"
-						title="YouTube video player"
-						frameborder="0"
-						allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-						allowfullscreen
-					></iframe>
-					
-					<a
-						href="/projects/Writing-In-Color.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>Writing In Color</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">16</span>
-					</div>
-					 
-					<div class="card-lines">
-						Lines of Code: <span class="lines">about 9,000</span>
-					</div>
-					 
-					<p class="project-description">Complete with a website builder, a secure authentication system, HTTP/2.0, Post Quantum Cryptography, Passkey Support, and more. I worked on the backend and the website builder system, including animations (which are very nice). I did not work on the main page design.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="ai python local-ai ollama openai LLM LLMs"
-					onclick="window.location.href='/projects/MAR-PS.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/mar-ps-img1.png" />
-					
-					<a
-						href="/projects/MAR-PS.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>MAR-PS</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">16</span>
-					</div>
-					 
-					<div class="card-lines">
-						Lines of Code: <span class="lines">about 900</span>
-					</div>
-					 
-					<p class="project-description">Multi-Agent Reasoning Problem Solver. A Python library where you can make teams of AIs that work together.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="aardvark aardvark programming language adk self-hosted programming language language"
-					onclick="window.location.href='/projects/Aardvark-1.0-Compiler.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/Aardvark-1.png" />
-					
-					<a
-						href="/projects/Aardvark-1.0-Compiler.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>Aardvark 1.0 Compiler</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">14-16</span>
-					</div>
-					 
-					<div class="card-lines">
-						Lines of Code: <span class="lines">about 4,000</span>
-					</div>
-					 
-					<p class="project-description">This is a programming language I worked on with the rest of the 5-member Aardvark development team. The compiler is unfinished and is still being worked on. This is an active project.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="html css javascript aardvark docs documentation blog articles"
-					onclick="window.location.href='/projects/Aardvark-1.0-Documentation,-Specifications,-and-Articles.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/Aardvark-docs-1.png" />
-					
-					<a
-						href="/projects/Aardvark-1.0-Documentation,-Specifications,-and-Articles.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>Aardvark 1.0 Documentation, Specifications, and Articles</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">14-16</span>
-					</div>
-					  
-					<p class="project-description">This website includes documentation, specifications, many tutorials and articles, style guides, syntax guides, and so much more. I wrote most of it, but the actual syntax was agreed upon and designed by the Aardvark development team.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="python aardvark aardvark programming language adk interpreter programming language language"
-					onclick="window.location.href='/projects/Aardvark-1.0-Interpretter.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/Aardvark-1.png" />
-					
-					<a
-						href="/projects/Aardvark-1.0-Interpretter.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>Aardvark 1.0 Interpretter</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">14-16</span>
-					</div>
-					 
-					<div class="card-lines">
-						Lines of Code: <span class="lines">about 4,600</span>
-					</div>
-					 
-					<p class="project-description">This is a programming language I worked on with the rest of the Aardvark development team. The interpretter is done and fully functional.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="html css js bun.js profile portfolio projects"
-					onclick="window.location.href='/projects/New-Profile-Page.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/new-profile-page.jpeg" />
-					
-					<a
-						href="/projects/New-Profile-Page.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>New Profile Page</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">15-16</span>
-					</div>
-					  
-					<p class="project-description">This very website right here.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="html css js acts learnworlds website education pwa web app courses learn"
-					onclick="window.location.href='/projects/A.C.T.S.-Biblical-Training-Center-Website.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/acts-lesson-cards.jpeg" />
-					
-					<a
-						href="/projects/A.C.T.S.-Biblical-Training-Center-Website.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>A.C.T.S. Biblical Training Center Website</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">15</span>
-					</div>
-					  
-					<p class="project-description">I was on the team that made this. I did the course and lessons cards, and the Install PWA prompt myself, but for the rest I used a combination of HTML/CSS/JS and the website builder.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="html js javascript css python django pgp encryption login chat messenger messaging messaging app messaging application"
-					onclick="window.location.href='/projects/EncryptoChat.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/encryptochat.png" />
-					
-					<a
-						href="/projects/EncryptoChat.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>EncryptoChat</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">15</span>
-					</div>
-					 
-					<div class="card-lines">
-						Lines of Code: <span class="lines">about 3,000</span>
-					</div>
-					 
-					<p class="project-description">This messaging application uses PGP encryption on every message. Your keys are not stored on server, but are instead stored locally inside of a password-locked encrypted localstorage... Click to view more information including video tour.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="python encryption hash hashing xor encryption cyber security cybersecurity security cyber security system"
-					onclick="window.location.href='/projects/Projxon-Cyber-Security-System.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/pcss.png" />
-					
-					<a
-						href="/projects/Projxon-Cyber-Security-System.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>Projxon Cyber Security System</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">14-15</span>
-					</div>
-					  
-					<p class="project-description">This Python library includes functions for xor based encryption as well as a somewhat decent custom hash function...</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="html js css python django bootstrap social network social media"
-					onclick="window.location.href='/projects/Social-Network---CS50W-Project-4.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/network.png" />
-					
-					<a
-						href="/projects/Social-Network---CS50W-Project-4.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>Social Network - CS50W Project 4</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">15</span>
-					</div>
-					  
-					<p class="project-description">This was a project for CS50W from Harvard. There was a 5 minuite max on the submission video.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="html js css python django bootstrap email"
-					onclick="window.location.href='/projects/Mail---CS50W-Project-3.html'"
-				>
-					
-					<iframe
-						class="card-main-image"
-						height="250"
-						src="https://www.youtube.com/embed/SoaYbhpEDgE?si=bUSLFTxAsPSOUynu"
-						title="YouTube video player"
-						frameborder="0"
-						allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-						allowfullscreen
-					></iframe>
-					
-					<a
-						href="/projects/Mail---CS50W-Project-3.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>Mail - CS50W Project 3</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">15</span>
-					</div>
-					  
-					<p class="project-description">This was a project for CS50W. Afterwards, I found the reason the purple line wasn't working is because I forgot the semicolon and end quote. Such a silly mistake.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="html js css python django bootstrap commerce"
-					onclick="window.location.href='/projects/Commerce---CS50W-Project-2.html'"
-				>
-					
-					<iframe
-						class="card-main-image"
-						height="250"
-						src="https://www.youtube.com/embed/bKkmKkyKVtw?si=I_3f6Ux1JV1IFFXv"
-						title="YouTube video player"
-						frameborder="0"
-						allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-						allowfullscreen
-					></iframe>
-					
-					<a
-						href="/projects/Commerce---CS50W-Project-2.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>Commerce - CS50W Project 2</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">15</span>
-					</div>
-					  
-					<p class="project-description">This was a project for CS50W.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="html js css python django wiki"
-					onclick="window.location.href='/projects/Wiki---CS50W-Project-1.html'"
-				>
-					
-					<iframe
-						class="card-main-image"
-						height="250"
-						src="https://www.youtube.com/embed/KVfx_NpbsBk?si=ssj5KemIyddkDNWu"
-						title="YouTube video player"
-						frameborder="0"
-						allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-						allowfullscreen
-					></iframe>
-					
-					<a
-						href="/projects/Wiki---CS50W-Project-1.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>Wiki - CS50W Project 1</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">15</span>
-					</div>
-					  
-					<p class="project-description">This was a project for CS50W. It uses my own custom markdown parser.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="html js css python django wiki"
-					onclick="window.location.href='/projects/Search---CS50W-Project-0.html'"
-				>
-					
-					<iframe
-						class="card-main-image"
-						height="250"
-						src="https://www.youtube.com/embed/5JZGUomKd_s?si=1pIx-M5d-RrBi1Hn"
-						title="YouTube video player"
-						frameborder="0"
-						allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-						allowfullscreen
-					></iframe>
-					
-					<a
-						href="/projects/Search---CS50W-Project-0.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>Search - CS50W Project 0</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">15</span>
-					</div>
-					  
-					<p class="project-description">This was a project for CS50W.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="ai numpy python math llm matrix multiplication custom"
-					onclick="window.location.href='/projects/ProAI.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/ProAI-1.jpg" />
-					
-					<a
-						href="/projects/ProAI.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>ProAI</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">15</span>
-					</div>
-					  
-					<p class="project-description">A completely custom (but slow) LLM text prediction library. Developed and trained locally on an iPad Pro. Built with NumPy.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="html css adk adkcode aardvark aardvark programming language code editor javascript node.js express.js"
-					onclick="window.location.href='/projects/Adkcode.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/adkcode.png" />
-					
-					<a
-						href="/projects/Adkcode.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>Adkcode</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">13-15</span>
-					</div>
-					  
-					<p class="project-description">A project I worked on with the rest of the Aardvark development team. It is a code editor built for the Aardvark Programming language.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="html css javascript node.js tricky game socket.io express.js canvas-game spelling-game tricky really 2 tricky really 2 game"
-					onclick="window.location.href='/projects/Tricky-Really-2.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/tricky-really-2.png" />
-					
-					<a
-						href="/projects/Tricky-Really-2.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>Tricky Really 2</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">13-15</span>
-					</div>
-					  
-					<p class="project-description">This game is the second version of the game that won honorable mention in the Replit Kajam competition. You can see the original version below. This version was updated to include new levels, profiles, stats, a better leaderboard system, and more.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="html css javascript python flask json learning education academic"
-					onclick="window.location.href='/projects/Academicool.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/academicool.png" />
-					
-					<a
-						href="/projects/Academicool.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>Academicool</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">15</span>
-					</div>
-					  
-					<p class="project-description">Made for the Capstone project of the National Youth Leadership Forum for Engineering. It was a team project. I made the app, someone else made the name and logo, another made the slideshow, and another made a cad model of a van.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="python numpy ai"
-					onclick="window.location.href='/projects/AI-(best-version).html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/AI-image-2.png" />
-					
-					<a
-						href="/projects/AI-(best-version).html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>AI (best version)</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">14</span>
-					</div>
-					 
-					<div class="card-lines">
-						Lines of Code: <span class="lines">about 600</span>
-					</div>
-					 
-					<p class="project-description">I built an AI from scratch using numpy. I had no idea how LLMs really worked at the time, so I guessed, creating this single-layered AI that runs on a simple sigmoid function...</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="node.js html css javascript socket.io express.js chat discord chat app"
-					onclick="window.location.href='/projects/Chat.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/chat.png" />
-					
-					<a
-						href="/projects/Chat.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>Chat</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">14</span>
-					</div>
-					  
-					<p class="project-description">It's like discord, but if there was only one channel per server.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="javascript game game engine canvas html html5"
-					onclick="window.location.href='/projects/New-Game-Engine.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/new-game-engine-js-2.png" />
-					
-					<a
-						href="/projects/New-Game-Engine.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>New Game Engine</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">14</span>
-					</div>
-					  
-					<p class="project-description">This is a game engine built in Javascript using the HTML5 canvas. I made it in collaboration with @JustCoding123/@NeverUsedDC. We designed it to be easy to use and powerful.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="html css javascript python flask search search engine web crawling web scraper web scrape web scraping web crawler search the world parsing"
-					onclick="window.location.href='/projects/Search-The-World-3.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/search-the-world-3-thin.png" />
-					
-					<a
-						href="/projects/Search-The-World-3.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>Search The World 3</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">14</span>
-					</div>
-					  
-					<p class="project-description">This third iteration of the Search The World series builds upon the idea of the previous versions, but with an engine rebuilt from the ground up to be more powerful and dynamic. It can scrape images and even rich results... Click for more details.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="javascript html css node.js website UI design multilingual"
-					onclick="window.location.href='/projects/Sticky-Art.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/sticky-art.png" />
-					
-					<a
-						href="/projects/Sticky-Art.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>Sticky Art</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">14</span>
-					</div>
-					  
-					<p class="project-description">A website I made for a business class where we made stickers.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="javascript html canvas canvas 2d game video game game game development kajam spicy"
-					onclick="window.location.href='/projects/Never-Too-Spicy.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/never-too-spicy.png" />
-					
-					<a
-						href="/projects/Never-Too-Spicy.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>Never Too Spicy</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">14</span>
-					</div>
-					  
-					<p class="project-description">A game I made for the #MadeWithReplit game competition. My game didn't win, but it did have the most upvotes. It was quite buggy. It was a team competition, yet I was working alone, but still did pretty decently.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="html javascript pong game game development"
-					onclick="window.location.href='/projects/Just-a-Pong.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/just-a-pong.png" />
-					
-					<a
-						href="/projects/Just-a-Pong.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>Just a Pong</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">14</span>
-					</div>
-					  
-					<p class="project-description">A classic Pong game, but with a twist! You can stretch!</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="html css javascript canvas-game html5-canvas canvas 3d"
-					onclick="window.location.href='/projects/3D-Rain-effect.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/3d-rain.png" />
-					
-					<a
-						href="/projects/3D-Rain-effect.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>3D Rain effect</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">13</span>
-					</div>
-					  
-					<p class="project-description">It's a 3d rain effect! My best attempt at the time, although I did eventually create something way better.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="python image format compression file format bitarray pillow"
-					onclick="window.location.href='/projects/SCIFF-V2.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/sciff-v2.png" />
-					
-					<a
-						href="/projects/SCIFF-V2.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>SCIFF V2</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">13</span>
-					</div>
-					  
-					<p class="project-description">Super Compact Image File Format. It's ranges from 55x larger than JPEG and PNG to 7x smaller for some images. It supports metadata too. Like other file formats, it stores compacted binary code for an image in a file that can then be read to view the image.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="html css javascript game"
-					onclick="window.location.href='/projects/Counter-Game.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/counter-game.png" />
-					
-					<a
-						href="/projects/Counter-Game.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>Counter Game</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">13</span>
-					</div>
-					  
-					<p class="project-description">I honestly don't even know why I made this.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="html css javascript node.js tricky game socket.io express.js canvas-game spelling-game tricky really"
-					onclick="window.location.href='/projects/Tricky-Really.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/tricky-really-1.png" />
-					
-					<a
-						href="/projects/Tricky-Really.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>Tricky Really</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">13</span>
-					</div>
-					  
-					<p class="project-description">This game won honorable mention in the #MadeWithReplit competition. It's a game of tricks, riddles, and puzzles.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="aardvark aardvark programming language adk interpretter programming language language website docs html css javascript js"
-					onclick="window.location.href='/projects/AdkVM-Aardvark-docs.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/adkvm-docs.png" />
-					
-					<a
-						href="/projects/AdkVM-Aardvark-docs.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>AdkVM Aardvark docs</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">12</span>
-					</div>
-					  
-					<p class="project-description">The docs for AdkVM Aardvark.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="aardvark aardvark programming language adk c++ programming language language"
-					onclick="window.location.href='/projects/AdkVM---Aardvark-bytecode-compiler.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/adkvm-1.png" />
-					
-					<a
-						href="/projects/AdkVM---Aardvark-bytecode-compiler.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>AdkVM - Aardvark bytecode compiler</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">13</span>
-					</div>
-					  
-					<p class="project-description">@Theboys619 actually made most of it. I helped a lot at the end though. This project was abandoned because @Theboys619 became unresponsive and left the team, and the rest of us couldn't navigate the codebase without him. Click for more info.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="python html css flask ideas nlp"
-					onclick="window.location.href='/projects/Idea-Generator-V2.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/idea-gen-2-one.png" />
-					
-					<a
-						href="/projects/Idea-Generator-V2.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>Idea Generator V2</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">13</span>
-					</div>
-					  
-					<p class="project-description">An idea generator that I also made a YouTube tutorial for.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="html css javascript canvas-game canvas 2d game game engine game development"
-					onclick="window.location.href='/projects/2D-DOM-JS-Game-Engine.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/game-engine.jpeg" />
-					
-					<a
-						href="/projects/2D-DOM-JS-Game-Engine.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>2D DOM JS Game Engine</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">13</span>
-					</div>
-					  
-					<p class="project-description">A powerful JS game engine that runs on using DOM elements instead of the canvas. It makes a lot of stuff easier because it supports CSS.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="html css javascript canvas-game canvas 2d game game engine game development socket.io express.js node.js"
-					onclick="window.location.href='/projects/Socket.io-Test.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/socketio.jpeg" />
-					
-					<a
-						href="/projects/Socket.io-Test.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>Socket.io Test</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">13</span>
-					</div>
-					  
-					<p class="project-description">Uses Express.js and Socket.io to create a basic 2d online multiplayer game. </p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="python animation console terminal fib fibonacci"
-					onclick="window.location.href='/projects/Fun-Console-Animation.html'"
-				>
-					
-					<iframe
-						class="card-main-image"
-						height="250"
-						src="https://www.youtube.com/embed/BHg1wJWQkDk?si=A4Kn2feMcBlLVDQJ"
-						title="YouTube video player"
-						frameborder="0"
-						allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-						allowfullscreen
-					></iframe>
-					
-					<a
-						href="/projects/Fun-Console-Animation.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>Fun Console Animation</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">13</span>
-					</div>
-					  
-					<p class="project-description">A simple, fun animation with the fibonacci sequence. I made this after discovering that every 5 Fibonacci numbers, the number of digits goes up by 1. Its just a simple 5 minute project.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="html css javascript game"
-					onclick="window.location.href='/projects/CSS-Library.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/css-library.png" />
-					
-					<a
-						href="/projects/CSS-Library.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>CSS Library</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">13</span>
-					</div>
-					  
-					<p class="project-description">It's... well... a CSS Library. I can't really describe it much more than the name. It's just whatever CSS I thought I would like to use, so I put it into a library. I did use it for a bunch of my projects.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="python login google-auth google-oauth2 encryption login signin signup projxon projxon login css html javascript"
-					onclick="window.location.href='/projects/Projxon-Login.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/projxon-login-2.png" />
-					
-					<a
-						href="/projects/Projxon-Login.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>Projxon Login</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">12-13</span>
-					</div>
-					 
-					<div class="card-lines">
-						Lines of Code: <span class="lines">About 1,200</span>
-					</div>
-					 
-					<p class="project-description">Even your user name is encrypted here! Once you login, you can connect your google or replit account to it.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="html css javascript python flask search search engine web crawling web scraper web scrape web scraping web crawler search the world parsing"
-					onclick="window.location.href='/projects/Search-The-World-2.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/search-the-world-2.jpeg" />
-					
-					<a
-						href="/projects/Search-The-World-2.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>Search The World 2</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">12-13</span>
-					</div>
-					  
-					<p class="project-description">Search The World 2 was a well-styled and pretty decent search engine that I built. It even has an API.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="html css python http http/1 http/1.1 protocol standard"
-					onclick="window.location.href='/projects/CSISP-Website.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/CSISP.png" />
-					
-					<a
-						href="/projects/CSISP-Website.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>CSISP Website</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">12</span>
-					</div>
-					  
-					<p class="project-description">This is a website explaining the syntax and implementation of CSISP, or the Client-Server Information Share Protocol. It is a HTTP replacement I came up with.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="html python http http/1 http/1.1 server"
-					onclick="window.location.href='/projects/Webr.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/webr.png" />
-					
-					<a
-						href="/projects/Webr.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>Webr</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">12</span>
-					</div>
-					  
-					<p class="project-description">This is a Python library for servers with no external dependancies! It's very similar to Flask, but slightly more low level. I never finished it, and I never published it, but it taught me how to build HTTP servers from scratch with only sockets.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="html css javascript python flask profile portfolio"
-					onclick="window.location.href='/projects/My-Original-Profile-Page.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/my-original-profile-page.jpeg" />
-					
-					<a
-						href="/projects/My-Original-Profile-Page.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>My Original Profile Page</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">12</span>
-					</div>
-					  
-					<p class="project-description"></p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="discord bot python"
-					onclick="window.location.href='/projects/AmazingActiveProgrammingBot.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/amazingactiveprogrammingbot.jpeg" />
-					
-					<a
-						href="/projects/AmazingActiveProgrammingBot.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>AmazingActiveProgrammingBot</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">12</span>
-					</div>
-					  
-					<p class="project-description">A Discord Bot that was very popular for a while. When Replit made a bunch of changes, the bot went down, and has not been running consistently since.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="html css javascript python flask search search engine web crawling web scraper web scrape web scraping web crawler search the world parsing"
-					onclick="window.location.href='/projects/Search-The-World-1.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/search-the-world-1.jpeg" />
-					
-					<a
-						href="/projects/Search-The-World-1.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>Search The World 1</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">12</span>
-					</div>
-					  
-					<p class="project-description"></p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="html python flask ideas nlp"
-					onclick="window.location.href='/projects/Idea-Generator-V1.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/idea-gen-1-one.png" />
-					
-					<a
-						href="/projects/Idea-Generator-V1.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>Idea Generator V1</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">12</span>
-					</div>
-					  
-					<p class="project-description"></p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="python nlp nltk chatbot"
-					onclick="window.location.href='/projects/Smartbot.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/smartbot.png" />
-					
-					<a
-						href="/projects/Smartbot.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>Smartbot</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">12</span>
-					</div>
-					  
-					<p class="project-description">Uses NLP to create a chatbot. Pretty simple. No generative AI, just pre-defined patterns. Used Python's nltk library.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="aardvark aardvark programming language adk interpretter programming language language website docs readthedocs"
-					onclick="window.location.href='/projects/Original-Aardvark-docs.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/original-aardvark-docs.png" />
-					
-					<a
-						href="/projects/Original-Aardvark-docs.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>Original Aardvark docs</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">12</span>
-					</div>
-					  
-					<p class="project-description">The docs for the original Aardvark.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="aardvark aardvark programming language adk interpretter programming language language package manager ape website html css js javascript"
-					onclick="window.location.href='/projects/Aardvark-website.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/aardvark-website.png" />
-					
-					<a
-						href="/projects/Aardvark-website.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>Aardvark website</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">12</span>
-					</div>
-					  
-					<p class="project-description">This website has barely been updated since it was created. It hosts the original APE (a package manager for Aardvark), which actually still works.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="aardvark aardvark programming language adk python regex interpretter programming language language"
-					onclick="window.location.href='/projects/The-original-Aardvark:-0.7.4---0.8.7.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/original-aardvark.png" />
-					
-					<a
-						href="/projects/The-original-Aardvark:-0.7.4---0.8.7.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>The original Aardvark: 0.7.4 - 0.8.7</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">12</span>
-					</div>
-					  
-					<p class="project-description">Aardvark was born out of the Replit LangJam, a programming competition where each team built a full programming language. The winner recieved $10,000 and a spot as an official language on Replit. It was @PlasDev, @ZDev1, and I on a team against some of the most experienced coders around. We didn't win, but we started something that would never die. A project that forever strives to make programming easy and powerful, revolutionizing coding the world around. Aardvark has never died, it has always inspired the minds of programmers around the world to join the cause. Though the team has changed and shifted, our purpose never will.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="python"
-					onclick="window.location.href='/projects/Self-Reproducing-Program.html'"
-				>
-					
-					<a
-						href="/projects/Self-Reproducing-Program.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>Self-Reproducing Program</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">11</span>
-					</div>
-					  
-					<p class="project-description">Let it run, and it will eventually take up all your computer's storage space!</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="python password cracker"
-					onclick="window.location.href='/projects/Information-based-Password-Cracker.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/password-cracker.png" />
-					
-					<a
-						href="/projects/Information-based-Password-Cracker.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>Information-based Password Cracker</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">11</span>
-					</div>
-					  
-					<p class="project-description">This program has a brute force system, but also includes an "Information-based Password Cracker", which takes in user information such as name, birthday, significant number, names, or things and applies them procedurally to common password patterns.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="python cypher"
-					onclick="window.location.href='/projects/Simple-Cipher.html'"
-				>
-					
-					<a
-						href="/projects/Simple-Cipher.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>Simple Cipher</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">11</span>
-					</div>
-					  
-					<p class="project-description"></p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="python autocorrect nlp"
-					onclick="window.location.href='/projects/Python-Autocorrect.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/autocorrect.png" />
-					
-					<a
-						href="/projects/Python-Autocorrect.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>Python Autocorrect</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">11</span>
-					</div>
-					  
-					<p class="project-description">This program uses a list of english words and nltk's 'edit_distance' function to autocorrect misspelled words in user input.</p>
-					
-				</div>
-				
-				<div
-					class="card badge archive-card"
-					data-search-tags="python programming language shell"
-					onclick="window.location.href='/projects/Python-Operating-System-Version-2.1.9.html'"
-				>
-					
-					<img class="card-main-image" src="/static/Media/images/projects/PythonOS.png" />
-					
-					<a
-						href="/projects/Python-Operating-System-Version-2.1.9.html"
-						class="card-title"
-						target="_blank"
-						rel="noopener noreferrer"
-						>Python Operating System Version 2.1.9</a
-					>
-					
-					<div class="card-my-age">
-						My Age: <span class="age">11</span>
-					</div>
-					  
-					<p class="project-description">This was my very first published project that I still have. It is a very complete shell emulator, including commands and functions.</p>
-					
-				</div>
-				
-			</div>
-		</div>
-		<footer>© 2026 Hudson Gouge</footer>
-		<script src="/static/Javascript/script.js?v=5" defer></script>
-	</body>
+      <li class="project-row" data-tags="[&quot;rust&quot;,&quot;procedural generation&quot;,&quot;ai-generated prototype&quot;,&quot;planetary simulation&quot;,&quot;geology&quot;,&quot;terrain&quot;,&quot;zarr&quot;,&quot;python&quot;,&quot;numpy&quot;,&quot;discontinued&quot;]" data-keywords="" data-chronology="0">
+        <div>
+          <h3><a href="/projects/Terrain-Generation.html">Terrain Generation</a></h3>
+          <p>An unfinished, discontinued AI experiment in generating rocky planets from a seed. I asked Claude Opus 5.5 to prototype the simulation in Rust.</p>
+          <div class="metadata">
+
+            <span>Rust</span><span>Procedural generation</span><span>AI-generated prototype</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/Terrain-Generation.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;rust&quot;,&quot;wgpu&quot;,&quot;ai-generated prototype&quot;,&quot;terrain&quot;,&quot;graphics&quot;,&quot;rendering&quot;,&quot;level of detail&quot;,&quot;planetary simulation&quot;,&quot;metal&quot;,&quot;discontinued&quot;]" data-keywords="" data-chronology="1">
+        <div>
+          <h3><a href="/projects/Terrain-Renderer.html">Terrain Renderer</a></h3>
+          <p>An unfinished, discontinued AI experiment in rendering planetary terrain from orbit to ground level. AI agents implemented the Rust and wgpu prototype.</p>
+          <div class="metadata">
+
+            <span>Rust</span><span>wgpu</span><span>AI-generated prototype</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/Terrain-Renderer.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;tokenization&quot;,&quot;unicode&quot;,&quot;multilingual&quot;,&quot;python&quot;,&quot;text encoding&quot;,&quot;compression&quot;,&quot;in progress&quot;]" data-keywords="" data-chronology="2">
+        <div>
+          <h3><a href="/projects/UniversalEncoding.html">UniversalEncoding</a></h3>
+          <p>An unfinished multilingual tokenizer with a 4,096-token budget. The current prototype combines twelve codecs in a single 3,569-token vocabulary.</p>
+          <div class="metadata">
+
+            <span>Tokenization</span><span>Unicode</span><span>Multilingual</span>
+          </div>
+        </div>
+
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;personal finance&quot;,&quot;swift&quot;,&quot;swiftui&quot;,&quot;ios&quot;,&quot;ledger&quot;,&quot;sync&quot;,&quot;ai-generated&quot;]" data-keywords="" data-chronology="4">
+        <div>
+          <h3><a href="/projects/BuckSort.html">BuckSort</a></h3>
+          <p>A personal finance app I specified for managing my own money. Claude Opus 5.5 and Grok 4.7 built it to my specifications.</p>
+          <div class="metadata">
+
+            <span>Personal finance</span><span>Swift</span><span>SwiftUI</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/BuckSort.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;ai research&quot;,&quot;papers&quot;,&quot;datasets&quot;,&quot;research catalog&quot;,&quot;search&quot;,&quot;next.js&quot;,&quot;postgresql&quot;,&quot;mcp&quot;]" data-keywords="" data-chronology="5">
+        <div>
+          <h3><a href="/projects/Projxon-Explore.html">Projxon Explore</a></h3>
+          <p>My personal catalog of papers, datasets, and other good material I find while following AI research.</p>
+          <div class="metadata">
+
+            <span>AI research</span><span>Papers</span><span>Datasets</span>
+          </div>
+        </div>
+
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;ai&quot;,&quot;ai research&quot;,&quot;benchmark&quot;,&quot;evaluation&quot;,&quot;llm&quot;,&quot;model comparison&quot;,&quot;knowledge&quot;,&quot;math&quot;,&quot;hallucination&quot;,&quot;python&quot;,&quot;duckdb&quot;,&quot;next.js&quot;,&quot;typescript&quot;,&quot;d3&quot;,&quot;data visualization&quot;]" data-keywords="" data-chronology="6">
+        <div>
+          <h3><a href="/projects/ModelAxes.html">ModelAxes</a></h3>
+          <p>I built a benchmark and dashboard to compare language models on 4,205 knowledge and math questions. Models lose points for wrong answers and can admit uncertainty without penalty.</p>
+          <div class="metadata">
+
+            <span>AI</span><span>AI research</span><span>Benchmark</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/ModelAxes.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;search engine&quot;,&quot;hugging face&quot;,&quot;typescript&quot;,&quot;hybrid search&quot;,&quot;postgresql&quot;,&quot;pgvector&quot;,&quot;opensearch&quot;,&quot;datasets&quot;,&quot;ai-assisted development&quot;]" data-keywords="" data-chronology="7">
+        <div>
+          <h3><a href="/projects/HF-Search.html">HF Search</a></h3>
+          <p>A search tool I built with AI assistance for finding datasets on Hugging Face. It combines keyword matches with semantic similarity across dataset metadata and cards.</p>
+          <div class="metadata">
+
+            <span>Search engine</span><span>Hugging Face</span><span>TypeScript</span>
+          </div>
+        </div>
+
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;c++&quot;,&quot;binary format&quot;,&quot;bitarray&quot;,&quot;bitstream&quot;,&quot;library&quot;,&quot;cmake&quot;,&quot;sciff&quot;,&quot;open source&quot;]" data-keywords="" data-chronology="8">
+        <div>
+          <h3><a href="/projects/bithandler.html">bithandler</a></h3>
+          <p>A C++17 library for building, reading, and serializing sequences of bits. It supports both bit orders within a byte, including the packing used by my SCIFF image format.</p>
+          <div class="metadata">
+
+            <span>C++</span><span>Binary format</span><span>Bitarray</span>
+          </div>
+        </div>
+
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;llm&quot;,&quot;ai training&quot;,&quot;pytorch&quot;,&quot;python&quot;,&quot;transformer&quot;,&quot;pretraining&quot;,&quot;ablation study&quot;,&quot;model architecture&quot;]" data-keywords="" data-chronology="9">
+        <div>
+          <h3><a href="/projects/LLM-Engine.html">LLM Engine</a></h3>
+          <p>A private PyTorch framework for training decoder-only language models and comparing architecture and training choices under controlled conditions.</p>
+          <div class="metadata">
+
+            <span>LLM</span><span>AI training</span><span>PyTorch</span>
+          </div>
+        </div>
+
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;ai&quot;,&quot;llm&quot;,&quot;pytorch&quot;,&quot;transformer&quot;,&quot;pretraining&quot;,&quot;ai training&quot;,&quot;ai research&quot;,&quot;projxon ai&quot;,&quot;token superposition training&quot;,&quot;multi-token prediction&quot;,&quot;aurora optimizer&quot;,&quot;ablation study&quot;,&quot;from scratch&quot;,&quot;hugging face&quot;]" data-keywords="" data-chronology="10">
+        <div>
+          <h3><a href="/projects/AOMTS.html">AOMTS</a></h3>
+          <p>I trained nine 100M-parameter language models for 3,000 steps each. Combining token superposition with one extra prediction head produced the lowest validation loss.</p>
+          <div class="metadata">
+            <span>Age 18</span>
+            <span>AI</span><span>LLM</span><span>PyTorch</span>
+          </div>
+        </div>
+
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;ai&quot;,&quot;llm&quot;,&quot;pytorch&quot;,&quot;transformer&quot;,&quot;pretraining&quot;,&quot;ai training&quot;,&quot;ai research&quot;,&quot;projxon ai&quot;,&quot;conv-swiglu&quot;,&quot;swiglu&quot;,&quot;chinchilla-optimal&quot;,&quot;token superposition training&quot;,&quot;multi-token prediction&quot;,&quot;aurora optimizer&quot;,&quot;rtx 5090&quot;,&quot;from scratch&quot;,&quot;hugging face&quot;]" data-keywords="" data-chronology="11">
+        <div>
+          <h3><a href="/projects/Chinchilla-300M%3A-ConvSwiGLU-vs-SwiGLU.html">Chinchilla 300M: ConvSwiGLU vs SwiGLU</a></h3>
+          <p>I compared two feed-forward layers in otherwise identical 300M-parameter language models. ConvSwiGLU reduced validation loss by 5.6% on held-out Wikipedia text.</p>
+          <div class="metadata">
+            <span>Age 18</span>
+            <span>AI</span><span>LLM</span><span>PyTorch</span>
+          </div>
+        </div>
+
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;python&quot;,&quot;library&quot;,&quot;symbolic math&quot;,&quot;cas&quot;,&quot;calculus&quot;,&quot;latex&quot;,&quot;ai training&quot;,&quot;procedural generation&quot;,&quot;localization&quot;,&quot;pypi&quot;,&quot;open source&quot;]" data-keywords="" data-chronology="12">
+        <div>
+          <h3><a href="/projects/Expressionizer.html">Expressionizer</a></h3>
+          <p>I built a Python library that solves symbolic math problems and explains each step in plain text or LaTeX. I use it to generate training examples in seven languages.</p>
+          <div class="metadata">
+            <span>Age 17</span>
+            <span>Python</span><span>Library</span><span>Symbolic math</span>
+          </div>
+        </div>
+
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;ai&quot;,&quot;llm&quot;,&quot;pytorch&quot;,&quot;transformer&quot;,&quot;differential attention&quot;,&quot;byte-level&quot;,&quot;pretraining&quot;,&quot;ai training&quot;,&quot;rtx 5090&quot;,&quot;from scratch&quot;]" data-keywords="" data-chronology="13">
+        <div>
+          <h3><a href="/projects/DAT-Byte-Small.html">DAT-Byte-Small</a></h3>
+          <p>A 200M-parameter byte-level Differential Attention Transformer I trained from scratch on an RTX 5090. Decoder-only, 28 layers, 768 hidden, RoPE, pre-LN, and a 259-token byte-level vocabulary. Trained on Gutenberg English, OpenDiscord, and public-domain Bible translations for 31,200 steps across an estimated 5–10B tokens.</p>
+          <div class="metadata">
+            <span>Age 17</span>
+            <span>AI</span><span>LLM</span><span>PyTorch</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/DAT-Byte-Small.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;ai&quot;,&quot;llm&quot;,&quot;benchmark&quot;,&quot;evaluation&quot;,&quot;robustness&quot;,&quot;mmlu&quot;,&quot;dataset&quot;,&quot;hugging face&quot;]" data-keywords="" data-chronology="14">
+        <div>
+          <h3><a href="/projects/MMLU-NGRAM.html">MMLU-NGRAM</a></h3>
+          <p>A robustness benchmark I built and published that rewrites MMLU questions into character n-grams (n=1 to n=4) to test how well LLMs read unconventional, hard-to-parse inputs. Benchmarked Grok-3-mini, GPT-4.1, Gemini 2.5 Flash, Qwen3-235B, and others. Grok-3-mini led with 87%+ across all n; most models dropped 20–30 points from the original.</p>
+          <div class="metadata">
+            <span>Age 17</span>
+            <span>AI</span><span>LLM</span><span>Benchmark</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/MMLU-NGRAM.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;c++&quot;,&quot;image format&quot;,&quot;compression&quot;,&quot;file format&quot;,&quot;systems&quot;,&quot;binary format&quot;,&quot;open source&quot;]" data-keywords="" data-chronology="15">
+        <div>
+          <h3><a href="/projects/SCIFF-v3.html">SCIFF v3</a></h3>
+          <p>A ground-up C++ rewrite of my Super Compact Image File Format, descended from the same core ideas as v1 and v2. Dramatically faster than the earlier Python versions, with compression that&#39;s competitive with PNG and JPEG across nearly all image types — usually matching or exceeding both, though it doesn&#39;t reach the levels of modern formats like WebP or AVIF.</p>
+          <div class="metadata">
+            <span>Age 17</span>
+            <span>C++</span><span>Image format</span><span>Compression</span>
+          </div>
+        </div>
+
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;ai&quot;,&quot;llm&quot;,&quot;pytorch&quot;,&quot;llama&quot;,&quot;transformer&quot;,&quot;pretraining&quot;,&quot;ai training&quot;,&quot;from scratch&quot;,&quot;gqa&quot;]" data-keywords="" data-chronology="16">
+        <div>
+          <h3><a href="/projects/TinyBookyLLM.html">TinyBookyLLM</a></h3>
+          <p>A 65M-parameter Llama-3-style LLM I trained on my laptop in about 30 minutes on ~32M tokens of Gutenberg English. 9 layers, 640 hidden, 8 Q / 2 KV heads (GQA), RoPE, 16k BPE tokenizer. It writes surprisingly coherent Victorian-sounding prose for a model this small.</p>
+          <div class="metadata">
+            <span>Age 17</span>
+            <span>AI</span><span>LLM</span><span>PyTorch</span>
+          </div>
+        </div>
+
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;ai&quot;,&quot;dataset&quot;,&quot;llm&quot;,&quot;training data&quot;,&quot;discord&quot;,&quot;chatml&quot;,&quot;hugging face&quot;]" data-keywords="" data-chronology="17">
+        <div>
+          <h3><a href="/projects/OpenDiscord.html">OpenDiscord</a></h3>
+          <p>A public dataset of content extracted from many Discord servers, ~322MB, formatted in ChatML with usernames as speaker roles. Designed for training LLMs on natural multi-party dialogue. Used as a core training source for my DAT-Byte model family.</p>
+          <div class="metadata">
+            <span>Age 16</span>
+            <span>AI</span><span>Dataset</span><span>LLM</span>
+          </div>
+        </div>
+
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;writing&quot;,&quot;newsletter&quot;,&quot;ai research&quot;,&quot;model releases&quot;,&quot;ai policy&quot;]" data-keywords="" data-chronology="18">
+        <div>
+          <h3><a href="/projects/The-Neural-Pioneer.html">The Neural Pioneer</a></h3>
+          <p>I contribute writing on AI research and new model releases, with a focus on what engineers and teams can use in practice.</p>
+          <div class="metadata">
+
+            <span>Writing</span><span>Newsletter</span><span>AI research</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/The-Neural-Pioneer.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;bible study&quot;,&quot;flutter&quot;,&quot;dart&quot;,&quot;ios&quot;,&quot;testflight&quot;,&quot;on-device ai&quot;,&quot;interlinear&quot;,&quot;mobile app&quot;,&quot;ai-assisted development&quot;]" data-keywords="" data-chronology="19">
+        <div>
+          <h3><a href="/projects/Binah.html">Binah</a></h3>
+          <p>A Bible study app I started in fall 2025, now in beta on TestFlight. It brings interlinear reading, commentary, and on-device AI chat into the same workspace.</p>
+          <div class="metadata">
+
+            <span>Bible study</span><span>Flutter</span><span>Dart</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/Binah.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;cloudwise academy&quot;,&quot;video editing&quot;,&quot;react&quot;,&quot;typescript&quot;,&quot;fastify&quot;,&quot;gemini&quot;,&quot;elevenlabs&quot;,&quot;ffmpeg&quot;,&quot;transcription&quot;,&quot;captions&quot;]" data-keywords="" data-chronology="20">
+        <div>
+          <h3><a href="/projects/Viral-Clipper-AI.html">Viral Clipper AI</a></h3>
+          <p>I built this for Cloudwise Academy to turn longer videos into short, captioned clips that an editor can review before exporting.</p>
+          <div class="metadata">
+
+            <span>Cloudwise Academy</span><span>Video editing</span><span>React</span>
+          </div>
+        </div>
+
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;programming language&quot;,&quot;interpreter&quot;,&quot;python&quot;,&quot;lexer&quot;,&quot;parser&quot;,&quot;language design&quot;]" data-keywords="" data-chronology="21">
+        <div>
+          <h3><a href="/projects/QuickLang.html">QuickLang</a></h3>
+          <p>A programming language interpreter prototype I wrote from scratch in Python as a timed challenge, without AI.</p>
+          <div class="metadata">
+
+            <span>Programming language</span><span>Interpreter</span><span>Python</span>
+          </div>
+        </div>
+
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;python&quot;,&quot;pyqt6&quot;,&quot;app&quot;,&quot;accountability&quot;]" data-keywords="" data-chronology="22">
+        <div>
+          <h3><a href="/projects/Time-Accountability.html">Time Accountability</a></h3>
+          <p>An application that lets you log your activities hour by hour, along with daily notes, and summaries. It also has an AI analyzation system powered by Ollama. This is unfinished and just a prototype for now. Built on WindSurf in collaboration with Claude and Gemini AI.</p>
+          <div class="metadata">
+            <span>Age 16</span>
+            <span>Python</span><span>PyQt6</span><span>App</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/Time-Accountability.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;typescript&quot;,&quot;scss&quot;,&quot;css&quot;,&quot;html&quot;,&quot;nunjucks&quot;,&quot;design&quot;,&quot;web design&quot;,&quot;website&quot;]" data-keywords="ts" data-chronology="23">
+        <div>
+          <h3><a href="/projects/Copper-Scroll-Project-Website.html">Copper Scroll Project Website</a></h3>
+          <p>The Copper Scroll Project is a group determined to recover the items of the Copper Scroll and return them to the nation of Israel. Among these are many treasure of ancient Israel. I built this website using a modular article system, SCSS, TypeScript, and HTML with nunjucks templating.</p>
+          <div class="metadata">
+            <span>Age 16</span>
+            <span>TypeScript</span><span>SCSS</span><span>CSS</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/Copper-Scroll-Project-Website.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;ai&quot;,&quot;llm&quot;,&quot;pytorch&quot;,&quot;transformer&quot;,&quot;transformers&quot;,&quot;pretraining&quot;,&quot;ai training&quot;,&quot;training&quot;]" data-keywords="" data-chronology="24">
+        <div>
+          <h3><a href="/projects/Chatter-70M.html">Chatter 70M</a></h3>
+          <p>A 70M parameter LLM I pre-trained from scratch on my laptop following a Llama-3 architecture and using a Llama-2 tokenizer. It was trained on 705.8mb of uncompressed text data from Discord and other sources. The model generalized and is able to chat like a random person on Discord. But it is very very dumb.</p>
+          <div class="metadata">
+            <span>Age 16</span>
+            <span>AI</span><span>LLM</span><span>PyTorch</span>
+          </div>
+        </div>
+
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;synthetic data&quot;,&quot;procedural generation&quot;,&quot;training data&quot;,&quot;ai training&quot;,&quot;simulation&quot;,&quot;reasoning&quot;,&quot;python&quot;]" data-keywords="" data-chronology="25">
+        <div>
+          <h3><a href="/projects/Procedural-Data.html">Procedural Data</a></h3>
+          <p>A private research project for generating synthetic training examples from explicit rules and simulated events, with automatic checks for consistency.</p>
+          <div class="metadata">
+
+            <span>Synthetic data</span><span>Procedural generation</span><span>Training data</span>
+          </div>
+        </div>
+
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;web app&quot;,&quot;html&quot;,&quot;css&quot;,&quot;javascript&quot;,&quot;typescript&quot;,&quot;bun.js&quot;,&quot;bun&quot;,&quot;falcon jwt&quot;,&quot;login&quot;,&quot;cool&quot;,&quot;security system&quot;,&quot;security&quot;,&quot;cyber security&quot;]" data-keywords="js ts" data-chronology="26">
+        <div>
+          <h3><a href="/projects/HOSS.html">HOSS</a></h3>
+          <p>Holistic Online Security Scanner Minimum Viable Product. I built this for Fortis Cyber Defense. Enterprise-grade security scanning and automation platform for comprehensive infrastructure protection. It includes...</p>
+          <div class="metadata">
+            <span>Age 16</span>
+            <span>Web app</span><span>HTML</span><span>CSS</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/HOSS.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;ai&quot;,&quot;article&quot;,&quot;politics&quot;,&quot;regulation&quot;,&quot;artificial intelligence&quot;]" data-keywords="" data-chronology="27">
+        <div>
+          <h3><a href="/projects/The-Trial-of-Freedom%3A-AI-Regulation.html">The Trial of Freedom: AI Regulation</a></h3>
+          <p>An article I wrote on the regulation of Artificial Intelligence.</p>
+          <div class="metadata">
+            <span>Age 16</span>
+            <span>AI</span><span>Article</span><span>Politics</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/The-Trial-of-Freedom:-AI-Regulation.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;web app&quot;,&quot;html&quot;,&quot;css&quot;,&quot;javascript&quot;,&quot;python&quot;,&quot;flask&quot;,&quot;ai&quot;,&quot;local-ai&quot;,&quot;llm&quot;,&quot;math&quot;]" data-keywords="js" data-chronology="28">
+        <div>
+          <h3><a href="/projects/LLM-Probability-Visualizer.html">LLM Probability Visualizer</a></h3>
+          <p>A system allowing you to visualize how LLMs really work on the inside, seeing the probability of each token generated. The system also includes custom implementations of various sampling systems, including DRY, XTC, temperature, and many many more.</p>
+          <div class="metadata">
+            <span>Age 16</span>
+            <span>Web app</span><span>HTML</span><span>CSS</span>
+          </div>
+        </div>
+
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;website&quot;,&quot;html&quot;,&quot;css&quot;,&quot;javascript&quot;,&quot;typescript&quot;,&quot;nunjucks&quot;,&quot;scss&quot;]" data-keywords="js" data-chronology="29">
+        <div>
+          <h3><a href="/projects/Emerge-Gen-Z.html">Emerge-Gen-Z</a></h3>
+          <p>Website for a Christian retreat for Gen Z. Built with Nunjucks, SCSS, and TypeScript. Bundled with Webpack. Hosted on Vercel.</p>
+          <div class="metadata">
+            <span>Age 16</span>
+            <span>Website</span><span>HTML</span><span>CSS</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/Emerge-Gen-Z.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;website&quot;,&quot;html&quot;,&quot;css&quot;,&quot;javascript&quot;,&quot;typescript&quot;,&quot;nunjucks&quot;,&quot;scss&quot;,&quot;bun.js&quot;,&quot;fastify&quot;,&quot;passkeys&quot;,&quot;authentication&quot;,&quot;post quantum cryptography&quot;,&quot;http/2.0&quot;]" data-keywords="js" data-chronology="30">
+        <div>
+          <h3><a href="/projects/Writing-In-Color.html">Writing In Color</a></h3>
+          <p>Complete with a website builder, a secure authentication system, HTTP/2.0, Post Quantum Cryptography, Passkey Support, and more. I worked on the backend and the website builder system, including animations (which are very nice). I did not work on the main page design.</p>
+          <div class="metadata">
+            <span>Age 16</span>
+            <span>Website</span><span>HTML</span><span>CSS</span>
+          </div>
+        </div>
+
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;ai&quot;,&quot;python&quot;,&quot;local-ai&quot;,&quot;ollama&quot;,&quot;openai&quot;,&quot;llm&quot;,&quot;llms&quot;]" data-keywords="" data-chronology="31">
+        <div>
+          <h3><a href="/projects/MAR-PS.html">MAR-PS</a></h3>
+          <p>Multi-Agent Reasoning Problem Solver. A Python library where you can make teams of AIs that work together.</p>
+          <div class="metadata">
+            <span>Age 16</span>
+            <span>AI</span><span>Python</span><span>Local-ai</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/MAR-PS.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;aardvark&quot;,&quot;aardvark programming language&quot;,&quot;adk&quot;,&quot;self-hosted&quot;,&quot;programming language&quot;,&quot;language&quot;]" data-keywords="" data-chronology="32">
+        <div>
+          <h3><a href="/projects/Aardvark-1.0-Compiler.html">Aardvark 1.0 Compiler</a></h3>
+          <p>This is a programming language I worked on with the rest of the 5-member Aardvark development team. The compiler is unfinished and is still being worked on. This is an active project.</p>
+          <div class="metadata">
+            <span>Age 14-16</span>
+            <span>Aardvark</span><span>Aardvark programming language</span><span>ADK</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/Aardvark-1.0-Compiler.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;html&quot;,&quot;css&quot;,&quot;javascript&quot;,&quot;aardvark&quot;,&quot;docs&quot;,&quot;documentation&quot;,&quot;blog&quot;,&quot;articles&quot;]" data-keywords="" data-chronology="33">
+        <div>
+          <h3><a href="/projects/Aardvark-1.0-Documentation%2C-Specifications%2C-and-Articles.html">Aardvark 1.0 Documentation, Specifications, and Articles</a></h3>
+          <p>This website includes documentation, specifications, many tutorials and articles, style guides, syntax guides, and so much more. I wrote most of it, but the actual syntax was agreed upon and designed by the Aardvark development team.</p>
+          <div class="metadata">
+            <span>Age 14-16</span>
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/Aardvark-1.0-Documentation,-Specifications,-and-Articles.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;python&quot;,&quot;aardvark&quot;,&quot;aardvark programming language&quot;,&quot;adk&quot;,&quot;interpreter&quot;,&quot;programming language&quot;,&quot;language&quot;]" data-keywords="" data-chronology="34">
+        <div>
+          <h3><a href="/projects/Aardvark-1.0-Interpretter.html">Aardvark 1.0 Interpretter</a></h3>
+          <p>This is a programming language I worked on with the rest of the Aardvark development team. The interpretter is done and fully functional.</p>
+          <div class="metadata">
+            <span>Age 14-16</span>
+            <span>Python</span><span>Aardvark</span><span>Aardvark programming language</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/Aardvark-1.0-Interpretter.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;html&quot;,&quot;css&quot;,&quot;javascript&quot;,&quot;bun.js&quot;,&quot;profile&quot;,&quot;portfolio&quot;,&quot;projects&quot;]" data-keywords="js" data-chronology="35">
+        <div>
+          <h3><a href="/projects/New-Profile-Page.html">New Profile Page</a></h3>
+          <p>This very website right here.</p>
+          <div class="metadata">
+            <span>Age 15-16</span>
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/New-Profile-Page.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;html&quot;,&quot;css&quot;,&quot;javascript&quot;,&quot;acts&quot;,&quot;learnworlds&quot;,&quot;website&quot;,&quot;education&quot;,&quot;pwa&quot;,&quot;web app&quot;,&quot;courses&quot;,&quot;learn&quot;]" data-keywords="js" data-chronology="36">
+        <div>
+          <h3><a href="/projects/A.C.T.S.-Biblical-Training-Center-Website.html">A.C.T.S. Biblical Training Center Website</a></h3>
+          <p>I was on the team that made this. I did the course and lessons cards, and the Install PWA prompt myself, but for the rest I used a combination of HTML/CSS/JS and the website builder.</p>
+          <div class="metadata">
+            <span>Age 15</span>
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/A.C.T.S.-Biblical-Training-Center-Website.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;html&quot;,&quot;javascript&quot;,&quot;css&quot;,&quot;python&quot;,&quot;django&quot;,&quot;pgp&quot;,&quot;encryption&quot;,&quot;login&quot;,&quot;chat&quot;,&quot;messenger&quot;,&quot;messaging&quot;,&quot;messaging app&quot;,&quot;messaging application&quot;]" data-keywords="js" data-chronology="37">
+        <div>
+          <h3><a href="/projects/EncryptoChat.html">EncryptoChat</a></h3>
+          <p>This messaging application uses PGP encryption on every message. Your keys are not stored on server, but are instead stored locally inside of a password-locked encrypted localstorage... Click to view more information including video tour.</p>
+          <div class="metadata">
+            <span>Age 15</span>
+            <span>HTML</span><span>JavaScript</span><span>CSS</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/EncryptoChat.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;python&quot;,&quot;encryption&quot;,&quot;hash&quot;,&quot;hashing&quot;,&quot;xor&quot;,&quot;cyber security&quot;,&quot;cybersecurity&quot;,&quot;security&quot;,&quot;cyber&quot;,&quot;security system&quot;]" data-keywords="" data-chronology="38">
+        <div>
+          <h3><a href="/projects/Projxon-Cyber-Security-System.html">Projxon Cyber Security System</a></h3>
+          <p>This Python library includes functions for xor based encryption as well as a somewhat decent custom hash function...</p>
+          <div class="metadata">
+            <span>Age 14-15</span>
+            <span>Python</span><span>Encryption</span><span>Hash</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/Projxon-Cyber-Security-System.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;html&quot;,&quot;javascript&quot;,&quot;css&quot;,&quot;python&quot;,&quot;django&quot;,&quot;bootstrap&quot;,&quot;social network&quot;,&quot;social media&quot;]" data-keywords="js" data-chronology="39">
+        <div>
+          <h3><a href="/projects/Social-Network---CS50W-Project-4.html">Social Network - CS50W Project 4</a></h3>
+          <p>This was a project for CS50W from Harvard. There was a 5 minuite max on the submission video.</p>
+          <div class="metadata">
+            <span>Age 15</span>
+            <span>HTML</span><span>JavaScript</span><span>CSS</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/Social-Network---CS50W-Project-4.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;html&quot;,&quot;javascript&quot;,&quot;css&quot;,&quot;python&quot;,&quot;django&quot;,&quot;bootstrap&quot;,&quot;email&quot;]" data-keywords="js" data-chronology="40">
+        <div>
+          <h3><a href="/projects/Mail---CS50W-Project-3.html">Mail - CS50W Project 3</a></h3>
+          <p>This was a project for CS50W. Afterwards, I found the reason the purple line wasn&#39;t working is because I forgot the semicolon and end quote. Such a silly mistake.</p>
+          <div class="metadata">
+            <span>Age 15</span>
+            <span>HTML</span><span>JavaScript</span><span>CSS</span>
+          </div>
+        </div>
+
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;html&quot;,&quot;javascript&quot;,&quot;css&quot;,&quot;python&quot;,&quot;django&quot;,&quot;bootstrap&quot;,&quot;commerce&quot;]" data-keywords="js" data-chronology="41">
+        <div>
+          <h3><a href="/projects/Commerce---CS50W-Project-2.html">Commerce - CS50W Project 2</a></h3>
+          <p>This was a project for CS50W.</p>
+          <div class="metadata">
+            <span>Age 15</span>
+            <span>HTML</span><span>JavaScript</span><span>CSS</span>
+          </div>
+        </div>
+
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;html&quot;,&quot;javascript&quot;,&quot;css&quot;,&quot;python&quot;,&quot;django&quot;,&quot;wiki&quot;]" data-keywords="js" data-chronology="42">
+        <div>
+          <h3><a href="/projects/Wiki---CS50W-Project-1.html">Wiki - CS50W Project 1</a></h3>
+          <p>This was a project for CS50W. It uses my own custom markdown parser.</p>
+          <div class="metadata">
+            <span>Age 15</span>
+            <span>HTML</span><span>JavaScript</span><span>CSS</span>
+          </div>
+        </div>
+
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;html&quot;,&quot;javascript&quot;,&quot;css&quot;,&quot;python&quot;,&quot;django&quot;,&quot;wiki&quot;]" data-keywords="js" data-chronology="43">
+        <div>
+          <h3><a href="/projects/Search---CS50W-Project-0.html">Search - CS50W Project 0</a></h3>
+          <p>This was a project for CS50W.</p>
+          <div class="metadata">
+            <span>Age 15</span>
+            <span>HTML</span><span>JavaScript</span><span>CSS</span>
+          </div>
+        </div>
+
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;ai&quot;,&quot;numpy&quot;,&quot;python&quot;,&quot;math&quot;,&quot;llm&quot;,&quot;matrix multiplication&quot;,&quot;custom&quot;]" data-keywords="" data-chronology="44">
+        <div>
+          <h3><a href="/projects/ProAI.html">ProAI</a></h3>
+          <p>A completely custom (but slow) LLM text prediction library. Developed and trained locally on an iPad Pro. Built with NumPy.</p>
+          <div class="metadata">
+            <span>Age 15</span>
+            <span>AI</span><span>NumPy</span><span>Python</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/ProAI.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;html&quot;,&quot;css&quot;,&quot;adk&quot;,&quot;adkcode&quot;,&quot;aardvark&quot;,&quot;aardvark programming language&quot;,&quot;code editor&quot;,&quot;javascript&quot;,&quot;node.js&quot;,&quot;express.js&quot;]" data-keywords="" data-chronology="45">
+        <div>
+          <h3><a href="/projects/Adkcode.html">Adkcode</a></h3>
+          <p>A project I worked on with the rest of the Aardvark development team. It is a code editor built for the Aardvark Programming language.</p>
+          <div class="metadata">
+            <span>Age 13-15</span>
+            <span>HTML</span><span>CSS</span><span>ADK</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/Adkcode.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;html&quot;,&quot;css&quot;,&quot;javascript&quot;,&quot;node.js&quot;,&quot;tricky&quot;,&quot;game&quot;,&quot;socket.io&quot;,&quot;express.js&quot;,&quot;canvas-game&quot;,&quot;spelling-game&quot;,&quot;tricky really 2&quot;,&quot;tricky really 2 game&quot;]" data-keywords="" data-chronology="46">
+        <div>
+          <h3><a href="/projects/Tricky-Really-2.html">Tricky Really 2</a></h3>
+          <p>This game is the second version of the game that won honorable mention in the Replit Kajam competition. You can see the original version below. This version was updated to include new levels, profiles, stats, a better leaderboard system, and more.</p>
+          <div class="metadata">
+            <span>Age 13-15</span>
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/Tricky-Really-2.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;html&quot;,&quot;css&quot;,&quot;javascript&quot;,&quot;python&quot;,&quot;flask&quot;,&quot;json&quot;,&quot;learning&quot;,&quot;education&quot;,&quot;academic&quot;]" data-keywords="" data-chronology="47">
+        <div>
+          <h3><a href="/projects/Academicool.html">Academicool</a></h3>
+          <p>Made for the Capstone project of the National Youth Leadership Forum for Engineering. It was a team project. I made the app, someone else made the name and logo, another made the slideshow, and another made a cad model of a van.</p>
+          <div class="metadata">
+            <span>Age 15</span>
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/Academicool.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;python&quot;,&quot;numpy&quot;,&quot;ai&quot;]" data-keywords="" data-chronology="48">
+        <div>
+          <h3><a href="/projects/AI-(best-version).html">AI (best version)</a></h3>
+          <p>I built an AI from scratch using numpy. I had no idea how LLMs really worked at the time, so I guessed, creating this single-layered AI that runs on a simple sigmoid function...</p>
+          <div class="metadata">
+            <span>Age 14</span>
+            <span>Python</span><span>NumPy</span><span>AI</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/AI-(best-version).webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;node.js&quot;,&quot;html&quot;,&quot;css&quot;,&quot;javascript&quot;,&quot;socket.io&quot;,&quot;express.js&quot;,&quot;chat&quot;,&quot;discord&quot;,&quot;chat app&quot;]" data-keywords="" data-chronology="49">
+        <div>
+          <h3><a href="/projects/Chat.html">Chat</a></h3>
+          <p>It&#39;s like discord, but if there was only one channel per server.</p>
+          <div class="metadata">
+            <span>Age 14</span>
+            <span>Node.js</span><span>HTML</span><span>CSS</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/Chat.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;javascript&quot;,&quot;game&quot;,&quot;game engine&quot;,&quot;canvas&quot;,&quot;html&quot;,&quot;html5&quot;]" data-keywords="" data-chronology="50">
+        <div>
+          <h3><a href="/projects/New-Game-Engine.html">New Game Engine</a></h3>
+          <p>This is a game engine built in Javascript using the HTML5 canvas. I made it in collaboration with @JustCoding123/@NeverUsedDC. We designed it to be easy to use and powerful.</p>
+          <div class="metadata">
+            <span>Age 14</span>
+            <span>JavaScript</span><span>Game</span><span>Game engine</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/New-Game-Engine.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;html&quot;,&quot;css&quot;,&quot;javascript&quot;,&quot;python&quot;,&quot;flask&quot;,&quot;search&quot;,&quot;search engine&quot;,&quot;web crawling&quot;,&quot;web scraper&quot;,&quot;web scrape&quot;,&quot;web scraping&quot;,&quot;web crawler&quot;,&quot;search the world&quot;,&quot;parsing&quot;]" data-keywords="" data-chronology="51">
+        <div>
+          <h3><a href="/projects/Search-The-World-3.html">Search The World 3</a></h3>
+          <p>This third iteration of the Search The World series builds upon the idea of the previous versions, but with an engine rebuilt from the ground up to be more powerful and dynamic. It can scrape images and even rich results... Click for more details.</p>
+          <div class="metadata">
+            <span>Age 14</span>
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/Search-The-World-3.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;javascript&quot;,&quot;html&quot;,&quot;css&quot;,&quot;node.js&quot;,&quot;website&quot;,&quot;ui&quot;,&quot;design&quot;,&quot;multilingual&quot;]" data-keywords="" data-chronology="52">
+        <div>
+          <h3><a href="/projects/Sticky-Art.html">Sticky Art</a></h3>
+          <p>A website I made for a business class where we made stickers.</p>
+          <div class="metadata">
+            <span>Age 14</span>
+            <span>JavaScript</span><span>HTML</span><span>CSS</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/Sticky-Art.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;javascript&quot;,&quot;html canvas&quot;,&quot;canvas&quot;,&quot;2d game&quot;,&quot;video game&quot;,&quot;game&quot;,&quot;game development&quot;,&quot;kajam&quot;,&quot;spicy&quot;]" data-keywords="" data-chronology="53">
+        <div>
+          <h3><a href="/projects/Never-Too-Spicy.html">Never Too Spicy</a></h3>
+          <p>A game I made for the #MadeWithReplit game competition. My game didn&#39;t win, but it did have the most upvotes. It was quite buggy. It was a team competition, yet I was working alone, but still did pretty decently.</p>
+          <div class="metadata">
+            <span>Age 14</span>
+            <span>JavaScript</span><span>HTML canvas</span><span>Canvas</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/Never-Too-Spicy.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;html&quot;,&quot;javascript&quot;,&quot;pong&quot;,&quot;game&quot;,&quot;game development&quot;]" data-keywords="" data-chronology="54">
+        <div>
+          <h3><a href="/projects/Just-a-Pong.html">Just a Pong</a></h3>
+          <p>A classic Pong game, but with a twist! You can stretch!</p>
+          <div class="metadata">
+            <span>Age 14</span>
+            <span>HTML</span><span>JavaScript</span><span>Pong</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/Just-a-Pong.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;html&quot;,&quot;css&quot;,&quot;javascript&quot;,&quot;canvas-game&quot;,&quot;html5-canvas&quot;,&quot;canvas&quot;,&quot;3d&quot;]" data-keywords="" data-chronology="55">
+        <div>
+          <h3><a href="/projects/3D-Rain-effect.html">3D Rain effect</a></h3>
+          <p>It&#39;s a 3d rain effect! My best attempt at the time, although I did eventually create something way better.</p>
+          <div class="metadata">
+            <span>Age 13</span>
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/3D-Rain-effect.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;python&quot;,&quot;image format&quot;,&quot;compression&quot;,&quot;file format&quot;,&quot;bitarray&quot;,&quot;pillow&quot;]" data-keywords="" data-chronology="56">
+        <div>
+          <h3><a href="/projects/SCIFF-V2.html">SCIFF V2</a></h3>
+          <p>Super Compact Image File Format. It&#39;s ranges from 55x larger than JPEG and PNG to 7x smaller for some images. It supports metadata too. Like other file formats, it stores compacted binary code for an image in a file that can then be read to view the image.</p>
+          <div class="metadata">
+            <span>Age 13</span>
+            <span>Python</span><span>Image format</span><span>Compression</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/SCIFF-V2.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;html&quot;,&quot;css&quot;,&quot;javascript&quot;,&quot;game&quot;]" data-keywords="" data-chronology="57">
+        <div>
+          <h3><a href="/projects/Counter-Game.html">Counter Game</a></h3>
+          <p>I honestly don&#39;t even know why I made this.</p>
+          <div class="metadata">
+            <span>Age 13</span>
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/Counter-Game.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;html&quot;,&quot;css&quot;,&quot;javascript&quot;,&quot;node.js&quot;,&quot;tricky&quot;,&quot;game&quot;,&quot;socket.io&quot;,&quot;express.js&quot;,&quot;canvas-game&quot;,&quot;spelling-game&quot;,&quot;tricky really&quot;]" data-keywords="" data-chronology="58">
+        <div>
+          <h3><a href="/projects/Tricky-Really.html">Tricky Really</a></h3>
+          <p>This game won honorable mention in the #MadeWithReplit competition. It&#39;s a game of tricks, riddles, and puzzles.</p>
+          <div class="metadata">
+            <span>Age 13</span>
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/Tricky-Really.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;aardvark&quot;,&quot;aardvark programming language&quot;,&quot;adk&quot;,&quot;interpreter&quot;,&quot;programming language&quot;,&quot;language&quot;,&quot;website&quot;,&quot;docs&quot;,&quot;html&quot;,&quot;css&quot;,&quot;javascript&quot;]" data-keywords="interpretter js" data-chronology="59">
+        <div>
+          <h3><a href="/projects/AdkVM-Aardvark-docs.html">AdkVM Aardvark docs</a></h3>
+          <p>The docs for AdkVM Aardvark.</p>
+          <div class="metadata">
+            <span>Age 12</span>
+            <span>Aardvark</span><span>Aardvark programming language</span><span>ADK</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/AdkVM-Aardvark-docs.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;aardvark&quot;,&quot;aardvark programming language&quot;,&quot;adk&quot;,&quot;c++&quot;,&quot;programming language&quot;,&quot;language&quot;]" data-keywords="" data-chronology="60">
+        <div>
+          <h3><a href="/projects/AdkVM---Aardvark-bytecode-compiler.html">AdkVM - Aardvark bytecode compiler</a></h3>
+          <p>@Theboys619 actually made most of it. I helped a lot at the end though. This project was abandoned because @Theboys619 became unresponsive and left the team, and the rest of us couldn&#39;t navigate the codebase without him. Click for more info.</p>
+          <div class="metadata">
+            <span>Age 13</span>
+            <span>Aardvark</span><span>Aardvark programming language</span><span>ADK</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/AdkVM---Aardvark-bytecode-compiler.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;python&quot;,&quot;html&quot;,&quot;css&quot;,&quot;flask&quot;,&quot;ideas&quot;,&quot;nlp&quot;]" data-keywords="" data-chronology="61">
+        <div>
+          <h3><a href="/projects/Idea-Generator-V2.html">Idea Generator V2</a></h3>
+          <p>An idea generator that I also made a YouTube tutorial for.</p>
+          <div class="metadata">
+            <span>Age 13</span>
+            <span>Python</span><span>HTML</span><span>CSS</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/Idea-Generator-V2.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;html&quot;,&quot;css&quot;,&quot;javascript&quot;,&quot;canvas-game&quot;,&quot;canvas&quot;,&quot;2d&quot;,&quot;game&quot;,&quot;game engine&quot;,&quot;game development&quot;]" data-keywords="" data-chronology="62">
+        <div>
+          <h3><a href="/projects/2D-DOM-JS-Game-Engine.html">2D DOM JS Game Engine</a></h3>
+          <p>A powerful JS game engine that runs on using DOM elements instead of the canvas. It makes a lot of stuff easier because it supports CSS.</p>
+          <div class="metadata">
+            <span>Age 13</span>
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/2D-DOM-JS-Game-Engine.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;html&quot;,&quot;css&quot;,&quot;javascript&quot;,&quot;canvas-game&quot;,&quot;canvas&quot;,&quot;2d&quot;,&quot;game&quot;,&quot;game engine&quot;,&quot;game development&quot;,&quot;socket.io&quot;,&quot;express.js&quot;,&quot;node.js&quot;]" data-keywords="" data-chronology="63">
+        <div>
+          <h3><a href="/projects/Socket.io-Test.html">Socket.io Test</a></h3>
+          <p>Uses Express.js and Socket.io to create a basic 2d online multiplayer game. </p>
+          <div class="metadata">
+            <span>Age 13</span>
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/Socket.io-Test.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;python&quot;,&quot;animation&quot;,&quot;console&quot;,&quot;terminal&quot;,&quot;fib&quot;,&quot;fibonacci&quot;]" data-keywords="" data-chronology="64">
+        <div>
+          <h3><a href="/projects/Fun-Console-Animation.html">Fun Console Animation</a></h3>
+          <p>A simple, fun animation with the fibonacci sequence. I made this after discovering that every 5 Fibonacci numbers, the number of digits goes up by 1. Its just a simple 5 minute project.</p>
+          <div class="metadata">
+            <span>Age 13</span>
+            <span>Python</span><span>Animation</span><span>Console</span>
+          </div>
+        </div>
+
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;html&quot;,&quot;css&quot;,&quot;javascript&quot;,&quot;game&quot;]" data-keywords="" data-chronology="65">
+        <div>
+          <h3><a href="/projects/CSS-Library.html">CSS Library</a></h3>
+          <p>It&#39;s... well... a CSS Library. I can&#39;t really describe it much more than the name. It&#39;s just whatever CSS I thought I would like to use, so I put it into a library. I did use it for a bunch of my projects.</p>
+          <div class="metadata">
+            <span>Age 13</span>
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/CSS-Library.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;python&quot;,&quot;login&quot;,&quot;google-auth&quot;,&quot;google-oauth2&quot;,&quot;encryption&quot;,&quot;signin&quot;,&quot;signup&quot;,&quot;projxon&quot;,&quot;projxon login&quot;,&quot;css&quot;,&quot;html&quot;,&quot;javascript&quot;]" data-keywords="" data-chronology="66">
+        <div>
+          <h3><a href="/projects/Projxon-Login.html">Projxon Login</a></h3>
+          <p>Even your user name is encrypted here! Once you login, you can connect your google or replit account to it.</p>
+          <div class="metadata">
+            <span>Age 12-13</span>
+            <span>Python</span><span>Login</span><span>Google-auth</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/Projxon-Login.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;html&quot;,&quot;css&quot;,&quot;javascript&quot;,&quot;python&quot;,&quot;flask&quot;,&quot;search&quot;,&quot;search engine&quot;,&quot;web crawling&quot;,&quot;web scraper&quot;,&quot;web scrape&quot;,&quot;web scraping&quot;,&quot;web crawler&quot;,&quot;search the world&quot;,&quot;parsing&quot;]" data-keywords="" data-chronology="67">
+        <div>
+          <h3><a href="/projects/Search-The-World-2.html">Search The World 2</a></h3>
+          <p>Search The World 2 was a well-styled and pretty decent search engine that I built. It even has an API.</p>
+          <div class="metadata">
+            <span>Age 12-13</span>
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/Search-The-World-2.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;html&quot;,&quot;css&quot;,&quot;python&quot;,&quot;http&quot;,&quot;http/1&quot;,&quot;http/1.1&quot;,&quot;protocol&quot;,&quot;standard&quot;]" data-keywords="" data-chronology="68">
+        <div>
+          <h3><a href="/projects/CSISP-Website.html">CSISP Website</a></h3>
+          <p>This is a website explaining the syntax and implementation of CSISP, or the Client-Server Information Share Protocol. It is a HTTP replacement I came up with.</p>
+          <div class="metadata">
+            <span>Age 12</span>
+            <span>HTML</span><span>CSS</span><span>Python</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/CSISP-Website.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;html&quot;,&quot;python&quot;,&quot;http&quot;,&quot;http/1&quot;,&quot;http/1.1&quot;,&quot;server&quot;]" data-keywords="" data-chronology="69">
+        <div>
+          <h3><a href="/projects/Webr.html">Webr</a></h3>
+          <p>This is a Python library for servers with no external dependancies! It&#39;s very similar to Flask, but slightly more low level. I never finished it, and I never published it, but it taught me how to build HTTP servers from scratch with only sockets.</p>
+          <div class="metadata">
+            <span>Age 12</span>
+            <span>HTML</span><span>Python</span><span>HTTP</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/Webr.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;html&quot;,&quot;css&quot;,&quot;javascript&quot;,&quot;python&quot;,&quot;flask&quot;,&quot;profile&quot;,&quot;portfolio&quot;]" data-keywords="" data-chronology="70">
+        <div>
+          <h3><a href="/projects/My-Original-Profile-Page.html">My Original Profile Page</a></h3>
+
+          <div class="metadata">
+            <span>Age 12</span>
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/My-Original-Profile-Page.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;discord bot&quot;,&quot;python&quot;]" data-keywords="" data-chronology="71">
+        <div>
+          <h3><a href="/projects/AmazingActiveProgrammingBot.html">AmazingActiveProgrammingBot</a></h3>
+          <p>A Discord Bot that was very popular for a while. When Replit made a bunch of changes, the bot went down, and has not been running consistently since.</p>
+          <div class="metadata">
+            <span>Age 12</span>
+            <span>Discord bot</span><span>Python</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/AmazingActiveProgrammingBot.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;html&quot;,&quot;css&quot;,&quot;javascript&quot;,&quot;python&quot;,&quot;flask&quot;,&quot;search&quot;,&quot;search engine&quot;,&quot;web crawling&quot;,&quot;web scraper&quot;,&quot;web scrape&quot;,&quot;web scraping&quot;,&quot;web crawler&quot;,&quot;search the world&quot;,&quot;parsing&quot;]" data-keywords="" data-chronology="72">
+        <div>
+          <h3><a href="/projects/Search-The-World-1.html">Search The World 1</a></h3>
+
+          <div class="metadata">
+            <span>Age 12</span>
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/Search-The-World-1.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;html&quot;,&quot;python&quot;,&quot;flask&quot;,&quot;ideas&quot;,&quot;nlp&quot;]" data-keywords="" data-chronology="73">
+        <div>
+          <h3><a href="/projects/Idea-Generator-V1.html">Idea Generator V1</a></h3>
+
+          <div class="metadata">
+            <span>Age 12</span>
+            <span>HTML</span><span>Python</span><span>Flask</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/Idea-Generator-V1.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;python&quot;,&quot;nlp&quot;,&quot;nltk&quot;,&quot;chatbot&quot;]" data-keywords="" data-chronology="74">
+        <div>
+          <h3><a href="/projects/Smartbot.html">Smartbot</a></h3>
+          <p>Uses NLP to create a chatbot. Pretty simple. No generative AI, just pre-defined patterns. Used Python&#39;s nltk library.</p>
+          <div class="metadata">
+            <span>Age 12</span>
+            <span>Python</span><span>NLP</span><span>Nltk</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/Smartbot.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;aardvark&quot;,&quot;aardvark programming language&quot;,&quot;adk&quot;,&quot;interpreter&quot;,&quot;programming language&quot;,&quot;language&quot;,&quot;website&quot;,&quot;docs&quot;,&quot;readthedocs&quot;]" data-keywords="interpretter" data-chronology="75">
+        <div>
+          <h3><a href="/projects/Original-Aardvark-docs.html">Original Aardvark docs</a></h3>
+          <p>The docs for the original Aardvark.</p>
+          <div class="metadata">
+            <span>Age 12</span>
+            <span>Aardvark</span><span>Aardvark programming language</span><span>ADK</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/Original-Aardvark-docs.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;aardvark&quot;,&quot;aardvark programming language&quot;,&quot;adk&quot;,&quot;interpreter&quot;,&quot;programming language&quot;,&quot;language&quot;,&quot;package manager&quot;,&quot;ape&quot;,&quot;website&quot;,&quot;html&quot;,&quot;css&quot;,&quot;javascript&quot;]" data-keywords="interpretter js" data-chronology="76">
+        <div>
+          <h3><a href="/projects/Aardvark-website.html">Aardvark website</a></h3>
+          <p>This website has barely been updated since it was created. It hosts the original APE (a package manager for Aardvark), which actually still works.</p>
+          <div class="metadata">
+            <span>Age 12</span>
+            <span>Aardvark</span><span>Aardvark programming language</span><span>ADK</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/Aardvark-website.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;aardvark&quot;,&quot;aardvark programming language&quot;,&quot;adk&quot;,&quot;python&quot;,&quot;regex&quot;,&quot;interpreter&quot;,&quot;programming language&quot;,&quot;language&quot;]" data-keywords="interpretter" data-chronology="77">
+        <div>
+          <h3><a href="/projects/The-original-Aardvark%3A-0.7.4---0.8.7.html">The original Aardvark: 0.7.4 - 0.8.7</a></h3>
+          <p>Aardvark was born out of the Replit LangJam, a programming competition where each team built a full programming language. The winner recieved $10,000 and a spot as an official language on Replit. It was @PlasDev, @ZDev1, and I on a team against some of the most experienced coders around. We didn&#39;t win, but we started something that would never die. A project that forever strives to make programming easy and powerful, revolutionizing coding the world around. Aardvark has never died, it has always inspired the minds of programmers around the world to join the cause. Though the team has changed and shifted, our purpose never will.</p>
+          <div class="metadata">
+            <span>Age 12</span>
+            <span>Aardvark</span><span>Aardvark programming language</span><span>ADK</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/The-original-Aardvark:-0.7.4---0.8.7.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;python&quot;]" data-keywords="" data-chronology="78">
+        <div>
+          <h3><a href="/projects/Self-Reproducing-Program.html">Self-Reproducing Program</a></h3>
+          <p>Let it run, and it will eventually take up all your computer&#39;s storage space!</p>
+          <div class="metadata">
+            <span>Age 11</span>
+            <span>Python</span>
+          </div>
+        </div>
+
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;python&quot;,&quot;password cracker&quot;]" data-keywords="" data-chronology="79">
+        <div>
+          <h3><a href="/projects/Information-based-Password-Cracker.html">Information-based Password Cracker</a></h3>
+          <p>This program has a brute force system, but also includes an &quot;Information-based Password Cracker&quot;, which takes in user information such as name, birthday, significant number, names, or things and applies them procedurally to common password patterns.</p>
+          <div class="metadata">
+            <span>Age 11</span>
+            <span>Python</span><span>Password cracker</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/Information-based-Password-Cracker.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;python&quot;,&quot;cypher&quot;]" data-keywords="" data-chronology="80">
+        <div>
+          <h3><a href="/projects/Simple-Cipher.html">Simple Cipher</a></h3>
+
+          <div class="metadata">
+            <span>Age 11</span>
+            <span>Python</span><span>Cypher</span>
+          </div>
+        </div>
+
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;python&quot;,&quot;autocorrect&quot;,&quot;nlp&quot;]" data-keywords="" data-chronology="81">
+        <div>
+          <h3><a href="/projects/Python-Autocorrect.html">Python Autocorrect</a></h3>
+          <p>This program uses a list of english words and nltk&#39;s &#39;edit_distance&#39; function to autocorrect misspelled words in user input.</p>
+          <div class="metadata">
+            <span>Age 11</span>
+            <span>Python</span><span>Autocorrect</span><span>NLP</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/Python-Autocorrect.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+      <li class="project-row" data-tags="[&quot;python&quot;,&quot;programming language&quot;,&quot;shell&quot;]" data-keywords="" data-chronology="82">
+        <div>
+          <h3><a href="/projects/Python-Operating-System-Version-2.1.9.html">Python Operating System Version 2.1.9</a></h3>
+          <p>This was my very first published project that I still have. It is a very complete shell emulator, including commands and functions.</p>
+          <div class="metadata">
+            <span>Age 11</span>
+            <span>Python</span><span>Programming language</span><span>Shell</span>
+          </div>
+        </div>
+        <img loading="lazy" width="160" height="100" alt="" src="/static/Media/images/thumbnails/Python-Operating-System-Version-2.1.9.webp" />
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+
+  </ul>
+
+  </section>
+
+    </main>
+    <footer>
+      <div class="wrap">
+        <span>© 2026 Hudson Gouge</span>
+        <a href="mailto:hudson.gouge@icloud.com">hudson.gouge@icloud.com</a>
+        <a href="tel:+14236912822">+1 (423) 691-2822</a>
+      </div>
+    </footer>
+
+  <script src="/static/Javascript/script.js?v=7" defer></script>
+
+  </body>
 </html>

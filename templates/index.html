@@ -1,15 +1,14 @@
 {% extends "base.html" %}
 
+{% from "project-list.html" import projectList %}
+{% set description = "Hudson Gouge is the founder of LaunchHelm, which lets researchers monitor and control model training as it runs. He does independent AI research under the name Projxon AI." %}
+
 {% block title %}Hudson Gouge — AI Engineer{% endblock %}
 
 {% block head_extra %}
-  <meta name="description" content="I'm an AI Engineer and Full-Stack Developer. I train LLMs, build agentic systems, and ship production AI infrastructure. Founder of Projxon AI. Been programming since I was 10." />
-  <meta name="author" content="Hudson Gouge" />
+  <meta name="description" content="{{ description }}" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <link rel="canonical" href="https://hudsongouge.com/" />
-
-  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff" />
-  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#333333" />
 
   <!-- Open Graph (Facebook, LinkedIn, Slack, iMessage, Discord) -->
   <meta property="og:type" content="website" />
@@ -17,17 +16,17 @@
   <meta property="og:locale" content="en_US" />
   <meta property="og:url" content="https://hudsongouge.com/" />
   <meta property="og:title" content="Hudson Gouge — AI Engineer" />
-  <meta property="og:description" content="I'm an AI Engineer and Full-Stack Developer. I train LLMs, build agentic systems, and ship production AI infrastructure. Founder of Projxon AI." />
-  <meta property="og:image" content="https://hudsongouge.com/static/Media/images/photos/headshot.png" />
+  <meta property="og:description" content="{{ description }}" />
+  <meta property="og:image" content="https://hudsongouge.com/static/Media/images/photos/hudson-gouge.jpg" />
   <meta property="og:image:alt" content="Portrait of Hudson Gouge" />
 
   <!-- Twitter / X Card -->
-  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:card" content="summary" />
   <meta name="twitter:site" content="@HudsonGouge" />
   <meta name="twitter:creator" content="@HudsonGouge" />
   <meta name="twitter:title" content="Hudson Gouge — AI Engineer" />
-  <meta name="twitter:description" content="AI Engineer training LLMs and building agentic systems. Founder of Projxon AI." />
-  <meta name="twitter:image" content="https://hudsongouge.com/static/Media/images/photos/headshot.png" />
+  <meta name="twitter:description" content="{{ description }}" />
+  <meta name="twitter:image" content="https://hudsongouge.com/static/Media/images/photos/hudson-gouge.jpg" />
   <meta name="twitter:image:alt" content="Portrait of Hudson Gouge" />
 
   <!-- Search engine verifications -->
@@ -47,13 +46,14 @@
         "givenName": "Hudson",
         "familyName": "Gouge",
         "url": "https://hudsongouge.com/",
-        "image": "https://hudsongouge.com/static/Media/images/photos/headshot.png",
-        "jobTitle": "AI Engineer",
-        "description": "AI Engineer and Full-Stack Developer. Trains large language models, builds agentic systems, and ships production AI infrastructure. Founder of Projxon AI. Programming since age 10.",
-        "worksFor": {
+        "image": "https://hudsongouge.com/static/Media/images/photos/hudson-gouge.jpg",
+        "jobTitle": "AI Engineer and Founder",
+        "description": "{{ description }}",
+        "affiliation": {
           "@type": "Organization",
-          "name": "Projxon AI",
-          "url": "https://projxon.ai"
+          "name": "LaunchHelm",
+          "url": "https://launchhelm.com/",
+          "founder": { "@id": "https://hudsongouge.com/#person" }
         },
         "alumniOf": {
           "@type": "CollegeOrUniversity",
@@ -92,7 +92,7 @@
         "@id": "https://hudsongouge.com/#website",
         "url": "https://hudsongouge.com/",
         "name": "Hudson Gouge",
-        "description": "Personal site of Hudson Gouge — AI Engineer, Full-Stack Developer, and founder of Projxon AI.",
+        "description": "{{ description }}",
         "inLanguage": "en-US",
         "publisher": { "@id": "https://hudsongouge.com/#person" },
         "author": { "@id": "https://hudsongouge.com/#person" }
@@ -103,188 +103,56 @@
 {% endblock %}
 
 {% block content %}
-  <div id="main-content" class="main-section">
-    <div class="left-main">
-    <div class="head" id="intro">
-      <img src="/static/Media/images/photos/headshot.png" alt="Hudson Gouge" class="profile-photo" />
+  <section id="about" aria-labelledby="name">
+    <div class="intro">
+      <p class="eyebrow">AI engineer &amp; founder</p>
       <h1 id="name">Hudson Gouge</h1>
-      <a class="company-badge badge" href="https://projxon.ai" target="_blank" rel="noopener noreferrer">
-        <span class="company-badge-label">Founder</span>
-        <span class="company-badge-name">Projxon AI</span>
-      </a>
+      <p>I’m building <a href="/projects/LaunchHelm.html">LaunchHelm</a> to help researchers make sense of the data their training runs produce. They can compare runs, see where performance starts to differ, and look back at what was happening when the metrics changed. If a run needs attention, they can also request a learning-rate change or a checkpoint from the dashboard.</p>
+      <p>I do independent AI research under the name Projxon AI. I study how much small language models can learn on a fixed training budget, from <a href="/projects/AOMTS.html">how they’re trained</a> to <a href="/projects/Chinchilla-300M%3A-ConvSwiGLU-vs-SwiGLU.html">how they’re designed</a>. That work led me to build LaunchHelm for my own training runs.</p>
+      <div class="profiles">
+        <a href="https://github.com/hg0428"><img src="/static/Media/images/icons/github-mark.svg" alt="" />GitHub</a>
+        <a href="https://www.linkedin.com/in/hudson-gouge-24a843244/"><img src="/static/Media/images/icons/LI-In-Bug.png" alt="" />LinkedIn</a>
+        <a href="https://huggingface.co/hudsongouge"><img src="/static/Media/images/icons/huggingface.svg" alt="" />Hugging Face</a>
+      </div>
     </div>
-    <div id="profile-cards">
-      <a class="invisilink" target="_blank" rel="noopener noreferrer" href="https://github.com/hg0428">
-        <div class="profile-card badge" id="github-profile-card">
-          <img src="/static/Media/images/icons/github-mark.svg" alt="Github Logo" class="profile-icon" />
-          <div class="profile-card-content">hg0428</div>
-        </div>
-      </a>
-      <a class="invisilink" target="_blank" rel="noopener noreferrer" href="https://replit.com/@hg0428">
-        <div class="profile-card badge" id="replit-profile-card">
-          <img src="/static/Media/images/icons/Replit_Logo_Symbol.svg" alt="Replit Logo" class="profile-icon" />
-          <div class="profile-card-content">hg0428</div>
-        </div>
-      </a>
-      <a class="invisilink" target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/hudson-gouge-24a843244/">
-        <div class="profile-card badge" id="linkedin-profile-card">
-          <img src="/static/Media/images/icons/LI-In-Bug.png" alt="LinkedIn Logo" class="profile-icon" />
-          <div class="profile-card-content">Hudson Gouge</div>
-        </div>
-      </a>
-      <a class="invisilink" target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/channel/UCdTw7k9oLv6mlGuvq6UpJvA">
-        <div class="profile-card badge" id="youtube-profile-card">
-          <img src="/static/Media/images/icons/YouTube_full-color_icon_(2017).svg" alt="YouTube Logo"
-            class="profile-icon" />
-          <div class="profile-card-content">Hudson Gouge</div>
-        </div>
-      </a>
-      <a class="invisilink" href="https://huggingface.co/hudsongouge/">
-        <div class="profile-card badge" id="huggingface-profile-card">
-          <img src="/static/Media/images/icons/huggingface.svg" alt="Hugging Face" class="profile-icon" />
-          <div class="profile-card-content">Hudson Gouge</div>
-        </div>
-      </a>
-      <a class="invisilink" target="_blank" rel="noopener noreferrer" href="https://x.com/HudsonGouge">
-        <div class="profile-card badge" id="x-profile-card">
-          <img src="/static/Media/images/icons/x-logo-black.png" alt="X Logo" class="profile-icon" />
-          <div class="profile-card-content">HudsonGouge</div>
-        </div>
-      </a>
-      <a class="invisilink" target="_blank" rel="noopener noreferrer" href="https://discord.gg/KqhqnHrrZJ">
-        <div class="profile-card badge" id="discord-profile-card">
-          <img src="/static/Media/images/icons/discord-mark-blue.svg" alt="Discord Logo" class="profile-icon" />
-          <div class="profile-card-content">hudsong0</div>
-        </div>
-      </a>
-      <a class="invisilink" href="mailto:hudson.gouge@icloud.com">
-        <div class="profile-card badge" id="email-profile-card">
-          <img src="/static/Media/images/icons/envelope-fill.svg" alt="Email" class="profile-icon" />
-          <div class="profile-card-content">hudson.gouge@icloud.com</div>
-        </div>
-        <a class="invisilink" href="tel:+14236912822">
-          <div class="profile-card badge" id="phone-profile-card">
-            <img src="/static/Media/images/icons/telephone-fill.svg" alt="Phone" class="profile-icon" />
-            <div class="profile-card-content">+1 (423) 691-2822</div>
-          </div>
-        </a>
-    </div>
-    </div>
-    <div class="right-main">
-      <div id="about" class="main-section">
-    <h1>About Me</h1>
-    <p>
-      I'm a AI Engineer and Software Developer who loves the thrill of redefining what it possible. I have an Associate's Degree from Tusculum University and I am currently enrolled there working toward my bachelor's. Currently, I work as an AI Engineer building and training Large Language Models and other types of AI models from next-token prediction to span corruption denoising to embedding and classification. I also do app development, web development, and other things from time to time – like maintenance on this website (which I initially built at 15) though not nearly as much as I used to.</p>
-      <p>I've been programming for over 7 years – since I was 10. I officially published my first project when I was 11 on Replit. Since then I've tried out building all sorts of things from search engines to compilers to image formats to websites to apps to games, and so much more. Many of those past projects are listed here on this website.</p>
-      <p>Now that I've been working professionally for a few years, I haven't put out as many public published projects – but that doesn't mean I haven't been building. AI is my passion now and I love the experience of building, curating, and processing training data for the models I build. I also love to design new architectures and implement things I find on ArXiv. Here you can find a tiny portion of my past projects. If you want information on my experience and education, I encourage you to check out my <a href="https://www.linkedin.com/in/hudson-gouge-24a843244/" target="_blank" rel="noopener noreferrer">LinkedIn</a>.</p>
-  </div>
-    </div>
-  </div>
-  <div id="featured" class="main-section">
-    <h1>Featured</h1>
-    <div class="card-display">
+    <img class="portrait" src="/static/Media/images/photos/hudson-gouge.jpg"
+      srcset="/static/Media/images/photos/hudson-gouge-480.webp 480w, /static/Media/images/photos/hudson-gouge-960.webp 960w"
+      sizes="(max-width: 760px) 45vw, (max-width: 1160px) 36vw, 400px"
+      width="960" height="977" alt="Hudson Gouge" fetchpriority="high" />
+  </section>
+
+  <section id="featured" aria-labelledby="featured-title">
+    <h2 id="featured-title">Featured work</h2>
+    <div class="features">
       {% for item in featured %}
-      <div class="card badge featured" onclick="window.location.href='{{item.url}}'">
-        {% if item.image %}<img class="card-main-image" src="{{item.image}}" />{% endif %}
-        <a href="{{item.url}}" class="card-title" target="_blank" rel="noopener noreferrer">{{item.title}}</a>
-        <p class="project-description">{{item.description | safe}}</p>
-      </div>
+        <a class="feature" href="{{ item.url }}">
+          <img {% if item.wordmark %}class="wordmark"{% endif %} src="{{ item.image }}" alt="" loading="lazy" />
+          <span class="eyebrow">{{ item.role }}</span>
+          <h3>{{ item.title }} <span class="arrow" aria-hidden="true">{{ "→" if item.url[0] == "/" else "↗" }}</span></h3>
+          <p>{{ item.description }}</p>
+        </a>
       {% endfor %}
     </div>
-  </div>
+  </section>
 
-  <div id="recent-projects" class="main-section">
-    <h1>Recent Projects</h1>
-    <div class="card-display">
-      {% for project in recentProjects %}
-      <div class="card badge" onclick="window.location.href='/projects/{{project.encodedTitle}}.html'">
-        {% if project.frontImage %}
-        <img class="card-main-image" src="{{project.frontImage}}" />
-        {% elif project.youtube %}
-        <iframe class="card-main-image" height="250" src="{{project.youtube}}" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-        {% endif %}
-        <a href="/projects/{{project.encodedTitle}}.html" class="card-title" target="_blank" rel="noopener noreferrer">{{project.title}}</a>
-        <!-- {% if project.myAge %}<div class="card-my-age">My Age: <span class="age">{{project.myAge}}</span></div>{% endif %} -->
-        {% if project.linesOfCode %}<div class="card-lines">Lines of Code: <span class="lines">{{project.linesOfCode}}</span></div>{% endif %}
-        {% if project.shortDescription %}
-        <p class="project-description">{{project.shortDescription | safe}}</p>
-        {% else %}
-        <p class="project-description">{{project.fullDescription | safe}}</p>
-        {% endif %}
-      </div>
-      {% endfor %}
+  <section id="projects" aria-labelledby="recent-title">
+    <div class="section-heading">
+      <h2 id="recent-title">Recent projects</h2>
+      <a href="/archive/">All {{ projects | length }} projects <span aria-hidden="true">→</span></a>
     </div>
-    <a class="invisilink badge company-badge" href="/archive">See the full archive &rarr;</a>
-  </div>
+    {{ projectList(recentProjects) }}
+  </section>
 
-  <!-- <div id="experience" class="main-section text-column">
-    <h1>Experience</h1>
-    {% for exp in experience %}
-    <div class="entry">
-      <div class="entry-header">
-        <h3 class="entry-title">
-          {{exp.role}} <span class="entry-sep">&middot;</span>
-          {% if exp.url %}<a href="{{exp.url}}" target="_blank" rel="noopener noreferrer">{{exp.company}}</a>{% else %}{{exp.company}}{% endif %}
-        </h3>
-        <span class="entry-meta">{{exp.start}} &mdash; {{exp.end}}{% if exp.location %} &middot; {{exp.location}}{% endif %}</span>
-      </div>
-      {% if exp.description %}<p class="entry-body">{{exp.description}}</p>{% endif %}
-    </div>
-    {% endfor %}
-  </div>
-
-  <div id="education" class="main-section text-column">
-    <h1>Education</h1>
-    {% for ed in education %}
-    <div class="entry">
-      <div class="entry-header">
-        <h3 class="entry-title">
-          {{ed.degree}} <span class="entry-sep">&middot;</span>
-          {% if ed.url %}<a href="{{ed.url}}" target="_blank" rel="noopener noreferrer">{{ed.school}}</a>{% else %}{{ed.school}}{% endif %}
-        </h3>
-        {% if ed.start %}<span class="entry-meta">{{ed.start}} &mdash; {{ed.end}}</span>{% endif %}
+  <section class="background" aria-labelledby="background-title">
+    <h2 id="background-title">Background</h2>
+    <div>
+      <p>I started programming at ten and published my first project on <a href="https://replit.com/@hg0428">Replit</a> a year later. Before turning to AI, I built a <a href="/projects/Search-The-World-3.html">search engine</a> and led development of <a href="/archive/?tag=aardvark">Aardvark</a>, a programming language with its own compiler.</p>
+      <p>I earned an associate’s degree at Tusculum University, where I’m now pursuing a bachelor’s degree in computer science.</p>
+      <div class="profiles">
+        <a href="https://www.youtube.com/channel/UCdTw7k9oLv6mlGuvq6UpJvA">YouTube ↗</a>
+        <a href="https://x.com/HudsonGouge">X ↗</a>
+        <a href="https://discord.gg/KqhqnHrrZJ">Discord ↗</a>
       </div>
     </div>
-    {% endfor %}
-  </div> -->
-  <!-- <div id="projects" class="main-section">
-    <h1>Projects</h1>
-    <div id="projects-list-wrapper" class="card-display">
-      {% for project in projects %}
-    <div class="card badge" onclick="window.location.href='/projects/{{project.encodedTitle}}.html'">
-      {% if project.frontImage %}
-      <img class="card-main-image" src="{{project.frontImage}}" />
-      {% elif project.youtube %}
-      <iframe class="card-main-image"  height="250" src="{{project.youtube}}" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-      {% endif %}
-              <a href="/projects/{{project.encodedTitle}}.html" class="card-title" target="_blank" rel="noopener noreferrer">{{project.title}}</a>
-      {% if project.myAge %}
-      <div class="card-my-age">My Age: <span class="age">{{project.myAge}}</span></div>
-      {%endif%}
-      {% if project.linesOfCode %}
-      <div class="card-lines">Lines of Code: <span class="lines">{{project.linesOfCode}}</span></div>
-      {%endif%}
-      {% if project.shortDescription %}
-      <p class="project-description">{{project.shortDescription | safe}}</p>
-      {%else%}
-        <p class="project-description">{{project.fullDescription | safe}}</p>
-        {%endif%}
-            </div>
-      {% endfor %}
-    </div>
-  </div> -->
-{% endblock %}
-
-{% block scripts_extra %}
-  <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
-  <script>
-    // const typed = new Typed('#element', {
-    //   strings: ["I am a programmer.", "I am a web developer.", "I am a fullstack engineer.", "I am a software developer."],
-    //   typeSpeed: 50,
-    //   autoInsertCss: true,
-    //   smartBackspace: true,
-    //   loop: true,
-    //   backSpeed: 50
-    // });
-  </script>
+  </section>
 {% endblock %}

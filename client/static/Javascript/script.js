@@ -1,226 +1,90 @@
-/* -------------------------------------------------------------------------
- * Mobile navigation: click-to-toggle drawer, Escape to close, backdrop/link
- * taps close, auto-close on viewport resize above the mobile breakpoint.
- * Visual state is driven by [data-nav-open] on <body> (see style.css).
- * ------------------------------------------------------------------------- */
-(function () {
-	const toggle = document.querySelector(".nav-toggle");
-	const drawer = document.getElementById("mobile-nav");
-	const backdrop = document.querySelector(".nav-backdrop");
-	if (!toggle || !drawer) return;
+// The unfiltered list stays usable when JavaScript is disabled.
+const search = document.querySelector("#archive-search");
+const tag = document.querySelector("#archive-tag");
+const sort = document.querySelector("#archive-sort");
+const reset = document.querySelector("#reset");
+const list = document.querySelector("#projects-list-wrapper");
+const summary = document.querySelector("#archive-search-summary");
+const empty = document.querySelector("#archive-empty-state");
 
-	const body = document.body;
-	const desktop = window.matchMedia("(min-width: 800px)");
+const projects = Array.from(list.children, (row, index) => {
+  const title = row.querySelector("h3").textContent.toLowerCase();
+  const description = row.querySelector("p")?.textContent.toLowerCase() ?? "";
+  const tags = JSON.parse(row.dataset.tags);
+  const text = [title, description, row.dataset.keywords, ...tags].join(" ");
+  const chronologicalIndex = Number(row.dataset.chronology ?? index);
+  return { row, title, tags, text, chronologicalIndex };
+});
 
-	function setOpen(open) {
-		body.dataset.navOpen = open ? "true" : "false";
-		toggle.setAttribute("aria-expanded", open ? "true" : "false");
-		toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
-	}
+const url = new URL(location.href);
+search.value = url.searchParams.get("q") ?? "";
+tag.value = url.searchParams.get("tag") ?? "";
+sort.value = url.searchParams.get("sort") ?? "relevance";
+if (tag.selectedIndex < 0) tag.selectedIndex = 0;
+if (sort.selectedIndex < 0) sort.selectedIndex = 0;
 
-	function close() {
-		setOpen(false);
-	}
+function relevance(project, query, terms) {
+  if (!query) return 0;
+  if (project.title === query) return 100;
+  if (project.title.includes(query)) return 80;
+  if (project.tags.includes(query)) return 60;
+  return terms.reduce((score, term) => score +
+    (project.title.includes(term) ? 4 : project.tags.includes(term) ? 2 : 0), 0);
+}
 
-	toggle.addEventListener("click", function () {
-		const isOpen = toggle.getAttribute("aria-expanded") === "true";
-		setOpen(!isOpen);
-	});
+function render() {
+  const query = search.value.trim().toLowerCase();
+  const terms = query.split(/\s+/).filter(Boolean);
+  const filtered = projects.filter(project =>
+    (!tag.value || project.tags.includes(tag.value)) &&
+    terms.every(term => project.text.includes(term))
+  );
 
-	if (backdrop) backdrop.addEventListener("click", close);
+  if (sort.value === "newest" || sort.value === "oldest") {
+    const direction = sort.value === "newest" ? 1 : -1;
+    filtered.sort((a, b) => direction * (a.chronologicalIndex - b.chronologicalIndex));
+  }
+  if (sort.value.startsWith("title-")) {
+    const direction = sort.value === "title-asc" ? 1 : -1;
+    filtered.sort((a, b) => direction * a.title.localeCompare(b.title));
+  }
+  if (sort.value === "relevance" && query) {
+    const scores = new Map(filtered.map(p => [p, relevance(p, query, terms)]));
+    filtered.sort((a, b) => scores.get(b) - scores.get(a));
+  }
 
-	drawer.querySelectorAll("a").forEach(function (link) {
-		link.addEventListener("click", close);
-	});
+  list.replaceChildren(...filtered.map(p => p.row));
+  const count = filtered.length;
+  summary.textContent = query || tag.value
+    ? `${count} of ${projects.length} projects`
+    : `${count} projects`;
+  empty.hidden = count > 0;
+  reset.hidden = !query && !tag.value && sort.value === "relevance";
+}
 
-	document.addEventListener("keydown", function (e) {
-		if (e.key === "Escape") close();
-	});
+function update() {
+  render();
+  const params = url.searchParams;
+  for (const [key, value] of Object.entries({
+    q: search.value.trim(), tag: tag.value, sort: sort.value === "relevance" ? "" : sort.value,
+  })) {
+    if (value) params.set(key, value);
+    else params.delete(key);
+  }
+  if (url.href !== location.href && location.protocol !== "file:") {
+    history.replaceState(null, "", url);
+  }
+}
 
-	// Close if the viewport grows past the mobile breakpoint while the drawer
-	// is open, otherwise the scroll lock would persist on desktop.
-	function handleViewportChange(e) {
-		if (e.matches) close();
-	}
-	if (typeof desktop.addEventListener === "function") {
-		desktop.addEventListener("change", handleViewportChange);
-	} else if (typeof desktop.addListener === "function") {
-		desktop.addListener(handleViewportChange);
-	}
-
-	// Initialize cleanly.
-	setOpen(false);
-})();
-
-/* -------------------------------------------------------------------------
- * Archive search: filters static project cards by title, description, or
- * tag text and keeps the query reflected in ?q= for shareable links.
- * ------------------------------------------------------------------------- */
-(function () {
-	const input = document.getElementById("archive-search");
-	const sortSelect = document.getElementById("archive-sort");
-	const summary = document.getElementById("archive-search-summary");
-	const emptyState = document.getElementById("archive-empty-state");
-	const list = document.getElementById("projects-list-wrapper");
-	const cards = Array.from(document.querySelectorAll(".archive-card"));
-	if (!input || !sortSelect || !summary || !list || cards.length === 0) return;
-
-	const validSorts = new Set([
-		"relevance",
-		"newest",
-		"oldest",
-		"title-asc",
-		"title-desc",
-	]);
-
-	const indexedCards = cards.map(function (card) {
-		const titleElement = card.querySelector(".card-title");
-		const descriptionElement = card.querySelector(".project-description");
-		const title = titleElement ? titleElement.textContent.trim() : "";
-		const description = descriptionElement
-			? descriptionElement.textContent.trim()
-			: "";
-		const tags = card.dataset.searchTags ?? "";
-		const titleLower = title.toLowerCase();
-		const descriptionLower = description.toLowerCase();
-		const tagsLower = tags.toLowerCase();
-
-		return {
-			card,
-			title,
-			titleLower,
-			descriptionLower,
-			tagsLower,
-			searchText: `${title} ${description} ${tags}`.toLowerCase(),
-			originalIndex: cards.indexOf(card),
-		};
-	});
-
-	const total = indexedCards.length;
-	const params = new URLSearchParams(window.location.search);
-	const initialQuery = (params.get("q") ?? "").trim();
-	const initialSort = validSorts.has(params.get("sort"))
-		? params.get("sort")
-		: "relevance";
-	input.value = initialQuery;
-	sortSelect.value = initialSort;
-
-	function syncUrl(query, sort) {
-		try {
-			const url = new URL(window.location.href);
-			if (query) {
-				url.searchParams.set("q", query);
-			} else {
-				url.searchParams.delete("q");
-			}
-			if (sort && sort !== "relevance") {
-				url.searchParams.set("sort", sort);
-			} else {
-				url.searchParams.delete("sort");
-			}
-			window.history.replaceState(
-				{},
-				"",
-				`${url.pathname}${url.search}${url.hash}`,
-			);
-		} catch (error) {
-			// Keep search functional even when the current URL cannot be rewritten.
-		}
-	}
-
-	function updateSummary(visibleCount, query) {
-		if (query) {
-			summary.textContent = `Showing ${visibleCount} of ${total} projects for "${query}"`;
-			return;
-		}
-		summary.textContent = `Showing all ${total} projects`;
-	}
-
-	function tokenize(query) {
-		return query
-			.toLowerCase()
-			.split(/\s+/)
-			.map(function (token) {
-				return token.trim();
-			})
-			.filter(Boolean);
-	}
-
-	function matchesQuery(entry, normalizedQuery, tokens) {
-		if (!normalizedQuery) return true;
-		if (entry.searchText.includes(normalizedQuery)) return true;
-		return tokens.every(function (token) {
-			return entry.searchText.includes(token);
-		});
-	}
-
-	function getRelevanceScore(entry, normalizedQuery, tokens) {
-		if (!normalizedQuery) return 0;
-
-		let score = 0;
-		if (entry.titleLower === normalizedQuery) score += 1200;
-		if (entry.titleLower.startsWith(normalizedQuery)) score += 450;
-		if (entry.titleLower.includes(normalizedQuery)) score += 250;
-		if (entry.tagsLower.includes(normalizedQuery)) score += 180;
-		if (entry.descriptionLower.includes(normalizedQuery)) score += 90;
-
-		tokens.forEach(function (token) {
-			if (entry.titleLower.includes(token)) score += 70;
-			if (entry.tagsLower.includes(token)) score += 35;
-			if (entry.descriptionLower.includes(token)) score += 18;
-		});
-
-		return score;
-	}
-
-	function sortEntries(entries, sort, normalizedQuery, tokens) {
-		return entries.sort(function (a, b) {
-			if (sort === "oldest") {
-				return b.originalIndex - a.originalIndex;
-			}
-			if (sort === "title-asc") {
-				return a.title.localeCompare(b.title);
-			}
-			if (sort === "title-desc") {
-				return b.title.localeCompare(a.title);
-			}
-			if (sort === "relevance" && normalizedQuery) {
-				const scoreDiff =
-					getRelevanceScore(b, normalizedQuery, tokens) -
-					getRelevanceScore(a, normalizedQuery, tokens);
-				if (scoreDiff !== 0) return scoreDiff;
-			}
-			return a.originalIndex - b.originalIndex;
-		});
-	}
-
-	function render(query, sort) {
-		const normalized = query.trim().toLowerCase();
-		const tokens = tokenize(query);
-		const matched = [];
-
-		indexedCards.forEach(function (entry) {
-			const matches = matchesQuery(entry, normalized, tokens);
-			entry.card.hidden = !matches;
-			if (matches) matched.push(entry);
-		});
-
-		sortEntries(matched, sort, normalized, tokens).forEach(function (entry) {
-			list.appendChild(entry.card);
-		});
-
-		updateSummary(matched.length, query.trim());
-		if (emptyState) emptyState.hidden = matched.length !== 0;
-		syncUrl(query.trim(), sort);
-	}
-
-	input.addEventListener("input", function () {
-		render(input.value, sortSelect.value);
-	});
-
-	sortSelect.addEventListener("change", function () {
-		render(input.value, sortSelect.value);
-	});
-
-	render(initialQuery, initialSort);
-})();
+search.addEventListener("input", update);
+tag.addEventListener("change", update);
+sort.addEventListener("change", update);
+reset.addEventListener("click", () => {
+  search.value = "";
+  tag.value = "";
+  sort.value = "relevance";
+  update();
+  search.focus();
+});
+document.querySelector(".toolbar").hidden = false;
+render();

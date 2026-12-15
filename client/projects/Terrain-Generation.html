@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Terrain Generation — Hudson Gouge</title>
+    <meta name="author" content="Hudson Gouge" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="preload" href="/static/fonts/fraunces-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/static/fonts/inter-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link href="/static/CSS/style.css?v=6" rel="stylesheet" />
+
+  <link href="/static/CSS/project.css?v=8" rel="stylesheet" />
+  <meta name="description" content="An unfinished, discontinued AI experiment in generating rocky planets from a seed. I asked Claude Opus 5.5 to prototype the simulation in Rust." />
+  <link rel="canonical" href="https://hudsongouge.com/projects/Terrain-Generation.html" />
+
+  </head>
+  <body>
+    <a class="skip" href="#main-content">Skip to content</a>
+    <header>
+      <nav class="wrap" aria-label="Main">
+        <a class="brand" href="/" aria-label="Hudson Gouge home">
+          <img src="/favicon.svg" alt="" width="38" height="38" />
+          <span>Hudson Gouge</span>
+        </a>
+        <a href="/" >About</a>
+        <a href="/archive/" >Archive</a>
+        <a href="mailto:hudson.gouge@icloud.com" class="contact">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+    <main class="wrap" id="main-content">
+
+  <article>
+    <a href="/archive/">← Project archive</a>
+    <h1>Terrain Generation</h1>
+    <div class="metadata">
+
+      <a href="https://github.com/hg0428/terrain-generation">Source code ↗</a>
+    </div>
+
+      <p>I asked Claude Opus 5.5 to build a Rust prototype that could generate a rocky planet from a seed, including its elevation and geology. The experiment was discontinued before completion.<br><br>The prototype represents the planet on a geodesic sphere and runs stages for crust formation, tectonics, erosion, impacts, and volcanism. A CLI exports maps and globes from Zarr v3 world data, and Python bindings expose the underlying fields as NumPy arrays.<br><br>The Earth-like preset could produce too much land and overly steep relief. Some elevation queries also changed inconsistently with scale. The repository documents both issues and preserves the Earth-like globe and simulated lunar surface shown below.<br><br><a href="/projects/Terrain-Renderer.html">Terrain Renderer</a>, the companion prototype, turned exported elevation into tiles it could stream as the camera moved.</p>
+
+      <div class="gallery">
+
+          <a href="/static/Media/images/projects/terrain-generation-earthlike.webp"><img src="/static/Media/images/projects/terrain-generation-earthlike.webp" loading="lazy" alt="Terrain Generation screenshot 1" /></a>
+
+          <a href="/static/Media/images/projects/terrain-generation-moon.webp"><img src="/static/Media/images/projects/terrain-generation-moon.webp" loading="lazy" alt="Terrain Generation screenshot 2" /></a>
+
+      </div>
+
+      <div class="tags">
+        <a href="/archive/?tag=rust">Rust</a><a href="/archive/?tag=procedural%20generation">Procedural generation</a><a href="/archive/?tag=ai-generated%20prototype">AI-generated prototype</a><a href="/archive/?tag=planetary%20simulation">Planetary simulation</a><a href="/archive/?tag=geology">Geology</a><a href="/archive/?tag=terrain">Terrain</a><a href="/archive/?tag=zarr">Zarr</a><a href="/archive/?tag=python">Python</a><a href="/archive/?tag=numpy">NumPy</a><a href="/archive/?tag=discontinued">Discontinued</a>
+      </div>
+
+  </article>
+
+    </main>
+    <footer>
+      <div class="wrap">
+        <span>© 2026 Hudson Gouge</span>
+        <a href="mailto:hudson.gouge@icloud.com">hudson.gouge@icloud.com</a>
+        <a href="tel:+14236912822">+1 (423) 691-2822</a>
+      </div>
+    </footer>
+
+  </body>
+</html>

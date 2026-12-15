@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>bithandler — Hudson Gouge</title>
+    <meta name="author" content="Hudson Gouge" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="preload" href="/static/fonts/fraunces-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/static/fonts/inter-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link href="/static/CSS/style.css?v=6" rel="stylesheet" />
+
+  <link href="/static/CSS/project.css?v=8" rel="stylesheet" />
+  <meta name="description" content="A C++17 library for building, reading, and serializing sequences of bits. It supports both bit orders within a byte, including the packing used by my SCIFF image format." />
+  <link rel="canonical" href="https://hudsongouge.com/projects/bithandler.html" />
+
+  </head>
+  <body>
+    <a class="skip" href="#main-content">Skip to content</a>
+    <header>
+      <nav class="wrap" aria-label="Main">
+        <a class="brand" href="/" aria-label="Hudson Gouge home">
+          <img src="/favicon.svg" alt="" width="38" height="38" />
+          <span>Hudson Gouge</span>
+        </a>
+        <a href="/" >About</a>
+        <a href="/archive/" >Archive</a>
+        <a href="mailto:hudson.gouge@icloud.com" class="contact">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+    <main class="wrap" id="main-content">
+
+  <article>
+    <a href="/archive/">← Project archive</a>
+    <h1>bithandler</h1>
+    <div class="metadata">
+
+      <a href="https://github.com/hg0428/bithandler">Source code ↗</a>
+    </div>
+
+      <p>I made <strong>bithandler</strong> for binary formats that store values at widths that don’t line up with byte boundaries. Its <code>bitarray</code> lets callers add or remove fixed-width integers at either end of a sequence, inspect individual bits, and save the result to bytes or a file.<br><br>The library treats the order of bits in an integer and the packing of bits within a byte as separate choices. That lets the same API work with both conventional most-significant-bit-first packing and the least-significant-bit-first packing used by <a href="/projects/SCIFF-v3.html">SCIFF v3</a>. A caller can pass the original bit count when reading the bytes back so padding doesn’t become part of the data.<br><br>The source is available under the MIT license and ships with CMake support, examples, and tests.</p>
+
+      <div class="tags">
+        <a href="/archive/?tag=c%2B%2B">C++</a><a href="/archive/?tag=binary%20format">Binary format</a><a href="/archive/?tag=bitarray">Bitarray</a><a href="/archive/?tag=bitstream">Bitstream</a><a href="/archive/?tag=library">Library</a><a href="/archive/?tag=cmake">CMake</a><a href="/archive/?tag=sciff">SCIFF</a><a href="/archive/?tag=open%20source">Open source</a>
+      </div>
+
+  </article>
+
+    </main>
+    <footer>
+      <div class="wrap">
+        <span>© 2026 Hudson Gouge</span>
+        <a href="mailto:hudson.gouge@icloud.com">hudson.gouge@icloud.com</a>
+        <a href="tel:+14236912822">+1 (423) 691-2822</a>
+      </div>
+    </footer>
+
+  </body>
+</html>

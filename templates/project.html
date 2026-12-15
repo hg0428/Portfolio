@@ -1,47 +1,46 @@
 {% extends "base.html" %}
 
-{% block title %}Hudson Gouge - {{project.title}}{% endblock %}
-
+{% block title %}{{ project.title }} — Hudson Gouge{% endblock %}
 {% block head_extra %}
-  <link href="/static/CSS/project.css" rel="stylesheet" type="text/css" />
-  {# <meta name="theme-color" media="(prefers-color-scheme: light)" content="#e0e0e0" /> #}
-  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#333333" />
-  <meta name="description" content="{{project.shortDescription}}" />
+  <link href="/static/CSS/project.css?v=8" rel="stylesheet" />
+  <meta name="description" content="{{ project.summary | striptags }}" />
+  <link rel="canonical" href="https://hudsongouge.com{{ project.url }}" />
 {% endblock %}
 
 {% block content %}
-  <div class="project-info">
-    <div class="project-images gallery" id="image-gallery">
-      {%for image in project.images%}
-      <img class="project-image gallery_item" src="{{image}}" alt="project image" />
-      {%endfor%}
+  <article>
+    <a href="/archive/">← Project archive</a>
+    <h1>{{ project.title }}</h1>
+    <div class="metadata">
+      {% if project.myAge %}<span>Age {{ project.myAge }}</span>{% endif %}
+      {% if project.linesOfCode %}<span>{{ project.linesOfCode }} lines of code</span>{% endif %}
+      {% if project.link %}<a href="{{ project.link }}">Visit project ↗</a>{% endif %}
+      {% if project.code %}<a href="{{ project.code }}">Source code ↗</a>{% endif %}
     </div>
-    <h1 class="project-title">{{project.title}}</h1>
-    <div id="project-links">
-      {% if project.link %}
-      <div class="text-center">
-        <a href="{{project.link}}" target="_blank" rel="noopener noreferrer">Visit</a>
-      </div>
-      {%endif%}
-      {% if project.code %}
-      <div class="text-center">
-        <a href="{{project.code}}" target="_blank" rel="noopener noreferrer">Code</a>
-      </div>
-      {%endif%}
-    </div>
-    {% if project.myAge %}
-    <div class="card-my-age">My Age: <span class="age">{{project.myAge}}</span></div>
-    {%endif%}
-    {% if project.linesOfCode %}
-    <div class="card-lines">Lines of Code: <span class="lines">{{project.linesOfCode}}</span></div>
-    {%endif%}
+    {% if project.fullDescription or project.summary %}
+      <p>{{ (project.fullDescription or project.summary) | safe }}</p>
+    {% endif %}
     {% if project.youtube %}
-    <iframe width="560" height="315" src="{{project.youtube}}" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share;" allowfullscreen></iframe>
-    {%endif%}
-    {% if project.fullDescription %}
-    <p class="project-description">{{project.fullDescription | safe}}</p>
-    {%else%}
-    <p class="project-description">{{project.shortDescription | safe}}</p>
-    {%endif%}
-  </div>
+      <iframe src="{{ project.youtube }}" title="{{ project.title }} video" loading="lazy" allowfullscreen></iframe>
+    {% endif %}
+    {% if project.images | length %}
+      <div class="gallery{% if project.imageLayout == 'portrait' %} gallery--portrait{% endif %}">
+        {% for image in project.images %}
+          {% if image.src %}
+            <figure>
+              <a href="{{ image.src }}"><img src="{{ image.src }}" loading="lazy" alt="{{ image.alt }}"{% if image.width and image.height %} width="{{ image.width }}" height="{{ image.height }}"{% endif %} /></a>
+              {% if image.caption %}<figcaption>{{ image.caption }}</figcaption>{% endif %}
+            </figure>
+          {% else %}
+          <a href="{{ image }}"><img src="{{ image }}" loading="lazy" alt="{{ project.title }} screenshot {{ loop.index }}" /></a>
+          {% endif %}
+        {% endfor %}
+      </div>
+    {% endif %}
+    {% if project.tags | length %}
+      <div class="tags">
+        {% for tag in project.tags %}<a href="/archive/?tag={{ tag | tagQuery }}">{{ tag | tagName }}</a>{% endfor %}
+      </div>
+    {% endif %}
+  </article>
 {% endblock %}

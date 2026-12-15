@@ -11,7 +11,7 @@
     "sharp": "^0.34.5"
   },
   "scripts": {
-    "start": "bun index.ts",
+    "start": "bun run build && bun index.ts",
     "build": "bun build.ts"
   }
 }

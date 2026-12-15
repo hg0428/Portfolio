@@ -1,107 +1,72 @@
 <!doctype html>
-<html data-theme="light" lang="en-US">
-	<head>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="language" content="en-US" />
-		<title>Hudson Gouge - Time Accountability</title>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Time Accountability — Hudson Gouge</title>
+    <meta name="author" content="Hudson Gouge" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="preload" href="/static/fonts/fraunces-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/static/fonts/inter-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link href="/static/CSS/style.css?v=6" rel="stylesheet" />
 
-		<!-- Favicons & manifest -->
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
-		<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
-		<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-		<link rel="manifest" href="/site.webmanifest" />
-
-		<!-- Stylesheets & fonts -->
-		<link href="/static/CSS/style.css?v=3" rel="stylesheet" type="text/css" />
-		<link
-			href="/static/CSS/profile-icons.css?v=3"
-			rel="stylesheet"
-			type="text/css"
-		/>
-		<link href="/static/CSS/neumorphism.css" rel="stylesheet" type="text/css" />
-		<link rel="preconnect" href="https://fonts.googleapis.com" />
-		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-		<link
-			href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
-			rel="stylesheet"
-		/>
-
-		
-  <link href="/static/CSS/project.css" rel="stylesheet" type="text/css" />
-  
-  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#333333" />
+  <link href="/static/CSS/project.css?v=8" rel="stylesheet" />
   <meta name="description" content="An application that lets you log your activities hour by hour, along with daily notes, and summaries. It also has an AI analyzation system powered by Ollama. This is unfinished and just a prototype for now. Built on WindSurf in collaboration with Claude and Gemini AI." />
+  <link rel="canonical" href="https://hudsongouge.com/projects/Time-Accountability.html" />
 
-	</head>
+  </head>
+  <body>
+    <a class="skip" href="#main-content">Skip to content</a>
+    <header>
+      <nav class="wrap" aria-label="Main">
+        <a class="brand" href="/" aria-label="Hudson Gouge home">
+          <img src="/favicon.svg" alt="" width="38" height="38" />
+          <span>Hudson Gouge</span>
+        </a>
+        <a href="/" >About</a>
+        <a href="/archive/" >Archive</a>
+        <a href="mailto:hudson.gouge@icloud.com" class="contact">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+    <main class="wrap" id="main-content">
 
-	<body>
-		<nav
-			aria-labelledby="primary-navigation"
-			class="horizontal-full"
-			id="topbar"
-		>
-			<a class="invisilink title-text" href="/">Hudson Gouge</a>
-			<menu class="compressed large-screen-only">
-				<a class="invisilink" href="/">Home</a>
-				<a class="invisilink" href="/archive">Archive</a>
-			</menu>
-			<button
-				class="nav-toggle small-screen-only"
-				type="button"
-				aria-expanded="false"
-				aria-controls="mobile-nav"
-				aria-label="Open menu"
-			>
-				<span class="nav-toggle-bars" aria-hidden="true"
-					><span></span><span></span><span></span
-				></span>
-			</button>
-		</nav>
-		<div class="nav-backdrop small-screen-only" aria-hidden="true"></div>
-		<nav
-			class="nav-drawer small-screen-only"
-			id="mobile-nav"
-			aria-label="Mobile"
-		>
-			<a class="invisilink" href="/">Home</a>
-			<a class="invisilink" href="/archive">Archive</a>
-		</nav>
+  <article>
+    <a href="/archive/">← Project archive</a>
+    <h1>Time Accountability</h1>
+    <div class="metadata">
+      <span>Age 16</span>
 
-		
-  <div class="project-info">
-    <div class="project-images gallery" id="image-gallery">
-      
-      <img class="project-image gallery_item" src="/static/Media/images/projects/accountability.jpeg" alt="project image" />
-      
+      <a href="https://github.com/hg0428/Accountability">Visit project ↗</a>
+      <a href="https://github.com/hg0428/Accountability">Source code ↗</a>
     </div>
-    <h1 class="project-title">Time Accountability</h1>
-    <div id="project-links">
-      
-      <div class="text-center">
-        <a href="https://github.com/hg0428/Accountability" target="_blank" rel="noopener noreferrer">Visit</a>
-      </div>
-      
-      
-      <div class="text-center">
-        <a href="https://github.com/hg0428/Accountability" target="_blank" rel="noopener noreferrer">Code</a>
-      </div>
-      
-    </div>
-    
-    <div class="card-my-age">My Age: <span class="age">16</span></div>
-    
-    
-    
-    
-    <p class="project-description">An application that lets you log your activities hour by hour, along with daily notes, and summaries. It also has an AI analyzation system powered by Ollama. This is unfinished and just a prototype for now.</p>
-    
-  </div>
 
+      <p>An application that lets you log your activities hour by hour, along with daily notes, and summaries. It also has an AI analyzation system powered by Ollama. This is unfinished and just a prototype for now.</p>
 
-		<footer>© 2026 Hudson Gouge</footer>
-		<script src="/static/Javascript/script.js?v=3" defer></script>
-		
-	</body>
+      <div class="gallery">
+
+          <a href="/static/Media/images/projects/accountability.jpeg"><img src="/static/Media/images/projects/accountability.jpeg" loading="lazy" alt="Time Accountability screenshot 1" /></a>
+
+      </div>
+
+      <div class="tags">
+        <a href="/archive/?tag=python">Python</a><a href="/archive/?tag=pyqt6">PyQt6</a><a href="/archive/?tag=app">App</a><a href="/archive/?tag=accountability">Accountability</a>
+      </div>
+
+  </article>
+
+    </main>
+    <footer>
+      <div class="wrap">
+        <span>© 2026 Hudson Gouge</span>
+        <a href="mailto:hudson.gouge@icloud.com">hudson.gouge@icloud.com</a>
+        <a href="tel:+14236912822">+1 (423) 691-2822</a>
+      </div>
+    </footer>
+
+  </body>
 </html>

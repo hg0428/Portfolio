@@ -1,12 +1,8 @@
 [
   {
-    "role": "Lead AI Engineer",
-    "company": "Projxon AI",
-    "url": "https://projxon.ai",
-    "start": "Mar 2026",
-    "end": "Present",
-    "location": "Remote",
-    "description": "Leading custom AI training for clients — pre-training, SFT, RLVR, and DPO — alongside proprietary training pipelines and model architectures. Large-scale data processing and quality filtering for training corpora."
+    "role": "Independent AI researcher",
+    "url": "/archive/?tag=projxon%20ai",
+    "description": "Projxon AI is the name I use for my independent research on training and evaluating small language models."
   },
   {
     "role": "Contributing Writer",

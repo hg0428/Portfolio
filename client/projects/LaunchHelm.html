@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LaunchHelm — Hudson Gouge</title>
+    <meta name="author" content="Hudson Gouge" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="preload" href="/static/fonts/fraunces-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/static/fonts/inter-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link href="/static/CSS/style.css?v=6" rel="stylesheet" />
+
+  <link href="/static/CSS/project.css?v=8" rel="stylesheet" />
+  <meta name="description" content="I founded LaunchHelm so researchers can track model training, request changes during a run, and see when those changes take effect." />
+  <link rel="canonical" href="https://hudsongouge.com/projects/LaunchHelm.html" />
+
+  </head>
+  <body>
+    <a class="skip" href="#main-content">Skip to content</a>
+    <header>
+      <nav class="wrap" aria-label="Main">
+        <a class="brand" href="/" aria-label="Hudson Gouge home">
+          <img src="/favicon.svg" alt="" width="38" height="38" />
+          <span>Hudson Gouge</span>
+        </a>
+        <a href="/" >About</a>
+        <a href="/archive/" >Archive</a>
+        <a href="mailto:hudson.gouge@icloud.com" class="contact">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+    <main class="wrap" id="main-content">
+
+  <article>
+    <a href="/archive/">← Project archive</a>
+    <h1>LaunchHelm</h1>
+    <div class="metadata">
+
+      <a href="https://launchhelm.com/">Visit project ↗</a>
+
+    </div>
+
+      <p>I built LaunchHelm for the moment a training metric tells you something needs to change. The Python SDK connects to an existing training loop and streams metrics such as loss and throughput to a dashboard. Researchers can compare a run against a baseline, request a learning-rate change, or save a checkpoint.<br><br>The training code declares which controls are available and when it can safely act on them. In the public demo below, an operator notices that loss has plateaued and requests a lower learning rate. The training loop handles the request at a point it has declared safe. The dashboard records that the new rate of 0.0005 was applied at step 18,000.<br><br>The <a href="https://pypi.org/project/launchhelm/">Python SDK is published on PyPI</a>. The <a href="https://launchhelm.com/docs/getting-started/">quickstart</a> walks through logging a first run, and the <a href="https://launchhelm.com/docs/control/">live control guide</a> shows how to add a setting the dashboard can change.</p>
+
+      <div class="gallery">
+
+            <figure>
+              <a href="/static/Media/images/featured/launchhelm/dashboard-demo.webp"><img src="/static/Media/images/featured/launchhelm/dashboard-demo.webp" loading="lazy" alt="LaunchHelm demo dashboard comparing validation loss against a baseline, with a learning-rate change marked Applied at step 18,000." width="1232" height="692" /></a>
+              <figcaption>Public demo run. The controls history records the learning-rate change alongside the validation-loss chart.</figcaption>
+            </figure>
+
+      </div>
+
+      <div class="tags">
+        <a href="/archive/?tag=ai%20training">AI training</a><a href="/archive/?tag=experiment%20tracking">Experiment tracking</a><a href="/archive/?tag=live%20control">Live control</a><a href="/archive/?tag=python">Python</a><a href="/archive/?tag=pytorch">PyTorch</a>
+      </div>
+
+  </article>
+
+    </main>
+    <footer>
+      <div class="wrap">
+        <span>© 2026 Hudson Gouge</span>
+        <a href="mailto:hudson.gouge@icloud.com">hudson.gouge@icloud.com</a>
+        <a href="tel:+14236912822">+1 (423) 691-2822</a>
+      </div>
+    </footer>
+
+  </body>
+</html>

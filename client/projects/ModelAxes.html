@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ModelAxes — Hudson Gouge</title>
+    <meta name="author" content="Hudson Gouge" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="preload" href="/static/fonts/fraunces-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/static/fonts/inter-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link href="/static/CSS/style.css?v=6" rel="stylesheet" />
+
+  <link href="/static/CSS/project.css?v=8" rel="stylesheet" />
+  <meta name="description" content="I built a benchmark and dashboard to compare language models on 4,205 knowledge and math questions. Models lose points for wrong answers and can admit uncertainty without penalty." />
+  <link rel="canonical" href="https://hudsongouge.com/projects/ModelAxes.html" />
+
+  </head>
+  <body>
+    <a class="skip" href="#main-content">Skip to content</a>
+    <header>
+      <nav class="wrap" aria-label="Main">
+        <a class="brand" href="/" aria-label="Hudson Gouge home">
+          <img src="/favicon.svg" alt="" width="38" height="38" />
+          <span>Hudson Gouge</span>
+        </a>
+        <a href="/" >About</a>
+        <a href="/archive/" >Archive</a>
+        <a href="mailto:hudson.gouge@icloud.com" class="contact">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+    <main class="wrap" id="main-content">
+
+  <article>
+    <a href="/archive/">← Project archive</a>
+    <h1>ModelAxes</h1>
+    <div class="metadata">
+
+      <a href="https://modelaxes.com/">Visit project ↗</a>
+
+    </div>
+
+      <p>Two models can answer the same number of questions correctly and still behave very differently when they’re unsure. I built <strong>ModelAxes</strong> to make that difference visible. A correct answer earns credit, an incorrect answer costs points, and a model can say “I don’t know” without a penalty.<br><br>For the first release in September 2026, I assembled <strong>4,205 held-out questions</strong> across two benchmarks. <strong>Knowledge Depth</strong> tests factual recall as the subjects get more obscure. I track how often models invent facts about fictional subjects separately from the knowledge score. <strong>Ballpark</strong> tests calculation and estimation without tools. A narrow range that contains the answer earns more credit than a broad one, and larger errors cost more.<br><br>I built the evaluation pipeline in Python, stored results in DuckDB, and developed the interactive charts with Next.js and D3. The <a href="https://modelaxes.com/compare">comparison dashboard</a> shows how changing a model’s reasoning settings affects its scores and cost per task. I published the <a href="https://modelaxes.com/methodology">scoring methodology</a> and a separate set of sample questions so readers can inspect the benchmark without exposing the test set.</p>
+
+      <div class="gallery">
+
+          <a href="/static/Media/images/projects/modelaxes.png"><img src="/static/Media/images/projects/modelaxes.png" loading="lazy" alt="ModelAxes screenshot 1" /></a>
+
+      </div>
+
+      <div class="tags">
+        <a href="/archive/?tag=ai">AI</a><a href="/archive/?tag=ai%20research">AI research</a><a href="/archive/?tag=benchmark">Benchmark</a><a href="/archive/?tag=evaluation">Evaluation</a><a href="/archive/?tag=llm">LLM</a><a href="/archive/?tag=model%20comparison">Model comparison</a><a href="/archive/?tag=knowledge">Knowledge</a><a href="/archive/?tag=math">Math</a><a href="/archive/?tag=hallucination">Hallucination</a><a href="/archive/?tag=python">Python</a><a href="/archive/?tag=duckdb">DuckDB</a><a href="/archive/?tag=next.js">Next.js</a><a href="/archive/?tag=typescript">TypeScript</a><a href="/archive/?tag=d3">D3</a><a href="/archive/?tag=data%20visualization">Data visualization</a>
+      </div>
+
+  </article>
+
+    </main>
+    <footer>
+      <div class="wrap">
+        <span>© 2026 Hudson Gouge</span>
+        <a href="mailto:hudson.gouge@icloud.com">hudson.gouge@icloud.com</a>
+        <a href="tel:+14236912822">+1 (423) 691-2822</a>
+      </div>
+    </footer>
+
+  </body>
+</html>

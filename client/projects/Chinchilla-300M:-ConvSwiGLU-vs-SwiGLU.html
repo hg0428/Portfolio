@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Chinchilla 300M: ConvSwiGLU vs SwiGLU — Hudson Gouge</title>
+    <meta name="author" content="Hudson Gouge" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="preload" href="/static/fonts/fraunces-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/static/fonts/inter-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link href="/static/CSS/style.css?v=6" rel="stylesheet" />
+
+  <link href="/static/CSS/project.css?v=8" rel="stylesheet" />
+  <meta name="description" content="I compared two feed-forward layers in otherwise identical 300M-parameter language models. ConvSwiGLU reduced validation loss by 5.6% on held-out Wikipedia text." />
+  <link rel="canonical" href="https://hudsongouge.com/projects/Chinchilla-300M%3A-ConvSwiGLU-vs-SwiGLU.html" />
+
+  </head>
+  <body>
+    <a class="skip" href="#main-content">Skip to content</a>
+    <header>
+      <nav class="wrap" aria-label="Main">
+        <a class="brand" href="/" aria-label="Hudson Gouge home">
+          <img src="/favicon.svg" alt="" width="38" height="38" />
+          <span>Hudson Gouge</span>
+        </a>
+        <a href="/" >About</a>
+        <a href="/archive/" >Archive</a>
+        <a href="mailto:hudson.gouge@icloud.com" class="contact">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+    <main class="wrap" id="main-content">
+
+  <article>
+    <a href="/archive/">← Project archive</a>
+    <h1>Chinchilla 300M: ConvSwiGLU vs SwiGLU</h1>
+    <div class="metadata">
+      <span>Age 18</span>
+
+      <a href="https://huggingface.co/hudsongouge/Chinchilla-300M-FFN-ConvSwiGLU">Visit project ↗</a>
+
+    </div>
+
+      <p>A paired release of two ~300M-parameter language models trained under identical Chinchilla-optimal conditions (~20 tokens/parameter, ~6B tokens each) on <code>open-index/open-wikipedia-markdown</code>, differing only in the feed-forward block: standard dense SwiGLU vs <strong>ConvSwiGLU</strong> — SwiGLU with a depthwise causal 1D convolution (kernel k=2) and extra SiLU between the gated activation and down-projection, following the <a href="https://arxiv.org/abs/2512.14693">Universal Reasoning Model</a> design.<br><br>Shared stack: 18-layer decoder-only transformer, GQA (14 Q / 14 KV heads, d=896, 16k BPE), RMSNorm, RoPE, tied embeddings. Training uses Token Superposition Training (TST, bag size s=6, 30% of steps), Multi-Token Prediction (MTP depth 1, weight 0.1), Aurora on 2D matrix weights + AdamW on embeddings/norms/conv, WSD LR schedule, and NVFP4 precision via Transformer Engine on an NVIDIA RTX 5090 (~36.5k steps, train shards <code>en-00001</code>–<code>en-00004</code>, val shard <code>en-00014</code>).<br><br><strong>Results</strong> (next-token CE val loss on held-out shard <code>en-00014</code>, main head only):<br>• <a href="https://huggingface.co/hudsongouge/Chinchilla-300M-FFN-Swiglu">SwiGLU baseline</a> — 299.3M params, phase-1 (TST end) 4.768, <strong>final 2.664</strong><br>• <a href="https://huggingface.co/hudsongouge/Chinchilla-300M-FFN-ConvSwiGLU">ConvSwiGLU</a> — 299.4M params (+0.05%), phase-1 4.774, <strong>final 2.515</strong> (−0.149 nats vs SwiGLU)<br><br>Phase 1 (TST) was effectively tied. ConvSwiGLU lagged early in recovery (e.g. step 16k: 2.810 vs 2.530) but crossed SwiGLU around step 28k and finished stronger — at step 36k, 2.516 vs 2.668. Training logs on <a href="https://wandb.ai/hg0428/urm-conv-swiglu-300m">W&amp;B</a>. Each repo ships <code>modeling_chinchilla_300m.py</code> for self-contained inference. This experiment scales up the TST + MTP=1 recipe from my AOMTS screening series to Chinchilla-optimal budget while isolating the FFN architecture variable.</p>
+
+      <div class="tags">
+        <a href="/archive/?tag=ai">AI</a><a href="/archive/?tag=llm">LLM</a><a href="/archive/?tag=pytorch">PyTorch</a><a href="/archive/?tag=transformer">Transformer</a><a href="/archive/?tag=pretraining">Pretraining</a><a href="/archive/?tag=ai%20training">AI training</a><a href="/archive/?tag=ai%20research">AI research</a><a href="/archive/?tag=projxon%20ai">Projxon AI</a><a href="/archive/?tag=conv-swiglu">Conv-swiglu</a><a href="/archive/?tag=swiglu">SwiGLU</a><a href="/archive/?tag=chinchilla-optimal">Chinchilla-optimal</a><a href="/archive/?tag=token%20superposition%20training">Token superposition training</a><a href="/archive/?tag=multi-token%20prediction">Multi-token prediction</a><a href="/archive/?tag=aurora%20optimizer">Aurora optimizer</a><a href="/archive/?tag=rtx%205090">RTX 5090</a><a href="/archive/?tag=from%20scratch">From scratch</a><a href="/archive/?tag=hugging%20face">Hugging Face</a>
+      </div>
+
+  </article>
+
+    </main>
+    <footer>
+      <div class="wrap">
+        <span>© 2026 Hudson Gouge</span>
+        <a href="mailto:hudson.gouge@icloud.com">hudson.gouge@icloud.com</a>
+        <a href="tel:+14236912822">+1 (423) 691-2822</a>
+      </div>
+    </footer>
+
+  </body>
+</html>

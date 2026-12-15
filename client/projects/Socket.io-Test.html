@@ -1,107 +1,72 @@
 <!doctype html>
-<html data-theme="light" lang="en-US">
-	<head>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="language" content="en-US" />
-		<title>Hudson Gouge - Socket.io Test</title>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Socket.io Test — Hudson Gouge</title>
+    <meta name="author" content="Hudson Gouge" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="preload" href="/static/fonts/fraunces-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/static/fonts/inter-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link href="/static/CSS/style.css?v=6" rel="stylesheet" />
 
-		<!-- Favicons & manifest -->
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
-		<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
-		<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-		<link rel="manifest" href="/site.webmanifest" />
+  <link href="/static/CSS/project.css?v=8" rel="stylesheet" />
+  <meta name="description" content="Uses Express.js and Socket.io to create a basic 2d online multiplayer game." />
+  <link rel="canonical" href="https://hudsongouge.com/projects/Socket.io-Test.html" />
 
-		<!-- Stylesheets & fonts -->
-		<link href="/static/CSS/style.css?v=3" rel="stylesheet" type="text/css" />
-		<link
-			href="/static/CSS/profile-icons.css?v=3"
-			rel="stylesheet"
-			type="text/css"
-		/>
-		<link href="/static/CSS/neumorphism.css" rel="stylesheet" type="text/css" />
-		<link rel="preconnect" href="https://fonts.googleapis.com" />
-		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-		<link
-			href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
-			rel="stylesheet"
-		/>
+  </head>
+  <body>
+    <a class="skip" href="#main-content">Skip to content</a>
+    <header>
+      <nav class="wrap" aria-label="Main">
+        <a class="brand" href="/" aria-label="Hudson Gouge home">
+          <img src="/favicon.svg" alt="" width="38" height="38" />
+          <span>Hudson Gouge</span>
+        </a>
+        <a href="/" >About</a>
+        <a href="/archive/" >Archive</a>
+        <a href="mailto:hudson.gouge@icloud.com" class="contact">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+    <main class="wrap" id="main-content">
 
-		
-  <link href="/static/CSS/project.css" rel="stylesheet" type="text/css" />
-  
-  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#333333" />
-  <meta name="description" content="Uses Express.js and Socket.io to create a basic 2d online multiplayer game. " />
+  <article>
+    <a href="/archive/">← Project archive</a>
+    <h1>Socket.io Test</h1>
+    <div class="metadata">
+      <span>Age 13</span>
 
-	</head>
-
-	<body>
-		<nav
-			aria-labelledby="primary-navigation"
-			class="horizontal-full"
-			id="topbar"
-		>
-			<a class="invisilink title-text" href="/">Hudson Gouge</a>
-			<menu class="compressed large-screen-only">
-				<a class="invisilink" href="/">Home</a>
-				<a class="invisilink" href="/archive">Archive</a>
-			</menu>
-			<button
-				class="nav-toggle small-screen-only"
-				type="button"
-				aria-expanded="false"
-				aria-controls="mobile-nav"
-				aria-label="Open menu"
-			>
-				<span class="nav-toggle-bars" aria-hidden="true"
-					><span></span><span></span><span></span
-				></span>
-			</button>
-		</nav>
-		<div class="nav-backdrop small-screen-only" aria-hidden="true"></div>
-		<nav
-			class="nav-drawer small-screen-only"
-			id="mobile-nav"
-			aria-label="Mobile"
-		>
-			<a class="invisilink" href="/">Home</a>
-			<a class="invisilink" href="/archive">Archive</a>
-		</nav>
-
-		
-  <div class="project-info">
-    <div class="project-images gallery" id="image-gallery">
-      
-      <img class="project-image gallery_item" src="/static/Media/images/projects/socketio.jpeg" alt="project image" />
-      
+      <a href="https://socketio-test.hg0428.repl.co">Visit project ↗</a>
+      <a href="https://replit.com/@hg0428/Socketio-Test">Source code ↗</a>
     </div>
-    <h1 class="project-title">Socket.io Test</h1>
-    <div id="project-links">
-      
-      <div class="text-center">
-        <a href="https://socketio-test.hg0428.repl.co" target="_blank" rel="noopener noreferrer">Visit</a>
-      </div>
-      
-      
-      <div class="text-center">
-        <a href="https://replit.com/@hg0428/Socketio-Test" target="_blank" rel="noopener noreferrer">Code</a>
-      </div>
-      
-    </div>
-    
-    <div class="card-my-age">My Age: <span class="age">13</span></div>
-    
-    
-    
-    
-    <p class="project-description">Uses Express.js and Socket.io to create a basic 2d online multiplayer game. </p>
-    
-  </div>
 
+      <p>Uses Express.js and Socket.io to create a basic 2d online multiplayer game. </p>
 
-		<footer>© 2026 Hudson Gouge</footer>
-		<script src="/static/Javascript/script.js?v=3" defer></script>
-		
-	</body>
+      <div class="gallery">
+
+          <a href="/static/Media/images/projects/socketio.jpeg"><img src="/static/Media/images/projects/socketio.jpeg" loading="lazy" alt="Socket.io Test screenshot 1" /></a>
+
+      </div>
+
+      <div class="tags">
+        <a href="/archive/?tag=html">HTML</a><a href="/archive/?tag=css">CSS</a><a href="/archive/?tag=javascript">JavaScript</a><a href="/archive/?tag=canvas-game">Canvas-game</a><a href="/archive/?tag=canvas">Canvas</a><a href="/archive/?tag=2d">2D</a><a href="/archive/?tag=game">Game</a><a href="/archive/?tag=game%20engine">Game engine</a><a href="/archive/?tag=game%20development">Game development</a><a href="/archive/?tag=socket.io">Socket.IO</a><a href="/archive/?tag=express.js">Express.js</a><a href="/archive/?tag=node.js">Node.js</a>
+      </div>
+
+  </article>
+
+    </main>
+    <footer>
+      <div class="wrap">
+        <span>© 2026 Hudson Gouge</span>
+        <a href="mailto:hudson.gouge@icloud.com">hudson.gouge@icloud.com</a>
+        <a href="tel:+14236912822">+1 (423) 691-2822</a>
+      </div>
+    </footer>
+
+  </body>
 </html>

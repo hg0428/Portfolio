@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AOMTS — Hudson Gouge</title>
+    <meta name="author" content="Hudson Gouge" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="preload" href="/static/fonts/fraunces-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/static/fonts/inter-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link href="/static/CSS/style.css?v=6" rel="stylesheet" />
+
+  <link href="/static/CSS/project.css?v=8" rel="stylesheet" />
+  <meta name="description" content="I trained nine 100M-parameter language models for 3,000 steps each. Combining token superposition with one extra prediction head produced the lowest validation loss." />
+  <link rel="canonical" href="https://hudsongouge.com/projects/AOMTS.html" />
+
+  </head>
+  <body>
+    <a class="skip" href="#main-content">Skip to content</a>
+    <header>
+      <nav class="wrap" aria-label="Main">
+        <a class="brand" href="/" aria-label="Hudson Gouge home">
+          <img src="/favicon.svg" alt="" width="38" height="38" />
+          <span>Hudson Gouge</span>
+        </a>
+        <a href="/" >About</a>
+        <a href="/archive/" >Archive</a>
+        <a href="mailto:hudson.gouge@icloud.com" class="contact">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+    <main class="wrap" id="main-content">
+
+  <article>
+    <a href="/archive/">← Project archive</a>
+    <h1>AOMTS</h1>
+    <div class="metadata">
+      <span>Age 18</span>
+
+      <a href="https://huggingface.co/collections/hudsongouge/aomts-aurora-optimized-multi-token-superposition">Visit project ↗</a>
+
+    </div>
+
+      <p><strong>AOMTS</strong> (Aurora Optimized Multi-Token Superposition) is a controlled ablation grid I ran to measure whether <a href="https://arxiv.org/abs/2605.06546">Token Superposition Training (TST)</a> and <a href="https://arxiv.org/abs/2412.19437">Multi-Token Prediction (MTP)</a> improve pretraining quality — alone and combined — before scaling winners to larger models.<br><br>All nine checkpoints share the same ~100M-parameter backbone (12 layers, d=512, 8 heads, SwiGLU FFN, 16k BPE, 2,048 context, RMSNorm, RoPE, tied embeddings) and an equal <strong>3,000-step</strong> budget on <code>open-index/open-wikipedia-markdown</code>. Aurora optimizes 2D matrix weights; AdamW handles embeddings and norms. TST runs use bag size s=6 (900 superposition steps compressing 12,288 raw tokens into 2,048 positions, then 2,100 recovery steps with optimizer/LR state carried over). MTP auxiliary heads (weight 0.1) are training-only and excluded from reported val loss.<br><br><strong>Key findings</strong> (validation loss in nats, lower is better; baseline = <a href="https://huggingface.co/hudsongouge/AOMTS-Base-100M-3k-0MTP-v1-run2">Base 0MTP run2</a> at 2.287):<br>• TST alone: ~0.073 nats improvement over baseline<br>• MTP=1 alone: ~0.011 nats improvement<br>• <strong>Best:</strong> TST + MTP=1 → <strong>2.205</strong> (<a href="https://huggingface.co/hudsongouge/AOMTS-TST-s6-100M-3k-1MTP-v1">AOMTS-TST-s6-100M-3k-1MTP-v1</a>)<br>• TST + MTP=2 did not beat MTP=1 at this scale (2.215 vs 2.205)<br>• Resetting optimizer state at TST phase 2 hurt quality (2.303 vs 2.214 for TST-only)<br>• Cosine LR underperformed WSD for MTP=1 baseline (2.355 vs 2.276)<br><br><strong>Full grid</strong> (sorted by val loss): TST+MTP=1 2.205 · TST-only 2.214 · TST+MTP=2 2.215 · Base+MTP=1 2.276 · Base+MTP=2 2.284 · Base 0MTP run2 2.287 · TST reset 2.303 · Base+MTP=1 cosine 2.355 · early Base 0MTP v1 2.376<br><br>Screening at ~100M / 3k steps was chosen because prior 200M–500M sweeps showed the winning configuration was usually ahead by step 2,000 — fast enough to run many conditions in parallel. Top candidates from this series informed my Chinchilla-optimal 300M ConvSwiGLU vs SwiGLU runs. Each repo includes <code>modeling_aomts.py</code> for inference.</p>
+
+      <div class="tags">
+        <a href="/archive/?tag=ai">AI</a><a href="/archive/?tag=llm">LLM</a><a href="/archive/?tag=pytorch">PyTorch</a><a href="/archive/?tag=transformer">Transformer</a><a href="/archive/?tag=pretraining">Pretraining</a><a href="/archive/?tag=ai%20training">AI training</a><a href="/archive/?tag=ai%20research">AI research</a><a href="/archive/?tag=projxon%20ai">Projxon AI</a><a href="/archive/?tag=token%20superposition%20training">Token superposition training</a><a href="/archive/?tag=multi-token%20prediction">Multi-token prediction</a><a href="/archive/?tag=aurora%20optimizer">Aurora optimizer</a><a href="/archive/?tag=ablation%20study">Ablation study</a><a href="/archive/?tag=from%20scratch">From scratch</a><a href="/archive/?tag=hugging%20face">Hugging Face</a>
+      </div>
+
+  </article>
+
+    </main>
+    <footer>
+      <div class="wrap">
+        <span>© 2026 Hudson Gouge</span>
+        <a href="mailto:hudson.gouge@icloud.com">hudson.gouge@icloud.com</a>
+        <a href="tel:+14236912822">+1 (423) 691-2822</a>
+      </div>
+    </footer>
+
+  </body>
+</html>

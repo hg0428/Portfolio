@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>HF Search — Hudson Gouge</title>
+    <meta name="author" content="Hudson Gouge" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="preload" href="/static/fonts/fraunces-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/static/fonts/inter-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link href="/static/CSS/style.css?v=6" rel="stylesheet" />
+
+  <link href="/static/CSS/project.css?v=8" rel="stylesheet" />
+  <meta name="description" content="A search tool I built with AI assistance for finding datasets on Hugging Face. It combines keyword matches with semantic similarity across dataset metadata and cards." />
+  <link rel="canonical" href="https://hudsongouge.com/projects/HF-Search.html" />
+
+  </head>
+  <body>
+    <a class="skip" href="#main-content">Skip to content</a>
+    <header>
+      <nav class="wrap" aria-label="Main">
+        <a class="brand" href="/" aria-label="Hudson Gouge home">
+          <img src="/favicon.svg" alt="" width="38" height="38" />
+          <span>Hudson Gouge</span>
+        </a>
+        <a href="/" >About</a>
+        <a href="/archive/" >Archive</a>
+        <a href="mailto:hudson.gouge@icloud.com" class="contact">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+    <main class="wrap" id="main-content">
+
+  <article>
+    <a href="/archive/">← Project archive</a>
+    <h1>HF Search</h1>
+    <div class="metadata">
+
+    </div>
+
+      <p>I built HF Search with AI assistance to make it easier to find datasets on Hugging Face. It indexes dataset metadata and cards, then combines OpenSearch keyword results with vector matches from pgvector. That lets a query match exact terms like a dataset name or surface datasets whose descriptions use different wording.<br><br>PostgreSQL stores versioned snapshots and the ingestion queue. Workers can reclaim jobs interrupted by a restart, and a new snapshot becomes searchable only after the indexing steps finish. When OpenSearch is unavailable, the API can still serve keyword results from PostgreSQL.<br><br>The TypeScript project includes a search interface, dataset detail pages, and an admin view for checking ingestion failures.</p>
+
+      <div class="tags">
+        <a href="/archive/?tag=search%20engine">Search engine</a><a href="/archive/?tag=hugging%20face">Hugging Face</a><a href="/archive/?tag=typescript">TypeScript</a><a href="/archive/?tag=hybrid%20search">Hybrid search</a><a href="/archive/?tag=postgresql">PostgreSQL</a><a href="/archive/?tag=pgvector">pgvector</a><a href="/archive/?tag=opensearch">OpenSearch</a><a href="/archive/?tag=datasets">Datasets</a><a href="/archive/?tag=ai-assisted%20development">AI-assisted development</a>
+      </div>
+
+  </article>
+
+    </main>
+    <footer>
+      <div class="wrap">
+        <span>© 2026 Hudson Gouge</span>
+        <a href="mailto:hudson.gouge@icloud.com">hudson.gouge@icloud.com</a>
+        <a href="tel:+14236912822">+1 (423) 691-2822</a>
+      </div>
+    </footer>
+
+  </body>
+</html>
