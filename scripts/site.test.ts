@@ -3,7 +3,7 @@ import { existsSync } from "node:fs";
 import { join } from "node:path";
 
 const root = join(import.meta.dir, "../client");
-const projects: { title: string; slug?: string; archivePinned?: boolean }[] =
+const projects: { title: string; slug?: string; archivePinned?: boolean; homeRecent?: boolean }[] =
 	await Bun.file(join(root, "../projects.json")).json();
 const archive = await Bun.file(join(root, "archive/index.html")).text();
 const home = await Bun.file(join(root, "index.html")).text();
@@ -18,7 +18,7 @@ async function projectLinks(html: string) {
 	return urls;
 }
 
-test("archive shows pinned projects first and home lists recent projects in source order", async () => {
+test("archive shows pinned projects first and home lists only the selected recent projects", async () => {
 	const paths = projects.map(p =>
 		"/projects/" + encodeURIComponent(p.slug ?? p.title.replaceAll(" ", "-")) + ".html"
 	);
@@ -28,22 +28,41 @@ test("archive shows pinned projects first and home lists recent projects in sour
 	];
 	expect(new Set(paths).size).toBe(paths.length);
 	expect(await projectLinks(archive)).toEqual(archivePaths);
-	expect(await projectLinks(home)).toEqual(paths.slice(0, 3));
+	const recent = await projectLinks(home);
+	expect(recent).toEqual(paths.filter((_, index) => projects[index].homeRecent));
+	expect(recent.length).toBeGreaterThan(0);
+	expect(recent).not.toContain("/projects/Binah.html");
 });
 
-test("generated pages have one main heading and resolve all local links and images", async () => {
+test("generated pages have one main heading, resolve local assets, and match the sitemap", async () => {
+	const origin = "https://www.hudsongouge.com";
+	const paths = ["/", "/archive/", ...await projectLinks(archive)];
+	const sitemap = await Bun.file(join(root, "sitemap.xml")).text();
+	const robots = await Bun.file(join(root, "robots.txt")).text();
+	const urls = Array.from(sitemap.matchAll(/<loc>([^<]+)<\/loc>/g), match => match[1]);
+	expect(urls.toSorted()).toEqual(paths.map(path => origin + path).toSorted());
+	expect(robots).toContain(`Sitemap: ${origin}/sitemap.xml\n`);
+
 	const missing = new Set<string>();
-	for (const path of ["/index.html", "/archive/index.html", ...await projectLinks(archive)]) {
-		const html = await Bun.file(join(root, decodeURIComponent(path))).text();
+	for (const path of paths) {
+		const file = decodeURIComponent(path) + (path.endsWith("/") ? "index.html" : "");
+		const html = await Bun.file(join(root, file)).text();
 		let headings = 0;
+		const canonicals: string[] = [];
+		const descriptions: string[] = [];
+		const socialUrls: string[] = [];
 		function check(href: string) {
-			const url = new URL(href, "https://hudsongouge.com" + path);
-			if (url.origin !== "https://hudsongouge.com") return;
+			const url = new URL(href, origin + path);
+			if (url.origin !== origin) return;
 			const file = decodeURIComponent(url.pathname) + (url.pathname.endsWith("/") ? "index.html" : "");
 			if (!existsSync(join(root, file))) missing.add(path + " → " + file);
 		}
 		await new HTMLRewriter()
 			.on("h1", { element() { headings++; } })
+			.on('link[rel="canonical"]', { element(el) { canonicals.push(el.getAttribute("href")!); } })
+			.on('meta[name="description"]', { element(el) { descriptions.push(el.getAttribute("content")!); } })
+			.on('meta[property="og:url"]', { element(el) { socialUrls.push(el.getAttribute("content")!); } })
+			.on('meta[property="og:image"]', { element(el) { check(el.getAttribute("content")!); } })
 			.on("[href]", { element(el) { check(el.getAttribute("href")!); } })
 			.on("[src]", { element(el) { check(el.getAttribute("src")!); } })
 			.on("[srcset]", { element(el) {
@@ -51,6 +70,10 @@ test("generated pages have one main heading and resolve all local links and imag
 			} })
 			.transform(new Response(html)).text();
 		expect(headings, path).toBe(1);
+		expect(canonicals, path).toEqual([origin + path]);
+		expect(socialUrls, path).toEqual(canonicals);
+		expect(descriptions, path).toHaveLength(1);
+		expect(descriptions[0].trim(), path).not.toBe("");
 	}
 	expect([...missing]).toEqual([]);
 });

@@ -14,6 +14,7 @@ interface Project {
 	title: string;
 	slug?: string;
 	archivePinned?: boolean;
+	homeRecent?: boolean;
 	tags: string[];
 	images?: (string | ProjectImage)[];
 	frontImage?: string | null;
@@ -26,7 +27,11 @@ const featured = await Bun.file("featured.json").json();
 
 const nunjucks = require("nunjucks");
 const templates = nunjucks.configure("templates", { autoescape: true });
+const siteOrigin = "https://www.hudsongouge.com";
+const portrait = "/static/Media/images/photos/hudson-gouge.jpg";
+templates.addGlobal("siteOrigin", siteOrigin);
 templates.addGlobal("year", new Date().getFullYear());
+templates.addFilter("jsonScript", (value: string) => JSON.stringify(value).replaceAll("<", "\\u003c"));
 
 const tagLabels = [
 	"AI", "LLM", "LLMs", "HTML", "CSS", "SCSS", "JavaScript", "TypeScript", "Python",
@@ -63,7 +68,6 @@ const projects = projectsData.map((project, chronologicalIndex) => {
 		chronologicalIndex,
 		tags: [...new Set(tags.map(tag => aliases.get(tag) ?? tag))],
 		searchTags: tags.filter(tag => aliases.has(tag)),
-		filename: slug + ".html",
 		url: "/projects/" + encodeURIComponent(slug) + ".html",
 		summary: project.shortDescription || project.fullDescription || "",
 		thumbnail: project.frontImage
@@ -84,20 +88,60 @@ for (const { frontImage, thumbnail } of projects) {
 		.toFile("client" + thumbnail);
 }
 
-function render(file: string, page: string, data: object) {
-	const html = templates.render(page + ".html", { page, ...data });
-	writeFileSync("client/" + file, html.replace(/[ \t]+$/gm, "").replace(/\n{3,}/g, "\n\n"));
+interface PageMetadata {
+	title: string;
+	description: string;
+	image?: string;
+	imageAlt?: string;
+}
+
+const canonicalUrls: string[] = [];
+function render(url: string, page: string, metadata: PageMetadata, data: object) {
+	const canonical = siteOrigin + url;
+	const seo = {
+		...metadata,
+		canonical,
+		image: siteOrigin + (metadata.image ?? portrait),
+		imageAlt: metadata.imageAlt ?? "Portrait of Hudson Gouge",
+	};
+	const html = templates.render(page + ".html", { page, seo, ...data });
+	const filename = decodeURIComponent(url) + (url.endsWith("/") ? "index.html" : "");
+	writeFileSync("client" + filename, html.replace(/[ \t]+$/gm, "").replace(/\n{3,}/g, "\n\n"));
+	canonicalUrls.push(canonical);
 }
 
 mkdirSync("client/archive", { recursive: true });
 mkdirSync("client/projects", { recursive: true });
-render("index.html", "index", { projects, featured, recentProjects: projects.slice(0, 3) });
+render("/", "index", {
+	title: "Hudson Gouge — AI Engineer and LaunchHelm Founder",
+	description: "Hudson Gouge builds LaunchHelm to help researchers understand model training runs and studies small language models under the name Projxon AI.",
+}, { projects, featured, recentProjects: projects.filter(project => project.homeRecent) });
 const archiveProjects = projects.toSorted((a, b) => Number(!!b.archivePinned) - Number(!!a.archivePinned));
-render("archive/index.html", "archive", {
+render("/archive/", "archive", {
+	title: "Project Archive — Hudson Gouge",
+	description: "Browse Hudson Gouge’s project archive, including language model experiments, developer tools, programming languages, and applications.",
+}, {
 	projects: archiveProjects,
 	tags: [...new Set(projects.flatMap(p => p.tags))].sort((a, b) => a.localeCompare(b)),
 });
+const stripTags = templates.getFilter("striptags");
 for (const project of projects) {
-	render("projects/" + project.filename, "project", { project });
+	const image = project.frontImage || undefined;
+	const description = String(stripTags(project.summary)).replace(/\s+/g, " ").trim();
+	render(project.url, "project", {
+		title: `${project.title} — Hudson Gouge`,
+		description: description || `${project.title}, a project from Hudson Gouge’s archive.`,
+		image,
+		imageAlt: image ? `${project.title} project image` : undefined,
+	}, { project });
 }
+
+writeFileSync("client/sitemap.xml", [
+	'<?xml version="1.0" encoding="UTF-8"?>',
+	'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+	...canonicalUrls.map(url => `  <url><loc>${url}</loc></url>`),
+	"</urlset>",
+	"",
+].join("\n"));
+writeFileSync("client/robots.txt", `User-agent: *\nAllow: /\n\nSitemap: ${siteOrigin}/sitemap.xml\n`);
 console.log(`Built home, archive and ${projects.length} project pages.`);
