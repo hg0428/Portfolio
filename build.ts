@@ -1,5 +1,6 @@
 import { spawnSync } from "node:child_process";
 import { existsSync, mkdirSync, writeFileSync } from "node:fs";
+import nunjucks from "nunjucks";
 import sharp from "sharp";
 
 interface ProjectImage {
@@ -18,6 +19,7 @@ interface Project {
 	tags: string[];
 	images?: (string | ProjectImage)[];
 	frontImage?: string | null;
+	socialImage?: Pick<ProjectImage, "src" | "alt">;
 	shortDescription?: string | null;
 	fullDescription?: string | null;
 }
@@ -25,7 +27,6 @@ interface Project {
 const projectsData: Project[] = await Bun.file("projects.json").json();
 const featured = await Bun.file("featured.json").json();
 
-const nunjucks = require("nunjucks");
 const templates = nunjucks.configure("templates", { autoescape: true });
 const siteOrigin = "https://www.hudsongouge.com";
 const portrait = "/static/Media/images/photos/hudson-gouge.jpg";
@@ -57,7 +58,7 @@ const projects = projectsData.map((project, chronologicalIndex) => {
 	}
 	filenames.add(slug.toLowerCase());
 	const imagePaths = (project.images ?? []).map(image => typeof image === "string" ? image : image.src);
-	for (const asset of [...imagePaths, project.frontImage]) {
+	for (const asset of [...imagePaths, project.frontImage, project.socialImage?.src]) {
 		if (asset && (!asset.startsWith("/static/") || !existsSync("client" + asset))) {
 			throw new Error(`Missing local image for ${project.title}: ${asset}`);
 		}
@@ -93,6 +94,7 @@ interface PageMetadata {
 	description: string;
 	image?: string;
 	imageAlt?: string;
+	card?: "summary" | "summary_large_image";
 }
 
 const canonicalUrls: string[] = [];
@@ -103,6 +105,7 @@ function render(url: string, page: string, metadata: PageMetadata, data: object)
 		canonical,
 		image: siteOrigin + (metadata.image ?? portrait),
 		imageAlt: metadata.imageAlt ?? "Portrait of Hudson Gouge",
+		card: metadata.card ?? "summary",
 	};
 	const html = templates.render(page + ".html", { page, seo, ...data });
 	const filename = decodeURIComponent(url) + (url.endsWith("/") ? "index.html" : "");
@@ -114,7 +117,7 @@ mkdirSync("client/archive", { recursive: true });
 mkdirSync("client/projects", { recursive: true });
 render("/", "index", {
 	title: "Hudson Gouge — AI Engineer and LaunchHelm Founder",
-	description: "Hudson Gouge builds LaunchHelm to help researchers understand model training runs and studies small language models under the name Projxon AI.",
+	description: "Hudson Gouge founded LaunchHelm for tracking and controlling live model training. He studies how to train small language models under the name Projxon AI.",
 }, { projects, featured, recentProjects: projects.filter(project => project.homeRecent) });
 const archiveProjects = projects.toSorted((a, b) => Number(!!b.archivePinned) - Number(!!a.archivePinned));
 render("/archive/", "archive", {
@@ -126,13 +129,14 @@ render("/archive/", "archive", {
 });
 const stripTags = templates.getFilter("striptags");
 for (const project of projects) {
-	const image = project.frontImage || undefined;
+	const image = project.socialImage?.src || project.frontImage || undefined;
 	const description = String(stripTags(project.summary)).replace(/\s+/g, " ").trim();
 	render(project.url, "project", {
 		title: `${project.title} — Hudson Gouge`,
 		description: description || `${project.title}, a project from Hudson Gouge’s archive.`,
 		image,
-		imageAlt: image ? `${project.title} project image` : undefined,
+		imageAlt: project.socialImage?.alt ?? (image ? `${project.title} project image` : undefined),
+		card: project.socialImage ? "summary_large_image" : "summary",
 	}, { project });
 }
 

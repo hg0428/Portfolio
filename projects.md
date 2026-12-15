@@ -546,10 +546,10 @@ This was a project for CS50W. Afterwards, I found the reason the purple line was
 **Tags:** html, js, css, python, django, bootstrap, commerce
 
 **Short Description:**
-This was a project for CS50W.
+A Django auction site I built for CS50W. Users can list items, bid on auctions, and save listings to a watchlist.
 
 **Long Description:**
-This was a project for CS50W.
+N/A
 
 ---
 
@@ -572,10 +572,10 @@ This was a project for CS50W. It uses my own custom markdown parser.
 **Tags:** html, js, css, python, django, wiki
 
 **Short Description:**
-This was a project for CS50W.
+A front end for Google Search, Image Search, and Advanced Search. I built it as my first CS50W project.
 
 **Long Description:**
-This was a project for CS50W.
+N/A
 
 ---
 

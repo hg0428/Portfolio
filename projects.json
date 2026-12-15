@@ -82,6 +82,10 @@
             }
         ],
         "frontImage": "/static/Media/images/featured/launchhelm/banner.webp",
+        "socialImage": {
+            "src": "/static/Media/images/featured/launchhelm/banner.webp",
+            "alt": "LaunchHelm: Experiment tracking and live control for training runs."
+        },
         "tags": [
             "ai training",
             "experiment tracking",
@@ -979,8 +983,8 @@
     {
         "title": "Commerce - CS50W Project 2",
         "myAge": "15",
-        "shortDescription": "This was a project for CS50W.",
-        "fullDescription": "This was a project for CS50W.",
+        "shortDescription": "A Django auction site I built for CS50W. Users can list items, bid on auctions, and save listings to a watchlist.",
+        "fullDescription": null,
         "images": [],
         "frontImage": null,
         "tags": [
@@ -1018,8 +1022,8 @@
     {
         "title": "Search - CS50W Project 0",
         "myAge": "15",
-        "shortDescription": "This was a project for CS50W.",
-        "fullDescription": "This was a project for CS50W.",
+        "shortDescription": "A front end for Google Search, Image Search, and Advanced Search. I built it as my first CS50W project.",
+        "fullDescription": null,
         "images": [],
         "frontImage": null,
         "tags": [
