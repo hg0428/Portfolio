@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>LaunchHelm — Hudson Gouge</title>
-    <meta name="description" content="I founded LaunchHelm so researchers can track model training, request changes during a run, and see when those changes take effect." />
+    <meta name="description" content="I&#39;ve spent several months building LaunchHelm so researchers can track model training, request changes during a run, and see when they take effect." />
     <link rel="canonical" href="https://www.hudsongouge.com/projects/LaunchHelm.html" />
     <meta name="robots" content="max-image-preview:large" />
     <meta property="og:type" content="website" />
@@ -12,7 +12,7 @@
     <meta property="og:locale" content="en_US" />
     <meta property="og:url" content="https://www.hudsongouge.com/projects/LaunchHelm.html" />
     <meta property="og:title" content="LaunchHelm — Hudson Gouge" />
-    <meta property="og:description" content="I founded LaunchHelm so researchers can track model training, request changes during a run, and see when those changes take effect." />
+    <meta property="og:description" content="I&#39;ve spent several months building LaunchHelm so researchers can track model training, request changes during a run, and see when they take effect." />
     <meta property="og:image" content="https://www.hudsongouge.com/static/Media/images/featured/launchhelm/banner.webp" />
     <meta property="og:image:alt" content="LaunchHelm: Experiment tracking and live control for training runs." />
     <meta name="twitter:card" content="summary_large_image" />
@@ -62,12 +62,13 @@
     <a href="/archive/">← Project archive</a>
     <h1>LaunchHelm</h1>
     <div class="metadata">
+      <span>Age 18</span>
 
       <a href="https://launchhelm.com/">Visit project ↗</a>
 
     </div>
 
-      <p>I built LaunchHelm for the moment a training metric tells you something needs to change. The Python SDK connects to an existing training loop and streams metrics such as loss and throughput to a dashboard. Researchers can compare a run against a baseline, request a learning-rate change, or save a checkpoint.<br><br>The training code declares which controls are available and when it can safely act on them. In the public demo below, an operator notices that loss has plateaued and requests a lower learning rate. The training loop handles the request at a point it has declared safe. The dashboard records that the new rate of 0.0005 was applied at step 18,000.<br><br>The <a href="https://pypi.org/project/launchhelm/">Python SDK is published on PyPI</a>. The <a href="https://launchhelm.com/docs/getting-started/">quickstart</a> walks through logging a first run, and the <a href="https://launchhelm.com/docs/control/">live control guide</a> shows how to add a setting the dashboard can change.</p>
+      <p>LaunchHelm grew out of my own model-training experiments. I've been building it over several months around a problem I kept running into: when a metric tells you something needs to change, it's useful to act without restarting the run.<br><br>The Python SDK connects to an existing training loop and streams metrics such as loss and throughput to a dashboard. Researchers can compare a run against a baseline, request a learning-rate change, or save a checkpoint.<br><br>The training code declares which controls are available and when it can safely act on them. In the public demo below, an operator notices that loss has plateaued and requests a lower learning rate. The training loop handles the request at a point it has declared safe. The dashboard records that the new rate of 0.0005 was applied at step 18,000.<br><br>The <a href="https://pypi.org/project/launchhelm/">Python SDK is published on PyPI</a>. The <a href="https://launchhelm.com/docs/getting-started/">quickstart</a> walks through logging a first run, and the <a href="https://launchhelm.com/docs/control/">live control guide</a> shows how to add a setting the dashboard can change.</p>
 
       <div class="gallery">
 

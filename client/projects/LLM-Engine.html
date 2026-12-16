@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>LLM Engine — Hudson Gouge</title>
-    <meta name="description" content="A private PyTorch framework for training decoder-only language models and comparing architecture and training choices under controlled conditions." />
+    <meta name="description" content="A private PyTorch training framework I&#39;ve been developing since spring 2026 to compare language model architectures and training methods." />
     <link rel="canonical" href="https://www.hudsongouge.com/projects/LLM-Engine.html" />
     <meta name="robots" content="max-image-preview:large" />
     <meta property="og:type" content="website" />
@@ -12,7 +12,7 @@
     <meta property="og:locale" content="en_US" />
     <meta property="og:url" content="https://www.hudsongouge.com/projects/LLM-Engine.html" />
     <meta property="og:title" content="LLM Engine — Hudson Gouge" />
-    <meta property="og:description" content="A private PyTorch framework for training decoder-only language models and comparing architecture and training choices under controlled conditions." />
+    <meta property="og:description" content="A private PyTorch training framework I&#39;ve been developing since spring 2026 to compare language model architectures and training methods." />
     <meta property="og:image" content="https://www.hudsongouge.com/static/Media/images/photos/hudson-gouge.jpg" />
     <meta property="og:image:alt" content="Portrait of Hudson Gouge" />
     <meta name="twitter:card" content="summary" />
@@ -62,10 +62,11 @@
     <a href="/archive/">← Project archive</a>
     <h1>LLM Engine</h1>
     <div class="metadata">
+      <span>Age 18</span>
 
     </div>
 
-      <p>I built LLM Engine to run model experiments without rewriting the trainer for each variant. A configuration controls which attention and feed-forward blocks each layer uses. That lets me change one part of a model while holding the rest of the architecture and training setup fixed.<br><br>I used the framework for two experiments documented in this archive. <a href="/projects/AOMTS.html">AOMTS</a> varied token superposition and multi-token prediction across nine runs. A paired <a href="/projects/Chinchilla-300M%3A-ConvSwiGLU-vs-SwiGLU.html">300M-parameter experiment</a> compared feed-forward blocks under the same training conditions. The experiment pages link to the checkpoints and describe the results.</p>
+      <p>I've been developing LLM Engine since spring 2026, refining the same PyTorch training framework across successive language-model experiments. I started it so I could compare variants without rewriting the trainer for each one. A configuration controls which attention and feed-forward blocks each layer uses, so I can change one part of a model while holding the rest of the architecture and training setup fixed.<br><br>Two experiments in this archive show how the framework has been used. <a href="/projects/AOMTS.html">AOMTS</a> varied token superposition and multi-token prediction across nine runs. A paired <a href="/projects/Chinchilla-300M%3A-ConvSwiGLU-vs-SwiGLU.html">300M-parameter experiment</a> compared feed-forward blocks under the same training conditions. The experiment pages link to the checkpoints and describe the results.</p>
 
       <div class="tags">
         <a href="/archive/?tag=llm">LLM</a><a href="/archive/?tag=ai%20training">AI training</a><a href="/archive/?tag=pytorch">PyTorch</a><a href="/archive/?tag=python">Python</a><a href="/archive/?tag=transformer">Transformer</a><a href="/archive/?tag=pretraining">Pretraining</a><a href="/archive/?tag=ablation%20study">Ablation study</a><a href="/archive/?tag=model%20architecture">Model architecture</a>
